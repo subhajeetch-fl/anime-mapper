@@ -30,8 +30,8 @@
   },
   "type": "ONA",
   "source": "Web manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 16,
   "episodeLength": 20,
   "aired": {
@@ -41,10 +41,7 @@
   "season": "fall",
   "year": 2026,
   "broadcast": null,
-  "nextAiringEpisode": {
-    "episode": 16,
-    "airingAt": 1795878000
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -365,7 +362,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-26T03:29:28.243Z",
+    "lastFetched": "2026-11-29T01:49:46.144Z",
     "sourcesUsed": [
       "mal",
       "anilist",
