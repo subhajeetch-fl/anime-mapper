@@ -37,7 +37,11 @@
   },
   "season": "spring",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Fridays",
+    "time": "00:26",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -63,7 +67,7 @@
     "url": "https://www.youtube.com/watch?v=zuhk83AZq2o",
     "thumbnail": "https://i.ytimg.com/vi/zuhk83AZq2o/hqdefault.jpg"
   },
-  "synopsis": "A broken world in the not-so distant future. Humanity is facing a new incident.\n\n\"We're being attacked by humans who should be dead.\"\n\nThe government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead.\n\nWhat do people think of, and what do they leave behind before they die? Countless memories engraved in the neural circuits. What did they see in those deep depths?",
+  "synopsis": "A broken world in the not-so distant future. Humanity is facing a new incident.\n\n\"We're being attacked by humans who should be dead.\"\n\nThe government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead.\n\nWhat do people think of, and what do they leave behind before they die? Countless memories engraved in the neural circuits. What did they see in those deep depths?\n\n(Source: Official Site)",
   "sequence": [],
   "episodes": {
     "1": {
@@ -442,7 +446,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-24T10:05:20.853Z",
+    "lastFetched": "2026-11-29T19:23:45.294Z",
     "sourcesUsed": [
       "mal",
       "anilist",

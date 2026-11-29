@@ -43,12 +43,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 8,
-    "airingAt": 1795962600
+    "episode": 9,
+    "airingAt": 1796567400
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.51,
+    "malScore": 6.5,
     "anilistScore": 6.5,
     "kitsuRating": null
   },
@@ -208,7 +208,9 @@
       "length": 25,
       "airDate": "2026-11-29",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Takatsuki Makoto, Seirei to Hanasu",
+        "ja": "高月マコト, 精霊と話す"
       },
       "tvdbShowId": 472640,
       "tvdbId": 12029321,
@@ -216,11 +218,71 @@
       "episodeNumber": 8,
       "absoluteEpisodeNumber": 8,
       "runtime": 24,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12029321/screencap/6b0b91c21fe18.jpg"
+    },
+    "9": {
+      "episode": "9",
+      "length": 25,
+      "airDate": "2026-12-06",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 472640,
+      "tvdbId": 12029322,
+      "seasonNumber": 1,
+      "episodeNumber": 9,
+      "absoluteEpisodeNumber": 9,
+      "runtime": 24,
+      "image": null
+    },
+    "10": {
+      "episode": "10",
+      "length": 25,
+      "airDate": "2026-12-13",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 472640,
+      "tvdbId": 12029323,
+      "seasonNumber": 1,
+      "episodeNumber": 10,
+      "absoluteEpisodeNumber": 10,
+      "runtime": 24,
+      "image": null
+    },
+    "11": {
+      "episode": "11",
+      "length": 25,
+      "airDate": "2026-12-20",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 472640,
+      "tvdbId": 12029324,
+      "seasonNumber": 1,
+      "episodeNumber": 11,
+      "absoluteEpisodeNumber": 11,
+      "runtime": 24,
+      "image": null
+    },
+    "12": {
+      "episode": "12",
+      "length": 25,
+      "airDate": "2026-12-27",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 472640,
+      "tvdbId": 12029325,
+      "seasonNumber": 1,
+      "episodeNumber": 12,
+      "absoluteEpisodeNumber": 12,
+      "runtime": 24,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-11-28T03:17:05.469Z",
+    "lastFetched": "2026-11-29T19:18:37.638Z",
     "sourcesUsed": [
       "mal",
       "anilist",

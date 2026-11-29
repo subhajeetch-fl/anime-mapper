@@ -30,13 +30,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-09T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Saturdays",
+    "time": "23:30",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799505000
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -56,14 +63,14 @@
     "Aniplex"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1896/160144l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1896/160144l.jpg",
     "banner": null,
     "color": "#fec950"
   },
   "trailer": {
-    "youtubeId": "9wIJGKQKqZY",
-    "url": "https://www.youtube.com/watch?v=9wIJGKQKqZY",
-    "thumbnail": "https://i.ytimg.com/vi/9wIJGKQKqZY/hqdefault.jpg"
+    "youtubeId": "F-Koz2-ciZI",
+    "url": "https://www.youtube.com/watch?v=F-Koz2-ciZI",
+    "thumbnail": "https://i.ytimg.com/vi/F-Koz2-ciZI/hqdefault.jpg"
   },
   "synopsis": "Teru Kurebayashi is left all alone in the world after the death of her brother, Souichirou. Well, all alone except for \"Daisy,\" someone that she can always talk to and who never hesitates to cheer her up. However, Teru has never met Daisy, she has no idea what he looks like, and her only means of contacting him is through a cell phone that her brother left for her.\n\nIn stark contrast to the kind words and encouragement Teru receives from Daisy, she gets nothing but grief from the rude school janitor, Tasuku Kurosaki, who forced Teru to work for him after she accidentally broke a window. But while Kurosaki seems like a lazy good-for-nothing who only enjoys making her miserable, is there more to him than meets the eye?\n\n[Written by MAL Rewrite]",
   "sequence": [],
@@ -444,7 +451,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-28T03:21:06.414Z",
+    "lastFetched": "2026-11-29T19:22:40.422Z",
     "sourcesUsed": [
       "mal",
       "anilist",
