@@ -29,8 +29,8 @@
   "source": "Web novel",
   "status": "Currently Airing",
   "airing": true,
-  "episodeCount": null,
-  "episodeLength": null,
+  "episodeCount": 24,
+  "episodeLength": 24,
   "aired": {
     "from": "2026-11-29T00:00:00+00:00",
     "to": null
@@ -38,7 +38,10 @@
   "season": "fall",
   "year": 2026,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 4,
+    "airingAt": 1796522400
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -455,7 +458,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-29T01:54:28.681Z",
+    "lastFetched": "2026-11-30T23:59:46.412Z",
     "sourcesUsed": [
       "mal",
       "anilist",
@@ -463,6 +466,7 @@
       "zenshin"
     ],
     "missingSources": [
+      "kitsu (skipped - not needed)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1
