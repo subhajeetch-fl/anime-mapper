@@ -32,13 +32,16 @@
   "episodeCount": 7,
   "episodeLength": 43,
   "aired": {
-    "from": "2027-02-01T00:00:00+00:00",
-    "to": "2027-02-01T00:00:00+00:00"
+    "from": "2027-02-04T00:00:00+00:00",
+    "to": "2027-02-04T00:00:00+00:00"
   },
   "season": "winter",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1801728000
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -65,14 +68,14 @@
     "Toei Animation"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1914/159659l.webp",
-    "banner": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/48322/cover_image/157a80f6489ea804dba2b219a63f5aab.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261130%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261130T023955Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=88ec531d2d7a451cb6db6e0d51de342d395ca91972002824e1994636a03f9adb",
-    "color": "#28aef1"
+    "poster": "https://cdn.myanimelist.net/images/anime/1157/161483l.jpg",
+    "banner": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/48322/cover_image/157a80f6489ea804dba2b219a63f5aab.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261202%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261202T164524Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=42c82c1b8a2a2cae0b9b34da901a34e85af20072b88ac6373eadfd40fc67f541",
+    "color": "#1a78f1"
   },
   "trailer": {
-    "youtubeId": "zVXKN5pxbcI",
-    "url": "https://www.youtube.com/watch?v=zVXKN5pxbcI",
-    "thumbnail": "https://i.ytimg.com/vi/zVXKN5pxbcI/hqdefault.jpg"
+    "youtubeId": "hafbo5FetlY",
+    "url": "https://www.youtube.com/watch?v=hafbo5FetlY",
+    "thumbnail": "https://i.ytimg.com/vi/hafbo5FetlY/hqdefault.jpg"
   },
   "synopsis": "Remake of One Piece.",
   "sequence": [
@@ -212,7 +215,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-30T02:39:56.167Z",
+    "lastFetched": "2026-12-02T16:45:24.667Z",
     "sourcesUsed": [
       "mal",
       "anilist",

@@ -32,13 +32,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-14T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Thursdays",
+    "time": "00:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799852400
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -68,9 +75,9 @@
     "color": "#aee4f1"
   },
   "trailer": {
-    "youtubeId": "e8Heas5oYOw",
-    "url": "https://www.youtube.com/watch?v=e8Heas5oYOw",
-    "thumbnail": "https://i.ytimg.com/vi/e8Heas5oYOw/hqdefault.jpg"
+    "youtubeId": "f57L5B90WSM",
+    "url": "https://www.youtube.com/watch?v=f57L5B90WSM",
+    "thumbnail": "https://i.ytimg.com/vi/f57L5B90WSM/hqdefault.jpg"
   },
   "synopsis": "Second season of Ookami to Koushinryou: Merchant Meets the Wise Wolf.",
   "sequence": [
@@ -499,7 +506,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-21T14:10:42.815Z",
+    "lastFetched": "2026-12-02T16:46:35.660Z",
     "sourcesUsed": [
       "mal",
       "anilist",

@@ -32,13 +32,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-08T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Fridays",
+    "time": "00:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799334000
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -53,22 +60,30 @@
     "Comedy",
     "Romance"
   ],
-  "studios": [],
+  "studios": [
+    "Imagica Infos",
+    "Imageworks Studio"
+  ],
   "producers": [
     "Aniplex",
-    "AnimationID"
+    "AnimationID",
+    "TV Kanagawa"
   ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1297/161423l.jpg",
     "banner": null,
     "color": "#28a1e4"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "F4JA84cA5VY",
+    "url": "https://www.youtube.com/watch?v=F4JA84cA5VY",
+    "thumbnail": "https://i.ytimg.com/vi/F4JA84cA5VY/hqdefault.jpg"
+  },
   "synopsis": "As if the universe heard him, his journey begins sooner than expected. On his way home, he suddenly finds himself stranded in another world-a strange, game-like place governed by levels, magic, skills, and other fantastical rules. And before he knows it, he's acquired tremendous power without even having to work for it.\n\nWith that kind of strength at his disposal, three paths lie before him: side with humanity and become a hero, join the demons and unleash chaos upon the world... or choose neither and use his newfound power for nothing more than his own amusement.\n\nFor him, the choice is obvious.\n\nAnd so begins one thirty-something nobody's journey through another world, living exactly as he pleases until he gets bored!\n\n(Source: Hanashi Media)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-28T18:45:43.620Z",
+    "lastFetched": "2026-12-02T16:40:40.785Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

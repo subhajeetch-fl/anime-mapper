@@ -44,7 +44,10 @@
     "time": "00:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799506800
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -522,7 +525,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-29T01:48:07.813Z",
+    "lastFetched": "2026-12-02T16:45:53.867Z",
     "sourcesUsed": [
       "mal",
       "anilist",

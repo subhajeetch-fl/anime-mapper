@@ -33,16 +33,19 @@
   "source": "Web novel",
   "status": "Not yet aired",
   "airing": false,
-  "episodeCount": null,
+  "episodeCount": 18,
   "episodeLength": null,
   "aired": {
     "from": "2026-12-05T00:00:00+00:00",
-    "to": null
+    "to": "2027-03-20T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 3,
+    "airingAt": 1796464800
+  },
   "rating": "R - 17+ (violence & profanity)",
   "score": {
     "malScore": null,
@@ -69,7 +72,7 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1262/161411l.jpg",
     "banner": null,
-    "color": "#e43535"
+    "color": "#780d0d"
   },
   "trailer": {
     "youtubeId": "iNb0dE5Oqw4",
@@ -80,7 +83,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-27T20:07:50.211Z",
+    "lastFetched": "2026-12-02T16:46:24.271Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
