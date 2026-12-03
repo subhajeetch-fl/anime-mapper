@@ -33,13 +33,20 @@
   "episodeCount": 13,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-09T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Saturdays",
+    "time": "23:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799503200
+  },
   "rating": "R - 17+ (violence & profanity)",
   "score": {
     "malScore": null,
@@ -316,7 +323,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-21T17:43:45.734Z",
+    "lastFetched": "2026-12-03T21:16:43.188Z",
     "sourcesUsed": [
       "mal",
       "anilist",

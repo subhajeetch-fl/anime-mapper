@@ -45,7 +45,10 @@
     "time": "16:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799566200
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -68,7 +71,7 @@
     "TBS"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1161/161270l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1161/161270l.webp",
     "banner": null,
     "color": "#5093c9"
   },
@@ -81,7 +84,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-23T22:43:19.820Z",
+    "lastFetched": "2026-12-03T21:11:39.576Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
