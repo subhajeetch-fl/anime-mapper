@@ -3,7 +3,7 @@
   "idMal": 65551,
   "mappings": {
     "mal": 65551,
-    "anilist": null,
+    "anilist": 220269,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65551,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -21,7 +21,9 @@
     "romaji": "25-ji, Akasaka de",
     "english": "At 25:00, in Akasaka",
     "native": "25時、赤坂で",
-    "synonyms": []
+    "synonyms": [
+      "At 25:00, in Akasaka"
+    ]
   },
   "type": "TV",
   "source": "Manga",
@@ -47,30 +49,36 @@
     "Boys Love",
     "Drama",
     "Erotica",
-    "Showbiz"
+    "Showbiz",
+    "Romance"
   ],
   "studios": [],
-  "producers": [],
+  "producers": [
+    "TBS"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1748/161386l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e4bbae"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "_594cNrLimo",
+    "url": "https://www.youtube.com/watch?v=_594cNrLimo",
+    "thumbnail": "https://i.ytimg.com/vi/_594cNrLimo/hqdefault.jpg"
+  },
   "synopsis": "Yuki Shirasaki finally landed his big break. But the pressure is on when he’s cast alongside current superstar (and his former classmate!) Asami Hayama. Determined to do his best, he decides to dive deep into researching playing the role of a gay man and visits a gay bar for a one-night stand. To his surprise, Hayama is there and gives Shirasaki the shock of his life by suggesting they become friends with benefits! Can Shirasaki keep his attention on the role, or will he be captivated by Hayama’s good looks and irresistible charm? \n\n(Source: Seven Seas Entertainment)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-02T16:41:05.309Z",
+    "lastFetched": "2026-12-04T14:05:56.739Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

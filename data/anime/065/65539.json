@@ -3,7 +3,7 @@
   "idMal": 65539,
   "mappings": {
     "mal": 65539,
-    "anilist": null,
+    "anilist": 220236,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65539,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -20,10 +20,12 @@
   "title": {
     "romaji": "Mahoutsukai no Yoru (Zoku-hen)",
     "english": "Witch on the Holy Night (Sequel)",
-    "native": "魔法使いの夜  続編",
+    "native": "魔法使いの夜 続編",
     "synonyms": [
       "A Magician's Night",
-      "MahoYo"
+      "MahoYo",
+      "Witch on the Holy Night 2",
+      "MahoYo 2"
     ]
   },
   "type": "unknown",
@@ -48,30 +50,48 @@
   },
   "genres": [
     "Mystery",
-    "Supernatural"
+    "Supernatural",
+    "Action",
+    "Drama",
+    "Fantasy"
   ],
   "studios": [],
-  "producers": [],
+  "producers": [
+    "Aniplex"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1787/161360l.jpg",
     "banner": null,
-    "color": null
+    "color": "#1a5dd6"
   },
   "trailer": null,
   "synopsis": "Sequel to Mahoutsukai no Yoru.",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 50668,
+      "title": {
+        "romaji": "Mahoutsukai no Yoru",
+        "english": "Witch on the Holy Night",
+        "native": "魔法使いの夜"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx143103-hTYstc586JAL.jpg",
+      "format": "MOVIE",
+      "episodes": 1,
+      "seasonYear": 2026,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-29T12:22:09.452Z",
+    "lastFetched": "2026-12-04T14:05:52.411Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

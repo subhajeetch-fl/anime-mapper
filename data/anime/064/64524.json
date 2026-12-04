@@ -32,7 +32,7 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-05T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
@@ -42,7 +42,10 @@
     "time": "23:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799157600
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -70,9 +73,9 @@
     "color": "#f150bb"
   },
   "trailer": {
-    "youtubeId": "FYJUo8FDUT4",
-    "url": "https://www.youtube.com/watch?v=FYJUo8FDUT4",
-    "thumbnail": "https://i.ytimg.com/vi/FYJUo8FDUT4/hqdefault.jpg"
+    "youtubeId": "ZomfvjCytlY",
+    "url": "https://www.youtube.com/watch?v=ZomfvjCytlY",
+    "thumbnail": "https://i.ytimg.com/vi/ZomfvjCytlY/hqdefault.jpg"
   },
   "synopsis": "Second season of Marriagetoxin.",
   "sequence": [
@@ -311,163 +314,10 @@
       "absoluteEpisodeNumber": 13,
       "runtime": null,
       "image": null
-    },
-    "14": {
-      "episode": "14",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 14,
-      "absoluteEpisodeNumber": 14,
-      "runtime": null,
-      "image": null
-    },
-    "15": {
-      "episode": "15",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 15,
-      "absoluteEpisodeNumber": 15,
-      "runtime": null,
-      "image": null
-    },
-    "16": {
-      "episode": "16",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 16,
-      "absoluteEpisodeNumber": 16,
-      "runtime": null,
-      "image": null
-    },
-    "17": {
-      "episode": "17",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 17,
-      "absoluteEpisodeNumber": 17,
-      "runtime": null,
-      "image": null
-    },
-    "18": {
-      "episode": "18",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 18,
-      "absoluteEpisodeNumber": 18,
-      "runtime": null,
-      "image": null
-    },
-    "19": {
-      "episode": "19",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 19,
-      "absoluteEpisodeNumber": 19,
-      "runtime": null,
-      "image": null
-    },
-    "20": {
-      "episode": "20",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 20,
-      "absoluteEpisodeNumber": 20,
-      "runtime": null,
-      "image": null
-    },
-    "21": {
-      "episode": "21",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 21,
-      "absoluteEpisodeNumber": 21,
-      "runtime": null,
-      "image": null
-    },
-    "22": {
-      "episode": "22",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 22,
-      "absoluteEpisodeNumber": 22,
-      "runtime": null,
-      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-11-21T14:23:51.944Z",
+    "lastFetched": "2026-12-04T13:59:56.596Z",
     "sourcesUsed": [
       "mal",
       "anilist",

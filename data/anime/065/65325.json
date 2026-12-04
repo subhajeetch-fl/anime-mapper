@@ -26,20 +26,23 @@
       "Sweet Guy"
     ]
   },
-  "type": "TV",
+  "type": "ONA",
   "source": "Web manga",
   "status": "Not yet aired",
   "airing": false,
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2026-12-11T00:00:00+00:00",
     "to": null
   },
-  "season": "winter",
-  "year": 2027,
+  "season": "fall",
+  "year": 2026,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1798992000
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -61,16 +64,20 @@
     "Sonilude"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1366/160889l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1524/161506l.jpg",
     "banner": null,
     "color": "#1a86c9"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "yk2DuNPSTWY",
+    "url": "https://www.youtube.com/watch?v=yk2DuNPSTWY",
+    "thumbnail": "https://i.ytimg.com/vi/yk2DuNPSTWY/hqdefault.jpg"
+  },
   "synopsis": "To say that Hosang's luck with women throughout his life had been underwhelming would be an understatement. That all changes when he gets electrocuted by an electric mat that he bought from his old college friend Gahee. Armed with a newfound ability, Hosang embarks on a life that he had never even dreamed of...\n\n(Source: Lezhin Comics)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-27T03:29:34.637Z",
+    "lastFetched": "2026-12-04T14:04:49.225Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

@@ -35,7 +35,11 @@
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Tuesdays",
+    "time": "22:00",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": "PG",
   "score": {
@@ -61,7 +65,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-22T12:04:42.913Z",
+    "lastFetched": "2026-12-04T14:03:07.200Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

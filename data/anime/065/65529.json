@@ -3,25 +3,28 @@
   "idMal": 65529,
   "mappings": {
     "mal": 65529,
-    "anilist": null,
+    "anilist": 220211,
     "anidb": null,
-    "kitsu": null,
+    "kitsu": 51233,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65529,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "San Ti Duanpian Ji: Pingxing Zhi Jing",
+    "romaji": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
     "english": "Three-Body Animated Anthology: Parallel Realms",
-    "native": "三体短篇集：平行之境",
-    "synonyms": []
+    "native": "三体短篇集: 平行之境",
+    "synonyms": [
+      "The Three-Body Problem",
+      "Three Body: Parallel Realms"
+    ]
   },
   "type": "ONA",
   "source": "Novel",
@@ -44,32 +47,159 @@
     "kitsuRating": null
   },
   "genres": [
-    "Sci-Fi"
+    "Sci-Fi",
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Science Fiction"
   ],
   "studios": [
     "Original Force",
     "Wonder Cat Animation"
   ],
-  "producers": [],
+  "producers": [
+    "bilibili"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1931/161343l.jpg",
     "banner": null,
     "color": null
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "5-p1sW3yeN8",
+    "url": "https://www.youtube.com/watch?v=5-p1sW3yeN8",
+    "thumbnail": "https://i.ytimg.com/vi/5-p1sW3yeN8/hqdefault.jpg"
+  },
   "synopsis": "Based on the vast science-fiction universe created by Liu Cixin, Three-Body Animated Anthology: Parallel Realms brings together six animated short films, each with its own distinct style and self-contained story. Drawing on the original work’s philosophical fables, gaps in history, and visions of the future, the anthology creates new narratives that explore the choices people make under extreme conditions and expand the visual possibilities of Chinese-style science fiction.\n\n(Source: Bilibili)",
-  "sequence": [],
-  "episodes": {},
+  "sequence": [
+    {
+      "malId": 50445,
+      "title": {
+        "romaji": "San Ti",
+        "english": null,
+        "native": "三体"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx114123-YiWboUM2MRIv.png",
+      "format": "ONA",
+      "episodes": 15,
+      "seasonYear": 2023,
+      "relationType": "ALTERNATIVE"
+    }
+  ],
+  "episodes": {
+    "1": {
+      "episode": "1",
+      "length": null,
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 1,
+      "absoluteEpisodeNumber": 1,
+      "runtime": null,
+      "image": null
+    },
+    "2": {
+      "episode": "2",
+      "length": null,
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 2,
+      "absoluteEpisodeNumber": 2,
+      "runtime": null,
+      "image": null
+    },
+    "3": {
+      "episode": "3",
+      "length": null,
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 3,
+      "absoluteEpisodeNumber": 3,
+      "runtime": null,
+      "image": null
+    },
+    "4": {
+      "episode": "4",
+      "length": null,
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 4,
+      "absoluteEpisodeNumber": 4,
+      "runtime": null,
+      "image": null
+    },
+    "5": {
+      "episode": "5",
+      "length": null,
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 5,
+      "absoluteEpisodeNumber": 5,
+      "runtime": null,
+      "image": null
+    },
+    "6": {
+      "episode": "6",
+      "length": null,
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 6,
+      "absoluteEpisodeNumber": 6,
+      "runtime": null,
+      "image": null
+    }
+  },
   "meta": {
-    "lastFetched": "2026-11-29T12:22:07.950Z",
+    "lastFetched": "2026-12-04T14:05:48.263Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
+      "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1
   }

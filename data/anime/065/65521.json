@@ -3,7 +3,7 @@
   "idMal": 65521,
   "mappings": {
     "mal": 65521,
-    "anilist": null,
+    "anilist": 220182,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65521,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -20,11 +20,12 @@
   "title": {
     "romaji": "Ling Long: Luozi Wu Hui",
     "english": null,
-    "native": "灵笼: 落子无悔",
+    "native": "灵笼:落子无悔",
     "synonyms": [
       "Ling Long 2nd Season Special",
       "灵笼 第二季 特别篇",
-      "Ling Cage 2nd Season Special"
+      "Ling Cage 2nd Season Special",
+      "Ling Cage: No Regrets"
     ]
   },
   "type": "ONA",
@@ -55,15 +56,31 @@
   "studios": [
     "YHKT Entertainment"
   ],
-  "producers": [],
+  "producers": [
+    "bilibili"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1832/161329l.jpg",
     "banner": null,
-    "color": null
+    "color": "#a10d43"
   },
   "trailer": null,
   "synopsis": "The disaster has not brought humanity’s story to an end. Instead, it has pushed humankind further into the unknown. The game of fate is already underway—but what choice will Marc make?\n\nAs the hope of bringing a loved one back to life collides with the threat to humanity’s survival, the struggle between the individual and the collective, between love and survival, once again brings everyone to the brink. Faced with a catastrophe capable of devouring everything, can humanity break free of its constraints and make a choice it will never regret?\n\n(Source: Bilibili)",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 60570,
+      "title": {
+        "romaji": "Ling Long 2",
+        "english": null,
+        "native": "灵笼 第二季"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b135580-lXd6OlnQowQG.png",
+      "format": "ONA",
+      "episodes": 12,
+      "seasonYear": 2025,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {
     "1": {
       "episode": "1",
@@ -441,14 +458,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-29T12:22:06.633Z",
+    "lastFetched": "2026-12-04T14:05:44.314Z",
     "sourcesUsed": [
       "mal",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1

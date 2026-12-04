@@ -3,7 +3,7 @@
   "idMal": 65519,
   "mappings": {
     "mal": 65519,
-    "anilist": null,
+    "anilist": 220180,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65519,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -23,7 +23,8 @@
     "native": "仙王的日常生活 第六季",
     "synonyms": [
       "Xian Wang de Richang Shenghuo 6th Season",
-      "The Daily Life of the Immortal King 6th Season"
+      "The Daily Life of the Immortal King 6th Season",
+      "The Daily Life of the Immortal King Season 6"
     ]
   },
   "type": "ONA",
@@ -50,32 +51,52 @@
     "Adventure",
     "Comedy",
     "Fantasy",
-    "School"
+    "School",
+    "Action"
   ],
   "studios": [
     "HuaMei Animation"
   ],
-  "producers": [],
+  "producers": [
+    "bilibili"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1967/161323l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e45df1"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "vMivpkSVG4M",
+    "url": "https://www.youtube.com/watch?v=vMivpkSVG4M",
+    "thumbnail": "https://i.ytimg.com/vi/vMivpkSVG4M/hqdefault.jpg"
+  },
   "synopsis": "Following the birth of his younger sister, Wang Nuan, Wang Ling’s shadow unexpectedly develops its own consciousness. It manifests as \"Wang Ying\"—a figure possessing a personality diametrically opposed to Wang Ling’s: domineering, cold, and ruthless. Wang Ying launches the \"Shadow Gate\" app, using the \"Shadow Art\" technique as bait to incite a \"Shadow Revolution\" that sweeps across the entire cultivation world. Entranced by the shortcut to power offered by shadow cultivation, unsuspecting cultivators find themselves being gradually possessed—and ultimately supplanted—by their own shadows. As his former friends fall deeper into this trap, Wang Ling is forced to confront the greatest threat—one born from his very own being. He must break all his seals, unleash the full extent of his Immortal King power, and—joining forces with his sister and companions—take a stand against Wang Ying.\n\n(Source: Bilibili, translated)",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 60560,
+      "title": {
+        "romaji": "Xian Wang de Richang Shenghuo 5",
+        "english": "The Daily Life of the Immortal King Season 5",
+        "native": "仙王的日常生活 第五季"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185857-n92z26zypwGh.jpg",
+      "format": "ONA",
+      "episodes": 12,
+      "seasonYear": 2026,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-29T12:22:05.461Z",
+    "lastFetched": "2026-12-04T14:05:41.373Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

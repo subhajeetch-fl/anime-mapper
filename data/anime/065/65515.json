@@ -3,7 +3,7 @@
   "idMal": 65515,
   "mappings": {
     "mal": 65515,
-    "anilist": null,
+    "anilist": 220168,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65515,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -54,27 +54,28 @@
   "studios": [
     "Jumondou"
   ],
-  "producers": [],
+  "producers": [
+    "Pony Canyon"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1036/161314l.jpg",
     "banner": null,
-    "color": null
+    "color": "#43aeff"
   },
   "trailer": null,
   "synopsis": "Wazu's life was forever changed when he was rejected by the hero's party and forced to leave his hometown. Once a weak, ordinary boy, he spent two years training alone in the mountains to prove his worth. Now, stronger and determined, Wazu returns to a world that has moved on—only to find his childhood friend, Aria, engaged to the hero who once mocked him. Heartbroken, Wazu embarks on a new journey, facing misunderstandings, new relationships, and the challenge of finding his place in a world that has changed.\n\n(Source: Titan Comics)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-29T12:22:03.947Z",
+    "lastFetched": "2026-12-04T14:05:36.953Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

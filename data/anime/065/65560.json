@@ -3,7 +3,7 @@
   "idMal": 65560,
   "mappings": {
     "mal": 65560,
-    "anilist": null,
+    "anilist": 220311,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65560,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -21,7 +21,9 @@
     "romaji": "Isekai Kuimetsu no Same",
     "english": "Killer Shark in Another World",
     "native": "異世界喰滅のサメ",
-    "synonyms": []
+    "synonyms": [
+      "Killer Shark in Another World"
+    ]
   },
   "type": "TV",
   "source": "Manga",
@@ -45,32 +47,38 @@
   },
   "genres": [
     "Comedy",
-    "Fantasy"
+    "Fantasy",
+    "Action"
   ],
   "studios": [
     "Studio Lings"
   ],
-  "producers": [],
+  "producers": [
+    "infinite"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1151/161400l.jpg",
     "banner": null,
-    "color": null
+    "color": "#f1505d"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "juZQyMKROvI",
+    "url": "https://www.youtube.com/watch?v=juZQyMKROvI",
+    "thumbnail": "https://i.ytimg.com/vi/juZQyMKROvI/hqdefault.jpg"
+  },
   "synopsis": "Everyone thought Shiromi Lovecut-Toothrough was the worst summoner in the world. But after she summons Sharkiller, a creature capable of transforming into Hollywood's most ferocious B-movie sharks, nobody's laughing now! In fact, they're running for their lives! With her bloodthirsty buddy chomping at the bit to kill everyone in sight, can Shiromi defeat the Demon King and end his reign of terror? Or maybe the realm would be better off if she didn't...?\n\n(Source: Seven Seas Entertainment)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-29T12:22:10.969Z",
+    "lastFetched": "2026-12-04T14:05:58.944Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

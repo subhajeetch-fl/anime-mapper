@@ -32,12 +32,16 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": null,
+    "from": "2027-04-01T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
-  "broadcast": null,
+  "season": "spring",
+  "year": 2027,
+  "broadcast": {
+    "day": "Sundays",
+    "time": "16:30",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -54,19 +58,28 @@
     "Fantasy",
     "Slice of Life"
   ],
-  "studios": [],
-  "producers": [],
+  "studios": [
+    "Studio Elle"
+  ],
+  "producers": [
+    "Nikkatsu",
+    "TBS"
+  ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1178/159059l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1126/161474l.jpg",
     "banner": null,
-    "color": "#e4bb50"
+    "color": "#f1ae5d"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "Us86GpT-sT4",
+    "url": "https://www.youtube.com/watch?v=Us86GpT-sT4",
+    "thumbnail": "https://i.ytimg.com/vi/Us86GpT-sT4/hqdefault.jpg"
+  },
   "synopsis": "Kyuuko is a young fox girl born to a divine fox messenger and a human. Surrounded by her eight talented and beautiful older siblings, who all adore her, Kyuuko can't help but feel ordinary by comparison. She also struggles to use Charm, the foxes' special power of transformation.\n\nAlthough her childhood friend Haru accepts and loves her just as she is, Kyuuko still lacks confidence in herself. As she learns to overcome her insecurities, she also helps the humans, foxes, divine messengers, and even gods around her with their own worries.\n\nThis heartwarming comedy follows Kyuuko's everyday adventures as she gradually learns to accept herself while bringing smiles to those around her.\n\n(Source: MAL News)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-24T10:06:30.608Z",
+    "lastFetched": "2026-12-04T14:00:53.355Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

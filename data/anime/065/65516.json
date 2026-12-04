@@ -3,7 +3,7 @@
   "idMal": 65516,
   "mappings": {
     "mal": 65516,
-    "anilist": null,
+    "anilist": 220426,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65516,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -20,11 +20,12 @@
   "title": {
     "romaji": "Shiguang Dailiren III Part Two",
     "english": null,
-    "native": "时光代理人Ⅲ Part Two",
+    "native": "时光代理人 第三季 Part Two",
     "synonyms": [
       "Shiguang Dailiren 3rd Season Part Two",
       "时光代理人 第三季 Part 2",
-      "Link Click III Part Two"
+      "Link Click III Part Two",
+      "Link Click Season 3 Part Two"
     ]
   },
   "type": "ONA",
@@ -53,20 +54,39 @@
     "Mystery",
     "Super Power",
     "Suspense",
-    "Time Travel"
+    "Time Travel",
+    "Supernatural",
+    "Thriller"
   ],
   "studios": [
     "CMC Media"
   ],
-  "producers": [],
+  "producers": [
+    "bilibili",
+    "BeDream"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1924/161318l.jpg",
     "banner": null,
-    "color": null
+    "color": "#785d1a"
   },
   "trailer": null,
   "synopsis": "Part two of the third season of Shiguang Dailiren.",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 61607,
+      "title": {
+        "romaji": "Shiguang Dailiren III Part One",
+        "english": "Link Click Season 3",
+        "native": "时光代理人 第三季 Part One"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191832-bsnCaLNVjzEw.png",
+      "format": "ONA",
+      "episodes": 12,
+      "seasonYear": 2026,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {
     "1": {
       "episode": "1",
@@ -444,14 +464,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-29T12:22:05.057Z",
+    "lastFetched": "2026-12-04T14:05:39.734Z",
     "sourcesUsed": [
       "mal",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1

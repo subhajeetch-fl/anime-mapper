@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65517,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -68,13 +68,13 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-29T12:22:05.115Z",
+    "lastFetched": "2026-12-04T14:05:39.835Z",
     "sourcesUsed": [
       "mal",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
       "anilist (not in ID mappings)",
       "kitsu (skipped - not needed)"
     ],

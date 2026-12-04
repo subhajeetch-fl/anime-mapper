@@ -3,7 +3,7 @@
   "idMal": 65531,
   "mappings": {
     "mal": 65531,
-    "anilist": null,
+    "anilist": 220212,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65531,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -21,7 +21,9 @@
     "romaji": "Toutou Cang Bu Zhu",
     "english": "Hidden Love",
     "native": "偷偷藏不住",
-    "synonyms": []
+    "synonyms": [
+      "My Secret Crush"
+    ]
   },
   "type": "ONA",
   "source": "Web novel",
@@ -47,29 +49,49 @@
     "Romance"
   ],
   "studios": [
-    "LAN Studio"
+    "LAN Studio",
+    "Studio LAN"
   ],
-  "producers": [],
+  "producers": [
+    "bilibili"
+  ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1442/161345l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1442/161345l.webp",
     "banner": null,
-    "color": null
+    "color": "#bbe4f1"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "Qz2NHkYdDZk",
+    "url": "https://www.youtube.com/watch?v=Qz2NHkYdDZk",
+    "thumbnail": "https://i.ytimg.com/vi/Qz2NHkYdDZk/hqdefault.jpg"
+  },
   "synopsis": "In the sweltering summer of her thirteenth year, Sang Zhi met Duan Jiaxu—a friend of her older brother, Sang Yan. This encounter planted the seeds of admiration and, eventually, a deeper affection. Their relationship—part brotherly, part friendly—infused Sang Zhi’s long, formative years with an extra measure of tenderness, understanding, protection, and companionship. Through this bond, the once naive and awkward girl evolved into a more self-assured and better version of herself.\n\nYears later, Sang Zhi fulfilled her wish by enrolling at Yihe University, where she crossed paths with Duan Jiaxu once again.\n\nThough he remained as gentle and warm as she remembered, it seemed he was now burdened by many secrets.\nNow grown, Sang Zhi steps forward—unwavering and resolute—to stand before Duan Jiaxu, offering him support and, in time, his own redemption.\n\n(Source: Bilibili, translated)",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 60566,
+      "title": {
+        "romaji": "Nan Hong",
+        "english": null,
+        "native": "难哄"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199449-H6sFlS0evsb4.png",
+      "format": "ONA",
+      "episodes": null,
+      "seasonYear": null,
+      "relationType": "SPIN_OFF"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-29T12:22:08.448Z",
+    "lastFetched": "2026-12-04T14:05:50.127Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }
