@@ -38,7 +38,10 @@
   "season": "winter",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799501400
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -72,7 +75,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-21T17:40:04.669Z",
+    "lastFetched": "2026-12-06T02:16:05.074Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
