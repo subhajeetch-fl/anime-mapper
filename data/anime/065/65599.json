@@ -1,0 +1,115 @@
+{
+  "id": 65599,
+  "idMal": 65599,
+  "mappings": {
+    "mal": 65599,
+    "anilist": 220237,
+    "anidb": null,
+    "kitsu": 43961,
+    "simkl": null,
+    "tmdb": null,
+    "tvdb": null,
+    "trakt": null,
+    "traktType": null,
+    "shikimori": 65599,
+    "livechart": null,
+    "animeplanet": null,
+    "anisearch": null,
+    "notify": null
+  },
+  "title": {
+    "romaji": "Evergreen",
+    "english": null,
+    "native": "エバーグリーン",
+    "synonyms": []
+  },
+  "type": "Music",
+  "source": "Game",
+  "status": "Finished Airing",
+  "airing": false,
+  "episodeCount": 1,
+  "episodeLength": 6,
+  "aired": {
+    "from": "2026-11-30T00:00:00+00:00",
+    "to": "2026-11-30T00:00:00+00:00"
+  },
+  "season": "fall",
+  "year": 2026,
+  "broadcast": null,
+  "nextAiringEpisode": null,
+  "rating": "PG - Children",
+  "score": {
+    "malScore": 7.27,
+    "anilistScore": 7.1,
+    "kitsuRating": null
+  },
+  "genres": [
+    "Fantasy",
+    "Music"
+  ],
+  "studios": [
+    "Madhouse"
+  ],
+  "producers": [
+    "BLUE RIGHTS"
+  ],
+  "images": {
+    "poster": "https://cdn.myanimelist.net/images/anime/1619/161464l.jpg",
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/220237-bHUcOXoOBVmc.jpg",
+    "color": "#f1785d"
+  },
+  "trailer": {
+    "youtubeId": "wGbzuPMRGGU",
+    "url": "https://www.youtube.com/watch?v=wGbzuPMRGGU",
+    "thumbnail": "https://i.ytimg.com/vi/wGbzuPMRGGU/hqdefault.jpg"
+  },
+  "synopsis": "Special music video for the 30th anniversary of Pokémon.",
+  "sequence": [
+    {
+      "malId": 53876,
+      "title": {
+        "romaji": "Pocket Monsters (2023)",
+        "english": "Pokémon Horizons: The Series",
+        "native": "ポケットモンスター (2023)"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg",
+      "format": "TV",
+      "episodes": 162,
+      "seasonYear": 2023,
+      "relationType": "PARENT"
+    }
+  ],
+  "episodes": {
+    "1": {
+      "episode": "1",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 1,
+      "absoluteEpisodeNumber": 1,
+      "runtime": 3,
+      "image": null
+    }
+  },
+  "meta": {
+    "lastFetched": "2026-12-06T12:22:15.407Z",
+    "sourcesUsed": [
+      "mal",
+      "anilist",
+      "animeApi database",
+      "zenshin"
+    ],
+    "missingSources": [
+      "kitsu (skipped - not needed)",
+      "kitsu-episodes (fallback)"
+    ],
+    "dataVersion": 1
+  }
+}
