@@ -41,12 +41,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 87,
-    "airingAt": 1796511600
+    "episode": 88,
+    "airingAt": 1797116400
   },
   "rating": "G - All Ages",
   "score": {
-    "malScore": 7.61,
+    "malScore": 7.6,
     "anilistScore": 7,
     "kitsuRating": null
   },
@@ -1568,7 +1568,9 @@
       "length": 2,
       "airDate": "2026-12-06",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Biribiri Bachin!",
+        "ja": "ビリビリバチン!"
       },
       "tvdbShowId": 457929,
       "tvdbId": 12024116,
@@ -1589,6 +1591,66 @@
       "tvdbId": 12114055,
       "seasonNumber": 1,
       "episodeNumber": 88,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "89": {
+      "episode": "89",
+      "length": 2,
+      "airDate": "2026-12-20",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 457929,
+      "tvdbId": 12114056,
+      "seasonNumber": 1,
+      "episodeNumber": 89,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "90": {
+      "episode": "90",
+      "length": 2,
+      "airDate": "2027-01-03",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 457929,
+      "tvdbId": 12114057,
+      "seasonNumber": 1,
+      "episodeNumber": 90,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "91": {
+      "episode": "91",
+      "length": 2,
+      "airDate": "2027-01-03",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": 91,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "92": {
+      "episode": "92",
+      "length": 2,
+      "airDate": "2027-01-10",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": 92,
       "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
@@ -2170,10 +2232,27 @@
       "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
+    },
+    "S35": {
+      "episode": "S35",
+      "length": 2,
+      "airDate": "2026-12-04",
+      "title": {
+        "en": "Hanamaru Morning Radio 33: From Nyunyunyu-san",
+        "romaji": "Hanamaru Morning Radio Dai 33 Kai: Nyunyunyu-san kara",
+        "ja": "はなまるモーニングラジオ 第33回 にゅにゅにゅさんから"
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": null,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-02T16:47:17.128Z",
+    "lastFetched": "2026-12-06T19:21:31.621Z",
     "sourcesUsed": [
       "mal",
       "anilist",

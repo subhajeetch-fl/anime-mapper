@@ -22,6 +22,7 @@
     "english": null,
     "native": "火旺",
     "synonyms": [
+      "Huo Wang",
       "Dao Guiyi Xian",
       "道诡异仙",
       "Dao of the Bizarre Immortal",
@@ -34,7 +35,7 @@
   "status": "Currently Airing",
   "airing": true,
   "episodeCount": 18,
-  "episodeLength": null,
+  "episodeLength": 30,
   "aired": {
     "from": "2026-12-05T00:00:00+00:00",
     "to": "2027-03-20T00:00:00+00:00"
@@ -43,8 +44,8 @@
   "year": 2026,
   "broadcast": null,
   "nextAiringEpisode": {
-    "episode": 3,
-    "airingAt": 1796464800
+    "episode": 4,
+    "airingAt": 1797069600
   },
   "rating": "R - 17+ (violence & profanity)",
   "score": {
@@ -70,7 +71,7 @@
     "Tencent Penguin Pictures"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1262/161411l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1009/161523l.jpg",
     "banner": null,
     "color": "#780d0d"
   },
@@ -83,15 +84,16 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-05T03:06:48.047Z",
+    "lastFetched": "2026-12-06T19:20:38.872Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "kitsu (skipped - not needed)"
+    ],
     "dataVersion": 1
   }
 }
