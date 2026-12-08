@@ -3,27 +3,28 @@
   "idMal": 65613,
   "mappings": {
     "mal": 65613,
-    "anilist": null,
+    "anilist": 220558,
     "anidb": null,
     "kitsu": null,
-    "simkl": null,
+    "simkl": 3359140,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
-    "animeplanet": null,
+    "shikimori": 65613,
+    "livechart": 13963,
+    "animeplanet": "the-isekai-doctor-any-sufficiently-advanced-medical-science-is-indistinguishable-from-magic",
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+    "romaji": "Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
     "english": "The Isekai Doctor",
     "native": "高度に発達した医学は魔法と区別がつかない",
     "synonyms": [
       "The Isekai Doctor: Any Sufficiently Advanced Medical Science Is Indistinguishable from Magic.",
-      "I Used High-Level Medicine to Counter Magic"
+      "I Used High-Level Medicine to Counter Magic",
+      "The Isekai Doctor"
     ]
   },
   "type": "TV",
@@ -59,27 +60,32 @@
   "studios": [
     "domerica"
   ],
-  "producers": [],
+  "producers": [
+    "Bandai Namco Filmworks"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1398/161488l.jpg",
     "banner": null,
-    "color": null
+    "color": "#ff1a1a"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "A56IZoncTik",
+    "url": "https://www.youtube.com/watch?v=A56IZoncTik",
+    "thumbnail": "https://i.ytimg.com/vi/A56IZoncTik/hqdefault.jpg"
+  },
   "synopsis": "Amami is a kind doctor who always puts other people first. Struck by lightning and knocked unconscious, he woke up to find himself in a parallel world peopled by beast folk, with a chimera stalking around to boot! How will Amami fare as a doctor teleported to a strange world where technology is virtually nonexistent, and medicine is treated like magic?\n\n(Source: Kodansha)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-06T12:22:18.976Z",
+    "lastFetched": "2026-12-08T00:27:08.056Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

@@ -3,25 +3,29 @@
   "idMal": 65603,
   "mappings": {
     "mal": 65603,
-    "anilist": null,
+    "anilist": 220599,
     "anidb": null,
     "kitsu": null,
-    "simkl": null,
+    "simkl": 3357070,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
-    "animeplanet": null,
+    "shikimori": 65603,
+    "livechart": 13961,
+    "animeplanet": "detective-conan-movie-30-the-two-great-detectives",
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Meitantei Conan Movie 30: Futari no Sherlock",
+    "romaji": "Meitantei Conan: Futari no Sherlock",
     "english": "Detective Conan Movie 30: The Two Great Detectives",
     "native": "名探偵コナン ふたりの名探偵",
-    "synonyms": []
+    "synonyms": [
+      "Detective Conan Movie 30",
+      "Meitantei Conan Movie 30",
+      "Detective Conan 2027"
+    ]
   },
   "type": "Movie",
   "source": "Manga",
@@ -36,7 +40,10 @@
   "season": "spring",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1807801200
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -51,27 +58,50 @@
   "studios": [
     "TMS Entertainment"
   ],
-  "producers": [],
+  "producers": [
+    "Shogakukan",
+    "Shogakukan-Shueisha Productions",
+    "Yomiuri TV",
+    "Nippon Television Network",
+    "Toho"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1437/161471l.jpg",
     "banner": null,
-    "color": null
+    "color": "#f1ae50"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "bP2Y0Be6WS8",
+    "url": "https://www.youtube.com/watch?v=bP2Y0Be6WS8",
+    "thumbnail": "https://i.ytimg.com/vi/bP2Y0Be6WS8/hqdefault.jpg"
+  },
   "synopsis": "Thirtieth Meitantei Conan movie.",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 235,
+      "title": {
+        "romaji": "Meitantei Conan",
+        "english": "Detective Conan",
+        "native": "名探偵コナン"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": 1996,
+      "relationType": "PARENT"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-06T12:22:17.410Z",
+    "lastFetched": "2026-12-08T00:27:05.924Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

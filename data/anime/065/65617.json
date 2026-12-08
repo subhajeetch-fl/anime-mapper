@@ -3,7 +3,7 @@
   "idMal": 65617,
   "mappings": {
     "mal": 65617,
-    "anilist": null,
+    "anilist": 220597,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,20 +11,21 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65617,
+    "livechart": 13965,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Jump+ Shorts",
+    "romaji": "Jump+ SHORTS",
     "english": null,
     "native": "ジャンプ＋SHORTS",
     "synonyms": [
       "Utsurou Kanojo-tachi",
       "King",
-      "Kiss shitai Otoko"
+      "Kiss shitai Otoko",
+      "Jump Plus Shorts"
     ]
   },
   "type": "Movie",
@@ -60,27 +61,33 @@
     "Wit Studio",
     "Contrail"
   ],
-  "producers": [],
+  "producers": [
+    "JOEN",
+    "Aniplex"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1748/161499l.jpg",
     "banner": null,
-    "color": null
+    "color": "#d61a1a"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "i_WGYqh4GiY",
+    "url": "https://www.youtube.com/watch?v=i_WGYqh4GiY",
+    "thumbnail": "https://i.ytimg.com/vi/i_WGYqh4GiY/hqdefault.jpg"
+  },
   "synopsis": "Utsurou Kanojo-tachi\nTokimasa is a high school student, an odd but brilliant one, who says numbers and letters of the alphabet turn him on. Then a girl confesses her feelings to him...!?\n\nKing\nLogan is a legendary champion in the fighting world, but the pressure of having to keep winning wears him down. He tells everyone, \"I want to quit fighting,\" and retires. He settles into a quiet life away from the ring and enjoys it, until a young prodigy named Mateo turns up and challenges him to a match.\n\nKiss shitai Otoko\nLeo works part-time jobs with one goal: getting a kiss from Angelina Jolie. He finally saves his target of 1 million yen and is about to leave for America when Niko, a classmate from middle school, shows up...!?\n\n(Source: MAL News)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-06T12:22:20.461Z",
+    "lastFetched": "2026-12-08T00:27:12.481Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

@@ -3,7 +3,7 @@
   "idMal": 65620,
   "mappings": {
     "mal": 65620,
-    "anilist": null,
+    "anilist": 220612,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65620,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -24,7 +24,9 @@
     "synonyms": [
       "To a New Life",
       "Tusin Jeonsaenggi",
-      "Reincarnation of the Suicidal Battle God"
+      "Reincarnation of the Suicidal Battle God",
+      "Doom Breaker",
+      "투신전생기"
     ]
   },
   "type": "unknown",
@@ -55,27 +57,32 @@
   "studios": [
     "Sublimation"
   ],
-  "producers": [],
+  "producers": [
+    "Bandai Namco Filmworks"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1407/161501l.jpg",
     "banner": null,
-    "color": null
+    "color": "#fe860d"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "Lt8uMd7Pxto",
+    "url": "https://www.youtube.com/watch?v=Lt8uMd7Pxto",
+    "thumbnail": "https://i.ytimg.com/vi/Lt8uMd7Pxto/hqdefault.jpg"
+  },
   "synopsis": "Zephyr is the last human fighting evil in a world abandoned by the gods. When he is killed in battle by Tartarus, the god of destruction, all hope for humanity seems lost. But Zephyr's fate is not sealed—the gods who find his battles entertaining have gifted him a second chance at life, as he is sent ten years into the past, back to when he was a slave instead of the most powerful human alive. Can Zephyr get his revenge against Tartarus and save the woman he loves, or is he doomed to repeat the past?\n\n(Source: Webtoon Entertainment)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-06T12:22:20.981Z",
+    "lastFetched": "2026-12-08T00:27:14.699Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

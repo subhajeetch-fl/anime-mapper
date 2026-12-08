@@ -3,7 +3,7 @@
   "idMal": 65614,
   "mappings": {
     "mal": 65614,
-    "anilist": null,
+    "anilist": 220559,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,16 +11,16 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
-    "animeplanet": null,
+    "shikimori": 65614,
+    "livechart": 13964,
+    "animeplanet": "esper-mami-2027",
     "anisearch": null,
     "notify": null
   },
   "title": {
     "romaji": "Esper Mami (2027)",
     "english": null,
-    "native": "エスパー魔美",
+    "native": "エスパー魔美 (2027)",
     "synonyms": [
       "Mami the Psychic (2027)"
     ]
@@ -29,8 +29,8 @@
   "source": "Manga",
   "status": "Not yet aired",
   "airing": false,
-  "episodeCount": null,
-  "episodeLength": null,
+  "episodeCount": 24,
+  "episodeLength": 25,
   "aired": {
     "from": "2027-10-01T00:00:00+00:00",
     "to": null
@@ -49,32 +49,49 @@
     "Comedy",
     "School",
     "Shounen",
-    "Super Power"
+    "Super Power",
+    "Supernatural"
   ],
   "studios": [
     "Madhouse"
   ],
-  "producers": [],
+  "producers": [
+    "NHK",
+    "NHK Enterprises"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1667/161489l.jpg",
     "banner": null,
-    "color": null
+    "color": "#5daef1"
   },
   "trailer": null,
   "synopsis": "Mami Sakura is an ordinary middle school student who suddenly awakens to psychic powers. Unable to ignore people in need, she becomes involved in various incidents and tries to resolve them with the help of her intelligent classmate Kazuo Takahata and her pet, Kompoko.\n\n(Source: MAL News)",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 3023,
+      "title": {
+        "romaji": "Esper Mami",
+        "english": null,
+        "native": "エスパー魔美"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/3023.jpg",
+      "format": "TV",
+      "episodes": 119,
+      "seasonYear": 1987,
+      "relationType": "ALTERNATIVE"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-06T12:22:19.470Z",
+    "lastFetched": "2026-12-08T00:27:10.374Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

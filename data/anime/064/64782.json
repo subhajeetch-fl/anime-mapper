@@ -33,12 +33,16 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-11T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Mondays",
+    "time": "23:00",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -58,7 +62,7 @@
     "Pony Canyon"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1329/160410l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1410/161560l.jpg",
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/214969-2bnp3HW1jvL5.jpg",
     "color": "#932843"
   },
@@ -446,7 +450,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-06T02:17:18.098Z",
+    "lastFetched": "2026-12-08T00:21:56.468Z",
     "sourcesUsed": [
       "mal",
       "anilist",

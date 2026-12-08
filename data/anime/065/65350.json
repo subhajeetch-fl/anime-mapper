@@ -63,11 +63,15 @@
   ],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1806/160941l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1806/160941l.jpg",
     "banner": null,
     "color": "#e4ae86"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "6ssyGUZNrEk",
+    "url": "https://www.youtube.com/watch?v=6ssyGUZNrEk",
+    "thumbnail": "https://i.ytimg.com/vi/6ssyGUZNrEk/hqdefault.jpg"
+  },
   "synopsis": "Fourth season of Spy x Family.",
   "sequence": [
     {
@@ -308,7 +312,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-06T02:20:31.955Z",
+    "lastFetched": "2026-12-08T00:25:10.025Z",
     "sourcesUsed": [
       "mal",
       "anilist",

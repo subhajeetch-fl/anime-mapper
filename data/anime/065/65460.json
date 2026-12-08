@@ -18,7 +18,7 @@
     "notify": null
   },
   "title": {
-    "romaji": "Trouble-ka 2099",
+    "romaji": "Trouble ka 2099",
     "english": "Trouble Division 2099",
     "native": "トラブル課2099",
     "synonyms": []
@@ -33,11 +33,11 @@
     "from": "2026-07-25T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
+  "season": "summer",
+  "year": 2026,
   "broadcast": null,
   "nextAiringEpisode": null,
-  "rating": null,
+  "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
     "anilistScore": null,
@@ -59,15 +59,15 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-29T12:21:48.743Z",
+    "lastFetched": "2026-12-08T00:25:35.453Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist (not in ID mappings)"
+      "anilist (not in ID mappings)",
+      "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1
   }
