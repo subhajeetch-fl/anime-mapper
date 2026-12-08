@@ -30,12 +30,16 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-09T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Saturdays",
+    "time": "23:45",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -66,9 +70,9 @@
     "color": "#aed678"
   },
   "trailer": {
-    "youtubeId": "ZoVtjJsdyB4",
-    "url": "https://www.youtube.com/watch?v=ZoVtjJsdyB4",
-    "thumbnail": "https://i.ytimg.com/vi/ZoVtjJsdyB4/hqdefault.jpg"
+    "youtubeId": "UcqvcRTlY8M",
+    "url": "https://www.youtube.com/watch?v=UcqvcRTlY8M",
+    "thumbnail": "https://i.ytimg.com/vi/UcqvcRTlY8M/hqdefault.jpg"
   },
   "synopsis": "Living in Asagaya, 29-year-old Hiroto Ikuta spends his days working at his part-time job and chatting with the locals. He likes visiting Hanae Wada most, a grumpy yet kind elderly woman whom Hiroto calls \"Granny.\" Hiroto's time with Granny is sadly cut short when she passes away from a heart attack. To his surprise, Hiroto inherits Granny's house as she never married or had children.\n\nThree months later, 18-year-old Natsumi Kobayashi moves from her hometown to attend art school. With nowhere else to go, she stays with her cousin Hiroto, whom she has not seen in years. Despite their opposing personalities, the pair begin living under the same roof as they struggle through their seemingly mundane lives.\n\n[Written by MAL Rewrite]",
   "sequence": [],
@@ -279,7 +283,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-30T23:57:44.107Z",
+    "lastFetched": "2026-12-08T11:18:39.020Z",
     "sourcesUsed": [
       "mal",
       "anilist",
