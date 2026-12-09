@@ -3,7 +3,7 @@
   "idMal": 65569,
   "mappings": {
     "mal": 65569,
-    "anilist": null,
+    "anilist": 212960,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,16 +11,16 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65569,
     "livechart": null,
     "animeplanet": null,
-    "anisearch": null,
+    "anisearch": 22091,
     "notify": null
   },
   "title": {
     "romaji": "Kounai de Ichiban Kawaikute Ichiban Oppai ga Dekakute Ichiban Okazu ni Sareteru Ichiban Sukebe na Etou-san",
     "english": null,
-    "native": "校内で一番可愛いくて一番おっぱいがデカくて一番オカズにされてる一番スケベな江藤さん",
+    "native": "校内で一番可愛くて一番おっぱいがデカくて一番オカズにされてる一番スケベな江藤さん",
     "synonyms": []
   },
   "type": "OVA",
@@ -36,7 +36,10 @@
   "season": "winter",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1804172400
+  },
   "rating": "Rx - Hentai",
   "score": {
     "malScore": null,
@@ -46,28 +49,32 @@
   "genres": [
     "Hentai"
   ],
-  "studios": [],
-  "producers": [],
+  "studios": [
+    "New Generation",
+    "NewGeneration"
+  ],
+  "producers": [
+    "Mary Jane"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1876/161418l.jpg",
     "banner": null,
-    "color": null
+    "color": "#f1d6bb"
   },
   "trailer": null,
   "synopsis": null,
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-06T12:22:13.618Z",
+    "lastFetched": "2026-12-09T05:19:05.918Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

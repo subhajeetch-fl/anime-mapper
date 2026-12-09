@@ -33,13 +33,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-10T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Sundays",
+    "time": "23:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799589600
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -57,17 +64,18 @@
     "Tsumugi Akita Anime Lab"
   ],
   "producers": [
-    "Bandai Namco Filmworks"
+    "Bandai Namco Filmworks",
+    "Lantis"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1036/159135l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1589/161591l.jpg",
     "banner": null,
-    "color": "#e443a1"
+    "color": "#f1ae43"
   },
   "trailer": {
-    "youtubeId": "AgwEj6-rVdw",
-    "url": "https://www.youtube.com/watch?v=AgwEj6-rVdw",
-    "thumbnail": "https://i.ytimg.com/vi/AgwEj6-rVdw/hqdefault.jpg"
+    "youtubeId": "ohwH_V7nhqE",
+    "url": "https://www.youtube.com/watch?v=ohwH_V7nhqE",
+    "thumbnail": "https://i.ytimg.com/vi/ohwH_V7nhqE/hqdefault.jpg"
   },
   "synopsis": "\"You are not the real saint; you're nothing but a fake!\"\n\nI, Eliane, am suddenly exiled. Not only that, my engagement was also annulled by Claude, who was both my fiancé and the first prince of my country. Claude claims that Leticia is the \"real saint,\" but I know from the beginning, she is the woman he has been cheating on me with. So here I am, sharing his wish to cancel our engagement.\n\nBut is exiling me truly a wise decision, I wonder? Exiling this me, the actual \"real saint\" who has been setting up barriers and supporting this kingdom from shadows? Maybe, just maybe, dragons and archdemons will invade my kingdom starting from tomorrow. Who knows—not like it's any of my business anymore. I have abandoned my own country and have thus decided to have a peaceful life. Meanwhile, the kingdom, which has lost its true saint, is on the path to ruin.\n\n(Source: Shousetsuka ni Narou, translated)",
   "sequence": [],
@@ -448,7 +456,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-07T02:38:35.563Z",
+    "lastFetched": "2026-12-09T05:28:19.885Z",
     "sourcesUsed": [
       "mal",
       "anilist",

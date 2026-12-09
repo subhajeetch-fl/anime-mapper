@@ -38,7 +38,11 @@
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Mondays",
+    "time": "22:00",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -62,9 +66,9 @@
     "color": "#fef10d"
   },
   "trailer": {
-    "youtubeId": "yqvAv5li9Pw",
-    "url": "https://www.youtube.com/watch?v=yqvAv5li9Pw",
-    "thumbnail": "https://i.ytimg.com/vi/yqvAv5li9Pw/hqdefault.jpg"
+    "youtubeId": "hELUzP0tcAg",
+    "url": "https://www.youtube.com/watch?v=hELUzP0tcAg",
+    "thumbnail": "https://i.ytimg.com/vi/hELUzP0tcAg/hqdefault.jpg"
   },
   "synopsis": "Wim Strauss is a \"granting caster\"—a support mage who can increase the strength of his allies through the power of his spells. It's a useful talent, but since it can't be used directly in battle, it gets zero respect from the other members of his party. As far as they're concerned, support magic is dead weight. It isn't long before they toss him out on his ear, leaving Wim to wonder if his career as an adventurer is over.\n\nLucky for Wim, he has one big chance: his childhood friend Heidemarie is able to get him an audition with her elite A-rank party, Nachtlibelle. The two of them know his magic is good for more than just menial backup, but now he'll have to prove it. It's time to show the world that support mages can do more than just stand on the back lines!\n\n(Source: Seven Seas Entertainment)",
   "sequence": [],
@@ -445,7 +449,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-07T02:33:50.738Z",
+    "lastFetched": "2026-12-09T05:23:29.565Z",
     "sourcesUsed": [
       "mal",
       "anilist",
