@@ -35,15 +35,19 @@
   },
   "season": "fall",
   "year": 2026,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Sundays",
+    "time": "00:30",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": {
     "episode": 11,
     "airingAt": 1797178620
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 5.83,
-    "anilistScore": 4.2,
+    "malScore": 5.77,
+    "anilistScore": 4.1,
     "kitsuRating": null
   },
   "genres": [
@@ -82,7 +86,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-08T00:24:07.762Z",
+    "lastFetched": "2026-12-10T01:24:21.037Z",
     "sourcesUsed": [
       "mal",
       "anilist",

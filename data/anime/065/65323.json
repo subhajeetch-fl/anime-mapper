@@ -30,13 +30,20 @@
   "episodeCount": 18,
   "episodeLength": null,
   "aired": {
-    "from": "2026-12-01T00:00:00+00:00",
+    "from": "2026-12-27T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Fridays",
+    "time": "23:30",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1798362000
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -63,14 +70,14 @@
     "Twin Engine"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1042/160880l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1894/161604l.jpg",
     "banner": null,
-    "color": "#e4865d"
+    "color": null
   },
   "trailer": {
-    "youtubeId": "ZHtSRbvQRMQ",
-    "url": "https://www.youtube.com/watch?v=ZHtSRbvQRMQ",
-    "thumbnail": "https://i.ytimg.com/vi/ZHtSRbvQRMQ/hqdefault.jpg"
+    "youtubeId": "gpmQFJ8Rvh8",
+    "url": "https://www.youtube.com/watch?v=gpmQFJ8Rvh8",
+    "thumbnail": "https://i.ytimg.com/vi/gpmQFJ8Rvh8/hqdefault.jpg"
   },
   "synopsis": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives.\n\n[Written by MAL Rewrite]",
   "sequence": [],
@@ -383,7 +390,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-22T12:09:53.153Z",
+    "lastFetched": "2026-12-10T01:25:12.212Z",
     "sourcesUsed": [
       "mal",
       "anilist",
