@@ -55,7 +55,7 @@
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 8.59,
+    "malScore": 8.58,
     "anilistScore": 8.5,
     "kitsuRating": null
   },
@@ -344,7 +344,9 @@
       "length": 25,
       "airDate": "2026-12-11",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Utage",
+        "ja": "宴"
       },
       "tvdbShowId": 431162,
       "tvdbId": 12009020,
@@ -352,7 +354,7 @@
       "episodeNumber": 11,
       "absoluteEpisodeNumber": 59,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12009020/screencap/6b1a7716d6102.jpg"
     },
     "12": {
       "episode": "12",
@@ -488,10 +490,40 @@
       "absoluteEpisodeNumber": null,
       "runtime": 2,
       "image": "https://artworks.thetvdb.com/banners/v4/episode/12106663/screencap/6b049e7393707.jpg"
+    },
+    "S9": {
+      "episode": "S9",
+      "length": 2,
+      "airDate": "2026-11-30",
+      "title": {
+        "en": "Maomao no Hitorigoto Episode 57"
+      },
+      "tvdbShowId": 431162,
+      "tvdbId": 12116124,
+      "seasonNumber": 0,
+      "episodeNumber": 60,
+      "absoluteEpisodeNumber": null,
+      "runtime": 2,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12116124/screencap/6b0df76d412e4.jpg"
+    },
+    "S10": {
+      "episode": "S10",
+      "length": 2,
+      "airDate": "2026-12-07",
+      "title": {
+        "en": "Maomao no Hitorigoto Episode 58"
+      },
+      "tvdbShowId": 431162,
+      "tvdbId": 12125455,
+      "seasonNumber": 0,
+      "episodeNumber": 61,
+      "absoluteEpisodeNumber": null,
+      "runtime": 2,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12125455/screencap/6b168299cc5f4.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-06T19:24:10.288Z",
+    "lastFetched": "2026-12-11T03:53:19.318Z",
     "sourcesUsed": [
       "mal",
       "anilist",

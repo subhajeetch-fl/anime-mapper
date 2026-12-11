@@ -22,15 +22,16 @@
     "english": "The Apothecary Diaries Movie",
     "native": "薬屋のひとりごと 亡妃の秘宝",
     "synonyms": [
-      "The Apothecary Diaries Movie"
+      "The Apothecary Diaries Movie",
+      "Diários de uma Apotecária: O Tesouro da Falecida Dama"
     ]
   },
   "type": "Movie",
   "source": "Light novel",
-  "status": "Not yet aired",
+  "status": "Finished Airing",
   "airing": false,
   "episodeCount": 1,
-  "episodeLength": 120,
+  "episodeLength": 119,
   "aired": {
     "from": "2026-12-11T00:00:00+00:00",
     "to": "2026-12-11T00:00:00+00:00"
@@ -38,10 +39,7 @@
   "season": "fall",
   "year": 2026,
   "broadcast": null,
-  "nextAiringEpisode": {
-    "episode": 1,
-    "airingAt": 1796914800
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -52,10 +50,7 @@
     "Drama",
     "Historical",
     "Medical",
-    "Mystery",
-    "Seinen",
-    "China",
-    "Romance"
+    "Mystery"
   ],
   "studios": [
     "OLM",
@@ -108,15 +103,16 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-07T02:29:46.077Z",
+    "lastFetched": "2026-12-11T03:56:24.751Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "kitsu (skipped - not needed)"
+    ],
     "dataVersion": 1
   }
 }
