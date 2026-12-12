@@ -34,13 +34,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-06T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Wednesdays",
+    "time": "01:29",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799598540
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -59,20 +66,20 @@
     "Asmik Ace"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1103/158697l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1174/161678l.jpg",
     "banner": null,
-    "color": "#fec928"
+    "color": "#e49335"
   },
   "trailer": {
-    "youtubeId": "fmafMZNXeHw",
-    "url": "https://www.youtube.com/watch?v=fmafMZNXeHw",
-    "thumbnail": "https://i.ytimg.com/vi/fmafMZNXeHw/hqdefault.jpg"
+    "youtubeId": "r3LJQQ7y_w0",
+    "url": "https://www.youtube.com/watch?v=r3LJQQ7y_w0",
+    "thumbnail": "https://i.ytimg.com/vi/r3LJQQ7y_w0/hqdefault.jpg"
   },
   "synopsis": "Meet Juntaro, a Japanese fishing addict who was born and raised in what is perceived to be one of the roughest parts of Japan. It is through his lens where you can experience various parts of the world, their culture, and of course their food. He particularly loves to visit countries and cities that are also believed to be highly dangerous due to his personal belief that they will absolutely have delicious food. Because this was intended for a Japanese audience, you will also get to witness various worldviews unique to Japan alongside it all. There's just one problem: he has extreme brainrot and views the world through a cute anime girl filter.\n\n(Source: MU)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-21T14:23:04.280Z",
+    "lastFetched": "2026-12-12T03:53:05.339Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

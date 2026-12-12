@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Not yet aired",
-  "airing": false,
+  "status": "Currently Airing",
+  "airing": true,
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
@@ -39,7 +39,11 @@
   },
   "season": null,
   "year": null,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Wednesdays",
+    "time": "00:30",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
@@ -460,7 +464,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-09T05:27:34.841Z",
+    "lastFetched": "2026-12-12T03:54:05.292Z",
     "sourcesUsed": [
       "mal",
       "anilist",

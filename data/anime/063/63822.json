@@ -34,12 +34,16 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-13T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Wednesdays",
+    "time": "00:30",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
@@ -89,7 +93,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-09T05:23:55.427Z",
+    "lastFetched": "2026-12-12T03:50:28.084Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
