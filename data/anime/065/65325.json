@@ -28,10 +28,10 @@
   },
   "type": "ONA",
   "source": "Web manga",
-  "status": "Not yet aired",
-  "airing": false,
+  "status": "Currently Airing",
+  "airing": true,
   "episodeCount": null,
-  "episodeLength": null,
+  "episodeLength": 6,
   "aired": {
     "from": "2026-12-11T00:00:00+00:00",
     "to": null
@@ -43,7 +43,7 @@
     "episode": 1,
     "airingAt": 1798992000
   },
-  "rating": null,
+  "rating": "R+ - Mild Nudity",
   "score": {
     "malScore": null,
     "anilistScore": null,
@@ -452,7 +452,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-08T00:25:03.564Z",
+    "lastFetched": "2026-12-13T02:37:02.913Z",
     "sourcesUsed": [
       "mal",
       "anilist",
@@ -460,6 +460,7 @@
       "zenshin"
     ],
     "missingSources": [
+      "kitsu (skipped - not needed)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1
