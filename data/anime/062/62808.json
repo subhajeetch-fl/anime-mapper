@@ -31,15 +31,19 @@
   "source": "Manga",
   "status": "Not yet aired",
   "airing": false,
-  "episodeCount": null,
+  "episodeCount": 12,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-07T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Thursdays",
+    "time": "21:30",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -451,7 +455,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-21T17:40:25.841Z",
+    "lastFetched": "2026-12-14T02:26:33.458Z",
     "sourcesUsed": [
       "mal",
       "anilist",

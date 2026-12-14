@@ -34,13 +34,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-10T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Sundays",
+    "time": "22:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799586000
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -61,14 +68,14 @@
     "DMM pictures"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1987/156076l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1692/161676l.jpg",
     "banner": null,
-    "color": "#d69378"
+    "color": "#e4bb86"
   },
   "trailer": {
-    "youtubeId": "D9XV4WQ7ok0",
-    "url": "https://www.youtube.com/watch?v=D9XV4WQ7ok0",
-    "thumbnail": "https://i.ytimg.com/vi/D9XV4WQ7ok0/hqdefault.jpg"
+    "youtubeId": "gVausulga54",
+    "url": "https://www.youtube.com/watch?v=gVausulga54",
+    "thumbnail": "https://i.ytimg.com/vi/gVausulga54/hqdefault.jpg"
   },
   "synopsis": "Elementary schooler Tsubaki is head over heels for his childhood friend, Yuu, a gentle and easygoing high schooler. Though Yuu always treats him with care, he can't help but see Tsubaki as just a kid. But Tsubaki is determined—\"I'll grow up fast and make Yuu-nii happy!\" With youthful determination and an earnest heart, Tsubaki's love story is just beginning—a heartfelt tale of innocence, admiration, and the bonds that grow over time.\n\n(Source: MAL News)",
   "sequence": [],
@@ -636,7 +643,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-06T19:22:34.077Z",
+    "lastFetched": "2026-12-14T02:21:56.383Z",
     "sourcesUsed": [
       "mal",
       "anilist",

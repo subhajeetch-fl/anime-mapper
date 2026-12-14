@@ -46,8 +46,8 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 11,
-    "airingAt": 1797165000
+    "episode": 12,
+    "airingAt": 1797769800
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
@@ -268,7 +268,9 @@
       "length": 25,
       "airDate": "2026-12-13",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Shuugeki",
+        "ja": "襲撃"
       },
       "tvdbShowId": 459942,
       "tvdbId": 12018307,
@@ -276,7 +278,7 @@
       "episodeNumber": 11,
       "absoluteEpisodeNumber": 11,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12018307/screencap/6b1e01ec43a7c.jpg"
     },
     "12": {
       "episode": "12",
@@ -292,10 +294,25 @@
       "absoluteEpisodeNumber": 12,
       "runtime": 24,
       "image": null
+    },
+    "13": {
+      "episode": "13",
+      "length": 25,
+      "airDate": "2026-12-27",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 459942,
+      "tvdbId": 12041617,
+      "seasonNumber": 1,
+      "episodeNumber": 13,
+      "absoluteEpisodeNumber": 13,
+      "runtime": 24,
+      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-11T03:51:09.183Z",
+    "lastFetched": "2026-12-14T02:21:22.668Z",
     "sourcesUsed": [
       "mal",
       "anilist",

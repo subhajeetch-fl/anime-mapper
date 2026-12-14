@@ -32,12 +32,16 @@
   "episodeCount": 13,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-05T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Tuesdays",
+    "time": "23:00",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -59,14 +63,14 @@
     "KADOKAWA"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1327/155810l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1903/161848l.jpg",
     "banner": null,
-    "color": "#e4d6ae"
+    "color": null
   },
   "trailer": {
-    "youtubeId": "7ja8PqzctBg",
-    "url": "https://www.youtube.com/watch?v=7ja8PqzctBg",
-    "thumbnail": "https://i.ytimg.com/vi/7ja8PqzctBg/hqdefault.jpg"
+    "youtubeId": "KM5nCIwvmbQ",
+    "url": "https://www.youtube.com/watch?v=KM5nCIwvmbQ",
+    "thumbnail": "https://i.ytimg.com/vi/KM5nCIwvmbQ/hqdefault.jpg"
   },
   "synopsis": "Matsurika, a lady-in-waiting in the imperial palace, has a special talent—an excellent memory. One day, she is asked to act as a practice partner for a nobleman's arranged meeting, only to discover that her partner is none other than Emperor Hakuyou himself, who wished to try a matchmaking meeting. Impressed by her skill, the emperor unexpectedly tells her to \"go pass the imperial examination first.\" Thus begins the tale of a girl singled out by the emperor in this Chinese-style Cinderella story.\n\n(Source: MAL News)",
   "sequence": [],
@@ -447,7 +451,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-06T19:25:54.491Z",
+    "lastFetched": "2026-12-14T02:25:16.838Z",
     "sourcesUsed": [
       "mal",
       "anilist",

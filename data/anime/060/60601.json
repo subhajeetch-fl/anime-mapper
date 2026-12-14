@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -44,13 +44,10 @@
     "time": "23:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797172200
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.32,
+    "malScore": 7.35,
     "anilistScore": 6.8,
     "kitsuRating": null
   },
@@ -74,7 +71,7 @@
     "Dentsu"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1533/159859l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1533/159859l.webp",
     "banner": null,
     "color": "#d6f1c9"
   },
@@ -103,7 +100,7 @@
     "1": {
       "episode": "1",
       "length": 25,
-      "airDate": "2026-09-27",
+      "airDate": "2026-09-28",
       "title": {
         "en": "Headman",
         "romaji": "Gunchou",
@@ -292,7 +289,9 @@
       "length": 25,
       "airDate": "2026-12-13",
       "title": {
-        "en": null
+        "en": "Reunion",
+        "romaji": "Saikai",
+        "ja": "再会"
       },
       "tvdbShowId": 434704,
       "tvdbId": 12006504,
@@ -300,11 +299,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 36,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12006504/screencap/6b1dff2f8c44e.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-11T03:50:55.968Z",
+    "lastFetched": "2026-12-14T02:21:09.513Z",
     "sourcesUsed": [
       "mal",
       "anilist",

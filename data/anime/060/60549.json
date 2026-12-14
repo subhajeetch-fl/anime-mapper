@@ -30,13 +30,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-10T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Sundays",
+    "time": "01:30",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799512200
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -53,7 +60,7 @@
   ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1036/156074l.jpg",
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185697-wvEOagVz38ck.jpg",
+    "banner": null,
     "color": "#5dbbf1"
   },
   "trailer": {
@@ -627,7 +634,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-23T22:40:23.094Z",
+    "lastFetched": "2026-12-14T02:20:59.191Z",
     "sourcesUsed": [
       "mal",
       "anilist",

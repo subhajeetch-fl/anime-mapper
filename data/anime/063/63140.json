@@ -27,13 +27,13 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
-  "episodeCount": null,
+  "status": "Finished Airing",
+  "airing": false,
+  "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
     "from": "2026-10-03T00:00:00+00:00",
-    "to": null
+    "to": "2026-12-12T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
@@ -42,14 +42,11 @@
     "time": "22:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797082200
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.55,
-    "anilistScore": 7.4,
+    "malScore": 7.65,
+    "anilistScore": 7.6,
     "kitsuRating": null
   },
   "genres": [
@@ -291,7 +288,9 @@
       "length": 25,
       "airDate": "2026-12-19",
       "title": {
-        "en": null
+        "en": "And So a New Journey to Defeat the Goddess Begins!",
+        "romaji": "Soshite Megami Datou no Arata naru Tabi ni Deru no Datta!",
+        "ja": "そして女神打倒の新たなる旅に出るのだった!"
       },
       "tvdbShowId": 453694,
       "tvdbId": 12003755,
@@ -299,11 +298,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 24,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12003755/screencap/6b1d56b67436b.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-12T03:47:31.767Z",
+    "lastFetched": "2026-12-14T02:28:07.118Z",
     "sourcesUsed": [
       "mal",
       "anilist",
