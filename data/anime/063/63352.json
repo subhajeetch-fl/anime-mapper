@@ -43,12 +43,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 37,
-    "airingAt": 1797121800
+    "episode": 38,
+    "airingAt": 1797726600
   },
   "rating": "PG - Children",
   "score": {
-    "malScore": 6.14,
+    "malScore": 6.12,
     "anilistScore": 5.8,
     "kitsuRating": null
   },
@@ -718,7 +718,7 @@
       "tvdbId": 12115279,
       "seasonNumber": 1,
       "episodeNumber": 36,
-      "absoluteEpisodeNumber": null,
+      "absoluteEpisodeNumber": 36,
       "runtime": 24,
       "image": "https://artworks.thetvdb.com/banners/v4/episode/12115279/screencap/6b0d6ff973e59.jpg"
     },
@@ -735,7 +735,7 @@
       "tvdbId": 12128086,
       "seasonNumber": 1,
       "episodeNumber": 37,
-      "absoluteEpisodeNumber": null,
+      "absoluteEpisodeNumber": 37,
       "runtime": 24,
       "image": "https://artworks.thetvdb.com/banners/v4/episode/12128086/screencap/6b18db76a5fbb.jpg"
     },
@@ -744,15 +744,17 @@
       "length": 25,
       "airDate": "2026-12-20",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Hirogare! Pri Tomo no Wa",
+        "ja": "ひろがれ! プリトモの輪"
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 474655,
+      "tvdbId": 12134640,
+      "seasonNumber": 1,
       "episodeNumber": 38,
       "absoluteEpisodeNumber": null,
-      "runtime": null,
-      "image": null
+      "runtime": 24,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12134640/screencap/6b1febcc860fd.jpg"
     },
     "39": {
       "episode": "39",
@@ -786,7 +788,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-12T03:48:44.532Z",
+    "lastFetched": "2026-12-15T08:08:13.557Z",
     "sourcesUsed": [
       "mal",
       "anilist",

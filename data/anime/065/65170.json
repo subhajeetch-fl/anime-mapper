@@ -30,14 +30,14 @@
   "episodeCount": null,
   "episodeLength": 1,
   "aired": {
-    "from": "2026-01-11T00:00:00+00:00",
+    "from": "2026-12-11T00:00:00+00:00",
     "to": null
   },
-  "season": "winter",
+  "season": "fall",
   "year": 2026,
   "broadcast": null,
   "nextAiringEpisode": null,
-  "rating": null,
+  "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
     "anilistScore": null,
@@ -66,15 +66,16 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T02:36:12.294Z",
+    "lastFetched": "2026-12-15T08:17:20.513Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "kitsu (skipped - not needed)"
+    ],
     "dataVersion": 1
   }
 }

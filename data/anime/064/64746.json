@@ -47,7 +47,10 @@
     "time": "07:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799532000
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -69,7 +72,11 @@
     "banner": null,
     "color": "#e45043"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "RghB387JEVQ",
+    "url": "https://www.youtube.com/watch?v=RghB387JEVQ",
+    "thumbnail": "https://i.ytimg.com/vi/RghB387JEVQ/hqdefault.jpg"
+  },
   "synopsis": "Stop-motion anime of the IDOLiSH7 franchise's Mofmof mini characters' Mofmof Parade (or MofPara for short) project.\n\nMofmof are fluffy creatures who live on a mysterious planet somewhere in space. From time to time, these idiosyncratic, curious creatures even try invading Earth.\n\n(Source: ANN)",
   "sequence": [
     {
@@ -463,7 +470,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-12T03:55:13.545Z",
+    "lastFetched": "2026-12-15T08:14:56.175Z",
     "sourcesUsed": [
       "mal",
       "anilist",

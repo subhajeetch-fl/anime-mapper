@@ -31,7 +31,7 @@
   "source": "Light novel",
   "status": "Not yet aired",
   "airing": false,
-  "episodeCount": null,
+  "episodeCount": 12,
   "episodeLength": null,
   "aired": {
     "from": "2027-01-13T00:00:00+00:00",
@@ -44,7 +44,10 @@
     "time": "00:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799767800
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -71,9 +74,9 @@
     "color": "#5da1e4"
   },
   "trailer": {
-    "youtubeId": "twGVFfRI-7s",
-    "url": "https://www.youtube.com/watch?v=twGVFfRI-7s",
-    "thumbnail": "https://i.ytimg.com/vi/twGVFfRI-7s/hqdefault.jpg"
+    "youtubeId": "Ym-Wgdx_hvk",
+    "url": "https://www.youtube.com/watch?v=Ym-Wgdx_hvk",
+    "thumbnail": "https://i.ytimg.com/vi/Ym-Wgdx_hvk/hqdefault.jpg"
   },
   "synopsis": "Second season of Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta.",
   "sequence": [
@@ -93,7 +96,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-12T03:50:28.084Z",
+    "lastFetched": "2026-12-15T08:09:57.260Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Not yet aired",
+  "airing": false,
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
@@ -39,11 +39,7 @@
   },
   "season": null,
   "year": null,
-  "broadcast": {
-    "day": "Wednesdays",
-    "time": "00:30",
-    "timezone": "Asia/Tokyo"
-  },
+  "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
@@ -62,7 +58,7 @@
     "OVERLAP"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1503/158878l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1503/158878l.jpg",
     "banner": null,
     "color": "#f1865d"
   },
@@ -464,7 +460,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-12T03:54:05.292Z",
+    "lastFetched": "2026-12-15T08:13:47.849Z",
     "sourcesUsed": [
       "mal",
       "anilist",

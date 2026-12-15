@@ -30,8 +30,8 @@
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -45,14 +45,11 @@
     "time": "23:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797172200
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.74,
-    "anilistScore": 7.9,
+    "malScore": 7.86,
+    "anilistScore": 8,
     "kitsuRating": null
   },
   "genres": [
@@ -278,7 +275,9 @@
       "length": 24,
       "airDate": "2026-12-18",
       "title": {
-        "en": null
+        "en": "Satisfy",
+        "romaji": "Satisfy",
+        "ja": "サティスファイ"
       },
       "tvdbShowId": 478752,
       "tvdbId": 12015288,
@@ -286,11 +285,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12015288/screencap/6b1e05cd4e098.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-12T03:52:04.582Z",
+    "lastFetched": "2026-12-15T08:11:33.784Z",
     "sourcesUsed": [
       "mal",
       "anilist",
