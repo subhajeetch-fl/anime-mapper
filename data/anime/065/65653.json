@@ -3,7 +3,7 @@
   "idMal": 65653,
   "mappings": {
     "mal": 65653,
-    "anilist": null,
+    "anilist": 220733,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,14 +11,14 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
-    "animeplanet": null,
+    "shikimori": 65653,
+    "livechart": 13972,
+    "animeplanet": "the-cynical-knight-and-gentle-princess-building-fairy-homes-and-a-life-together",
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi",
+    "romaji": "Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
     "english": null,
     "native": "ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち",
     "synonyms": [
@@ -48,30 +48,30 @@
   "genres": [
     "Fantasy",
     "Shounen",
-    "Slice of Life"
+    "Slice of Life",
+    "Romance"
   ],
   "studios": [],
   "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1543/161585l.jpg",
     "banner": null,
-    "color": null
+    "color": "#ffa135"
   },
   "trailer": null,
   "synopsis": "The knight Lux fully intended to decline the engagement to Princess Cronya, despite the request coming from her father, the king himself. However, upon arriving, he's surprised to find that the princess is a bit eccentric, living in an old, run-down castle. Soon, they discover they share a secret and begin a new life together—building tiny homes for fairies!\n\n(Source: Square Enix)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:40.655Z",
+    "lastFetched": "2026-12-16T05:24:17.835Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

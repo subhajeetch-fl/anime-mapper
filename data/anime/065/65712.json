@@ -3,22 +3,22 @@
   "idMal": 65712,
   "mappings": {
     "mal": 65712,
-    "anilist": null,
-    "anidb": null,
+    "anilist": 220957,
+    "anidb": 20607,
     "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65712,
+    "livechart": 13990,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Futsuu no Keion-bu",
+    "romaji": "Futsuu no Keionbu",
     "english": null,
     "native": "ふつうの軽音部",
     "synonyms": [
@@ -50,33 +50,35 @@
     "Drama",
     "Music",
     "School",
-    "Shounen"
+    "Shounen",
+    "Slice of Life"
   ],
   "studios": [
     "A-1 Pictures",
     "Psyde Kick Studio"
   ],
-  "producers": [],
+  "producers": [
+    "Aniplex"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1035/161823l.jpg",
     "banner": null,
-    "color": null
+    "color": "#f1bb50"
   },
   "trailer": null,
   "synopsis": "With a brand-new guitar in hand and a passion for classic rock, Chihiro Hatono takes her first step towards greatness. Or, her idea of greatness. Now that Hatono is finally in high school, she is eager to join the Light Music Club—along with a bunch of other starstruck freshmen! Awkward and super introverted, Hatono doesn't seem like the type to dream about being a rockstar, but she's got big plans. But first, she's gotta get her band together.\n\n(Source: Seven Seas Entertainment)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:57.985Z",
+    "lastFetched": "2026-12-16T05:24:37.456Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

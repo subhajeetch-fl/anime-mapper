@@ -5,14 +5,14 @@
     "mal": 65695,
     "anilist": null,
     "anidb": null,
-    "kitsu": null,
-    "simkl": null,
+    "kitsu": 51266,
+    "simkl": 3369046,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65695,
+    "livechart": 13979,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
@@ -221,13 +221,13 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-13T18:12:53.648Z",
+    "lastFetched": "2026-12-16T05:24:36.177Z",
     "sourcesUsed": [
       "mal",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
       "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],

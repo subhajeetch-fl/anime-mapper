@@ -31,18 +31,22 @@
   "source": "Light novel",
   "status": "Not yet aired",
   "airing": false,
-  "episodeCount": null,
+  "episodeCount": 12,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-13T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Wednesdays",
+    "time": "22:30",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": {
     "episode": 1,
-    "airingAt": 1799244000
+    "airingAt": 1799847000
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
@@ -68,7 +72,7 @@
     "KADOKAWA"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1582/159858l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1901/162064l.jpg",
     "banner": null,
     "color": "#e4bbf1"
   },
@@ -77,7 +81,7 @@
     "url": "https://www.youtube.com/watch?v=DAXn92SSHIo",
     "thumbnail": "https://i.ytimg.com/vi/DAXn92SSHIo/hqdefault.jpg"
   },
-  "synopsis": "Season two of Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+  "synopsis": "Second season of Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru.",
   "sequence": [
     {
       "malId": 47790,
@@ -504,7 +508,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-02T16:45:02.933Z",
+    "lastFetched": "2026-12-16T05:28:45.800Z",
     "sourcesUsed": [
       "mal",
       "anilist",

@@ -3,7 +3,7 @@
   "idMal": 65675,
   "mappings": {
     "mal": 65675,
-    "anilist": null,
+    "anilist": 220817,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,8 +11,8 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65675,
+    "livechart": 13975,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
@@ -50,7 +50,9 @@
     "Love Status Quo",
     "Romance",
     "School",
-    "Seinen"
+    "Seinen",
+    "Ecchi",
+    "Slice of Life"
   ],
   "studios": [],
   "producers": [],
@@ -64,16 +66,15 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:46.366Z",
+    "lastFetched": "2026-12-16T05:24:24.566Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

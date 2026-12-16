@@ -3,7 +3,7 @@
   "idMal": 65663,
   "mappings": {
     "mal": 65663,
-    "anilist": null,
+    "anilist": 220760,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,16 +11,16 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65663,
+    "livechart": 13974,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Sekigan Sekiwan Sekkyaku no Majutsushi",
+    "romaji": "Sekigan, Sekiwan, Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-Nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai Dake nanoni",
     "english": null,
-    "native": "隻眼・隻腕・隻脚の魔術師",
+    "native": "隻眼・隻腕・隻脚の魔術師〜森の小屋に籠っていたら早2000年。気づけば魔神と呼ばれていた。僕はただ魔術の探求をしたいだけなのに",
     "synonyms": [
       "The One-Eyed, One-Armed, One-Legged Sorcerer"
     ]
@@ -47,30 +47,30 @@
   },
   "genres": [
     "Adventure",
-    "Fantasy"
+    "Fantasy",
+    "Action"
   ],
   "studios": [],
   "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1197/161602l.jpg",
     "banner": null,
-    "color": null
+    "color": "#f1ae28"
   },
   "trailer": null,
   "synopsis": "As a young boy, Ains tragically witnessed his village being burnt to the ground by enemy forces. By the time rescue arrived, he lost his right arm, left leg, and right eye. Despite such misfortune, his only concern was the magic he saw for the first time among the debris. In order to study it, he withdrew from society and secluded himself in a cabin in the woods for two thousand years. When he finally emerges as an all-powerful mage, his childhood village has transformed into a sprawling city. But that's not all! The scribbled notes he left behind have become the \"Original Scripture,\" and he's infamously known as the \"Demon God.\" Can Ains find his place in the world after millennia have passed?\n\n(Source: Seven Seas Entertainment)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:43.687Z",
+    "lastFetched": "2026-12-16T05:24:22.071Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

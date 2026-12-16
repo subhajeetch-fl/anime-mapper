@@ -3,17 +3,17 @@
   "idMal": 65680,
   "mappings": {
     "mal": 65680,
-    "anilist": null,
-    "anidb": null,
+    "anilist": 220827,
+    "anidb": 20598,
     "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
-    "animeplanet": null,
+    "shikimori": 65680,
+    "livechart": 13976,
+    "animeplanet": "tsumiki-ogamis-not-so-ordinary-life",
     "anisearch": null,
     "notify": null
   },
@@ -22,7 +22,8 @@
     "english": "Tsumiki Ogami & the Strange Everyday Life.",
     "native": "尾守つみきと奇日常。",
     "synonyms": [
-      "Tsumiki Ogami's Not-So-Ordinary Life"
+      "Tsumiki Ogami's Not-So-Ordinary Life",
+      "Tsumiki Ogami & the Strange Everyday Life."
     ]
   },
   "type": "TV",
@@ -52,32 +53,39 @@
     "Romance",
     "School",
     "Shounen",
-    "Urban Fantasy"
+    "Urban Fantasy",
+    "Comedy",
+    "Supernatural"
   ],
   "studios": [
     "A-1 Pictures"
   ],
-  "producers": [],
+  "producers": [
+    "Aniplex"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1011/161664l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e45d78"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "eDZv3v3qkvY",
+    "url": "https://www.youtube.com/watch?v=eDZv3v3qkvY",
+    "thumbnail": "https://i.ytimg.com/vi/eDZv3v3qkvY/hqdefault.jpg"
+  },
   "synopsis": "After meeting Tsumiki on his first day of school, Yutaka decides he wants to be as self-assured as she is. But when Tsumiki invites him into her werewolf world, vowing to help him come out of his shell, Yutaka puts on the brakes. Tsumiki spends her days jumping out of windows, climbing mountains, and burying sandwiches to snack on later. Yutaka isn't used to any of that. Can he overcome his anxieties and learn to howl at the moon?\n\n(Source: VIZ Media)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:47.784Z",
+    "lastFetched": "2026-12-16T05:24:26.404Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

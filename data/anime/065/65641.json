@@ -3,7 +3,7 @@
   "idMal": 65641,
   "mappings": {
     "mal": 65641,
-    "anilist": null,
+    "anilist": 220698,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,16 +11,16 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65641,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Douluo Dalu III: Longwang Chuanshuo",
+    "romaji": "Douluo Dalu 3: Longwang Chuanshuo",
     "english": null,
-    "native": "斗罗大陆Ⅲ龙王传说",
+    "native": "斗罗大陆3龙王传说",
     "synonyms": [
       "Soul Land 3: The Legend of the Dragon King",
       "斗罗大陆3龙王传说",
@@ -51,32 +51,48 @@
     "Action",
     "Adventure",
     "Fantasy",
-    "Martial Arts"
+    "Martial Arts",
+    "Romance"
   ],
   "studios": [
     "Original Force"
   ],
-  "producers": [],
+  "producers": [
+    "Tencent Penguin Pictures"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1468/161567l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e4ae35"
   },
   "trailer": null,
   "synopsis": "In an era of highly advanced soul-tool technology, humanity has conquered the oceans and discovered new continents, pushing the power of soul masters to its zenith. Meanwhile, soul beasts face extinction, driven to the brink by relentless hunting. A Soul Beast King, having slumbered for ten millennia, awakens within the final sanctuary of the Star Dou Great Forest—vowing to lead the remnants of his kind in exacting a bloody reckoning from humanity. The ancient pact between humans and soul beasts now teeters on the verge of collapse. \n\nThe story’s protagonist, Tang Wulin, is an ordinary youth living on the Douluo Continent. Because his awakened martial soul is the \"Blue Silver Grass\"—widely dismissed as \"useless\"—he has long endured mockery and contempt. Following an accidental injury, he discovers that a Golden Dragon, bound by eighteen layers of seals, lies dormant within him. \"Old Tang\"—a divine consciousness watching over him—warns that unless these eighteen seals are unlocked one by one, the surging power trapped inside will eventually tear his body apart. Burdened by the secret of the Dragon King and a ticking clock on his own life, the young man embarks on a path to grow stronger. \n\nStarting in the \"Zero Class\" in East Sea City, Tang Wulin grows alongside companions such as Gu Yue, Xie Xie, and Xu Xiaoyan. He joins the Tang Sect, undergoes the rigorous trials of the Heaven Sea Alliance Tournament, and ultimately gains admission to the prestigious Shrek Academy. Entering as a work-study student, he emerges victorious in class assessments to become the monitor of the first-year, class one—a feat that earns him the resentment of the many young prodigies in his cohort. Yet, in the subsequent inter-grade competition, he gives his all to lead his team to victory, finally winning the respect of his peers. Through a series of academy assessments and a journey to Mingdu, this group of youths matures amidst their stumbles, leading Tang Wulin to truly grasp the weight of responsibility and the meaning of protection. Meanwhile, his bond with Gu Yuena—a connection that transcends the divide between humans and soul beasts—deepens within the swirling vortex of fate. \n\nAs the roar of the Dragon King echoes across the continent, can this young man unravel the mystery of his own seals and forge his own path amidst the widening rift between humanity and the soul beasts? A legend of the Dragon King—a tale of growth, bonds, and choices—begins here.\n\n(Source: Tencent, translated)",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 65631,
+      "title": {
+        "romaji": "Douluo Dalu: Shenjie Chuanshuo",
+        "english": null,
+        "native": "斗罗大陆之神界传说"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206876-1InFg5PpRhyW.jpg",
+      "format": "MOVIE",
+      "episodes": 1,
+      "seasonYear": null,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:36.889Z",
+    "lastFetched": "2026-12-16T05:24:15.375Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

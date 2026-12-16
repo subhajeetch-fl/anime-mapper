@@ -3,15 +3,15 @@
   "idMal": 65682,
   "mappings": {
     "mal": 65682,
-    "anilist": null,
+    "anilist": 220835,
     "anidb": null,
     "kitsu": null,
-    "simkl": null,
+    "simkl": 3367860,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65682,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -49,30 +49,32 @@
   "genres": [
     "Fantasy",
     "Reincarnation",
-    "Romance"
+    "Romance",
+    "Action",
+    "Comedy",
+    "Drama"
   ],
   "studios": [],
   "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1874/161632l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e4785d"
   },
   "trailer": null,
   "synopsis": "In the world of Maydare, where great magicians pull the strings of fate, there lived the \"Scarlet Witch.\" She was condemned as the most wicked of them all. Makia is a descendant of that fabled \"worst witch.\" Lately, Makia has been having dreams about a high school girl named Kazuha Oda... who turned out to be the person Makia was in her previous life! However, it so happened that Kazuha was murdered by a mysterious stranger... \n\n(Source: Square Enix)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:48.393Z",
+    "lastFetched": "2026-12-16T05:24:28.667Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

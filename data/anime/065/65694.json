@@ -3,16 +3,16 @@
   "idMal": 65694,
   "mappings": {
     "mal": 65694,
-    "anilist": null,
+    "anilist": 220874,
     "anidb": null,
     "kitsu": null,
-    "simkl": null,
+    "simkl": 3369054,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65694,
+    "livechart": 13986,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
@@ -46,7 +46,9 @@
   "genres": [
     "Comedy",
     "Seinen",
-    "Supernatural"
+    "Supernatural",
+    "Drama",
+    "Psychological"
   ],
   "studios": [
     "LIDENFILMS"
@@ -55,23 +57,26 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1977/161663l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e4a15d"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "Zp-ccE0UBpc",
+    "url": "https://www.youtube.com/watch?v=Zp-ccE0UBpc",
+    "thumbnail": "https://i.ytimg.com/vi/Zp-ccE0UBpc/hqdefault.jpg"
+  },
   "synopsis": "Miharu Hino will be spending this Christmas just like the last: alone and working a dead-end job. All he wants is good employment, but when he meets a Santa Claus dressed in clothes as black as coal, he has no idea he's encountered the real deal...sort of. The Santa Claus dressed in red makes Christmas happen for good children everywhere, but his darker counterpart handles the holiday for the bad kids. As a name on the naughty list, Miharu is dashed away to work for the shadowy Santa. The pay and benefits are great, and his co-worker is cute—but will this end up being the dream job he's wished for, or a nightmare of a Christmas?!\n\n(Source: Seven Seas Entertainment)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-13T18:12:52.500Z",
+    "lastFetched": "2026-12-16T05:24:35.343Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

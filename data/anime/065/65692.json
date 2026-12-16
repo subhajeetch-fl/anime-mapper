@@ -3,16 +3,16 @@
   "idMal": 65692,
   "mappings": {
     "mal": 65692,
-    "anilist": null,
+    "anilist": 220875,
     "anidb": null,
-    "kitsu": null,
+    "kitsu": 51265,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65692,
+    "livechart": 13985,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
@@ -31,7 +31,7 @@
   "status": "Not yet aired",
   "airing": false,
   "episodeCount": null,
-  "episodeLength": null,
+  "episodeLength": 3,
   "aired": {
     "from": "2027-01-11T00:00:00+00:00",
     "to": null
@@ -58,22 +58,292 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1999/161661l.jpg",
     "banner": null,
-    "color": null
+    "color": "#781a28"
   },
   "trailer": null,
   "synopsis": "Eighteenth season of Yami Shibai.",
-  "sequence": [],
-  "episodes": {},
+  "sequence": [
+    {
+      "malId": 64435,
+      "title": {
+        "romaji": "Yami Shibai 17",
+        "english": null,
+        "native": "闇芝居 十七期"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213359-VDIZoZHMA0LI.jpg",
+      "format": "TV_SHORT",
+      "episodes": 13,
+      "seasonYear": 2026,
+      "relationType": "PREQUEL"
+    }
+  ],
+  "episodes": {
+    "1": {
+      "episode": "1",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 1,
+      "absoluteEpisodeNumber": 1,
+      "runtime": 3,
+      "image": null
+    },
+    "2": {
+      "episode": "2",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 2,
+      "absoluteEpisodeNumber": 2,
+      "runtime": 3,
+      "image": null
+    },
+    "3": {
+      "episode": "3",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 3,
+      "absoluteEpisodeNumber": 3,
+      "runtime": 3,
+      "image": null
+    },
+    "4": {
+      "episode": "4",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 4,
+      "absoluteEpisodeNumber": 4,
+      "runtime": 3,
+      "image": null
+    },
+    "5": {
+      "episode": "5",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 5,
+      "absoluteEpisodeNumber": 5,
+      "runtime": 3,
+      "image": null
+    },
+    "6": {
+      "episode": "6",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 6,
+      "absoluteEpisodeNumber": 6,
+      "runtime": 3,
+      "image": null
+    },
+    "7": {
+      "episode": "7",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 7,
+      "absoluteEpisodeNumber": 7,
+      "runtime": 3,
+      "image": null
+    },
+    "8": {
+      "episode": "8",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 8,
+      "absoluteEpisodeNumber": 8,
+      "runtime": 3,
+      "image": null
+    },
+    "9": {
+      "episode": "9",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 9,
+      "absoluteEpisodeNumber": 9,
+      "runtime": 3,
+      "image": null
+    },
+    "10": {
+      "episode": "10",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 10,
+      "absoluteEpisodeNumber": 10,
+      "runtime": 3,
+      "image": null
+    },
+    "11": {
+      "episode": "11",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 11,
+      "absoluteEpisodeNumber": 11,
+      "runtime": 3,
+      "image": null
+    },
+    "12": {
+      "episode": "12",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 12,
+      "absoluteEpisodeNumber": 12,
+      "runtime": 3,
+      "image": null
+    },
+    "13": {
+      "episode": "13",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 13,
+      "absoluteEpisodeNumber": 13,
+      "runtime": 3,
+      "image": null
+    },
+    "14": {
+      "episode": "14",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 14,
+      "absoluteEpisodeNumber": 14,
+      "runtime": 3,
+      "image": null
+    },
+    "15": {
+      "episode": "15",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 15,
+      "absoluteEpisodeNumber": 15,
+      "runtime": 3,
+      "image": null
+    }
+  },
   "meta": {
-    "lastFetched": "2026-12-13T18:12:51.518Z",
+    "lastFetched": "2026-12-16T05:24:31.285Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
+      "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1
   }

@@ -53,7 +53,7 @@
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.79,
+    "malScore": 6.78,
     "anilistScore": 6.9,
     "kitsuRating": null
   },
@@ -171,7 +171,9 @@
       "length": 25,
       "airDate": "2026-11-04",
       "title": {
-        "en": "That Was Their Final Answer"
+        "en": "That Was Their Final Answer",
+        "romaji": "Sore ga Saigo ni Dashita Kotae",
+        "ja": "それが最後に出した答え"
       },
       "tvdbShowId": 397197,
       "tvdbId": 12022989,
@@ -186,7 +188,9 @@
       "length": 25,
       "airDate": "2026-11-11",
       "title": {
-        "en": "Guardian of the World"
+        "en": "Guardian of the World",
+        "romaji": "Sekai no Shugosha",
+        "ja": "世界の守護者"
       },
       "tvdbShowId": 397197,
       "tvdbId": 12022990,
@@ -201,7 +205,9 @@
       "length": 25,
       "airDate": "2026-11-18",
       "title": {
-        "en": "Searching for a Single Future"
+        "en": "Searching for a Single Future",
+        "romaji": "Tatta Hitotsu no Mirai wo Sagashite",
+        "ja": "たったひとつの未来を探して"
       },
       "tvdbShowId": 397197,
       "tvdbId": 12022991,
@@ -275,7 +281,7 @@
       "episodeNumber": 11,
       "absoluteEpisodeNumber": 23,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12022995/screencap/6b20140fa8610.jpg"
     },
     "12": {
       "episode": "12",
@@ -291,10 +297,25 @@
       "absoluteEpisodeNumber": 24,
       "runtime": 24,
       "image": null
+    },
+    "13": {
+      "episode": "13",
+      "length": 25,
+      "airDate": "2026-12-30",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 397197,
+      "tvdbId": 12022997,
+      "seasonNumber": 2,
+      "episodeNumber": 13,
+      "absoluteEpisodeNumber": 25,
+      "runtime": 24,
+      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-13T02:41:23.520Z",
+    "lastFetched": "2026-12-16T05:27:22.444Z",
     "sourcesUsed": [
       "mal",
       "anilist",
