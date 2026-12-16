@@ -41,7 +41,10 @@
   "season": "winter",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1801753200
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -66,9 +69,9 @@
     "color": "#5da1e4"
   },
   "trailer": {
-    "youtubeId": "9AAwxIttdjA",
-    "url": "https://www.youtube.com/watch?v=9AAwxIttdjA",
-    "thumbnail": "https://i.ytimg.com/vi/9AAwxIttdjA/hqdefault.jpg"
+    "youtubeId": "WQ-oxD6IuGM",
+    "url": "https://www.youtube.com/watch?v=WQ-oxD6IuGM",
+    "thumbnail": "https://i.ytimg.com/vi/WQ-oxD6IuGM/hqdefault.jpg"
   },
   "synopsis": "Third part of Love Live! Nijigasaki Gakuen School Idol Doukoukai Kanketsu-hen.",
   "sequence": [
@@ -106,7 +109,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-21T14:10:58.886Z",
+    "lastFetched": "2026-12-16T20:31:15.070Z",
     "sourcesUsed": [
       "mal",
       "anilist",
