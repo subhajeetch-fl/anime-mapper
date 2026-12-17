@@ -3,7 +3,7 @@
   "idMal": 65703,
   "mappings": {
     "mal": 65703,
-    "anilist": null,
+    "anilist": 220953,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,7 +18,7 @@
     "notify": null
   },
   "title": {
-    "romaji": "Crayon Shin-chan Movie 35: Chichin o Puipui! Mahou no Ahoo New World",
+    "romaji": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
     "english": null,
     "native": "映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニューワールド",
     "synonyms": []
@@ -33,8 +33,8 @@
     "from": "2027-01-01T00:00:00+00:00",
     "to": "2027-01-01T00:00:00+00:00"
   },
-  "season": null,
-  "year": null,
+  "season": "summer",
+  "year": 2027,
   "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "G - All Ages",
@@ -48,28 +48,65 @@
     "Comedy",
     "Seinen"
   ],
-  "studios": [],
-  "producers": [],
+  "studios": [
+    "Shin-Ei Animation"
+  ],
+  "producers": [
+    "TV Asahi",
+    "Toho",
+    "ADK Emotions",
+    "Futabasha"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1733/161685l.jpg",
     "banner": null,
-    "color": null
+    "color": "#ffd643"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "tw5VKWZoMME",
+    "url": "https://www.youtube.com/watch?v=tw5VKWZoMME",
+    "thumbnail": "https://i.ytimg.com/vi/tw5VKWZoMME/hqdefault.jpg"
+  },
   "synopsis": "Thirty-fifth Crayon Shin-chan movie.",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 966,
+      "title": {
+        "romaji": "Crayon Shin-chan",
+        "english": "Shin Chan",
+        "native": "クレヨンしんちゃん"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": 1992,
+      "relationType": "PARENT"
+    },
+    {
+      "malId": 63512,
+      "title": {
+        "romaji": "Crayon Shin-chan: Kikikaikai! Ora no Youkai Vacation",
+        "english": null,
+        "native": "クレヨンしんちゃん 奇々怪々! オラの妖怪バケ~ション"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208829-I72LfY7BgEZA.jpg",
+      "format": "MOVIE",
+      "episodes": null,
+      "seasonYear": 2026,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-16T05:24:36.679Z",
+    "lastFetched": "2026-12-17T17:05:06.873Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

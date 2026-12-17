@@ -30,11 +30,11 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": null,
+    "from": "2027-07-01T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
+  "season": "summer",
+  "year": 2027,
   "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
@@ -49,19 +49,24 @@
     "Fantasy",
     "Isekai"
   ],
-  "studios": [],
+  "studios": [
+    "Shin-Ei Animation",
+    "Studio Add"
+  ],
   "producers": [
-    "GREE Entertainment"
+    "GREE Entertainment",
+    "Shin-Ei Animation",
+    "Studio Add"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1737/144634l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1312/162159l.jpg",
     "banner": null,
-    "color": null
+    "color": "#ffe493"
   },
   "trailer": {
-    "youtubeId": "vPQ1dfQbaMY",
-    "url": "https://www.youtube.com/watch?v=vPQ1dfQbaMY",
-    "thumbnail": "https://i.ytimg.com/vi/vPQ1dfQbaMY/hqdefault.jpg"
+    "youtubeId": "WBKhtUGbMec",
+    "url": "https://www.youtube.com/watch?v=WBKhtUGbMec",
+    "thumbnail": "https://i.ytimg.com/vi/WBKhtUGbMec/hqdefault.jpg"
   },
   "synopsis": "Second season of Chiyu Mahou no Machigatta Tsukaikata.",
   "sequence": [
@@ -660,7 +665,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-11T03:49:44.366Z",
+    "lastFetched": "2026-12-17T17:10:29.921Z",
     "sourcesUsed": [
       "mal",
       "anilist",

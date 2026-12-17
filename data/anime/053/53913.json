@@ -32,8 +32,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -47,13 +47,10 @@
     "time": "00:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797435000
-  },
-  "rating": "PG-13 - Teens 13 or older",
+  "nextAiringEpisode": null,
+  "rating": "R - 17+ (violence & profanity)",
   "score": {
-    "malScore": 7.48,
+    "malScore": 7.53,
     "anilistScore": 7.5,
     "kitsuRating": null
   },
@@ -291,7 +288,9 @@
       "length": 25,
       "airDate": "2026-12-24",
       "title": {
-        "en": null
+        "en": "The Last Supper of Curry",
+        "romaji": "Saigo no Bansan wa Curry Deshita",
+        "ja": "最後の晩餐はカレーでした"
       },
       "tvdbShowId": 410378,
       "tvdbId": 12012563,
@@ -299,11 +298,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 24,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12012563/screencap/6b22af093c20e.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-16T05:27:42.275Z",
+    "lastFetched": "2026-12-17T17:08:11.936Z",
     "sourcesUsed": [
       "mal",
       "anilist",
