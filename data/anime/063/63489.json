@@ -31,8 +31,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 24,
   "episodeLength": 23,
   "aired": {
@@ -46,13 +46,10 @@
     "time": "01:35",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 24,
-    "airingAt": 1797352500
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 5.65,
+    "malScore": 5.95,
     "anilistScore": 6.1,
     "kitsuRating": null
   },
@@ -485,7 +482,9 @@
       "length": 25,
       "airDate": "2026-12-16",
       "title": {
-        "en": null
+        "en": "The Destined Skies",
+        "romaji": "Unmei no Sora",
+        "ja": "運命の天[そら]"
       },
       "tvdbShowId": 474027,
       "tvdbId": 11939081,
@@ -497,7 +496,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-15T08:08:42.395Z",
+    "lastFetched": "2026-12-17T02:02:01.922Z",
     "sourcesUsed": [
       "mal",
       "anilist",

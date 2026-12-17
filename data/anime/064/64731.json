@@ -18,27 +18,32 @@
     "notify": null
   },
   "title": {
-    "romaji": "Digimon (Shinsaku Anime)",
-    "english": null,
-    "native": "デジモン (新作アニメ)",
-    "synonyms": [
-      "New Digimon Anime"
-    ]
+    "romaji": "Digimon: Ao no Akashi",
+    "english": "Digimon Crest Azul",
+    "native": "デジモンアオノアカシ",
+    "synonyms": []
   },
-  "type": "unknown",
+  "type": "TV",
   "source": "Original",
   "status": "Not yet aired",
   "airing": false,
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
-    "to": "2027-01-01T00:00:00+00:00"
+    "from": "2027-04-04T00:00:00+00:00",
+    "to": null
   },
-  "season": null,
-  "year": null,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "season": "spring",
+  "year": 2027,
+  "broadcast": {
+    "day": "Sundays",
+    "time": "09:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1806796800
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -48,20 +53,29 @@
   "genres": [
     "Action",
     "Fantasy",
+    "School",
     "Adventure",
-    "Sci-Fi"
+    "Sci-Fi",
+    "Slice of Life"
   ],
   "studios": [
     "Toei Animation"
   ],
-  "producers": [],
+  "producers": [
+    "Fuji TV",
+    "Yomiuri Advertising"
+  ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1215/159306l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1364/162091l.jpg",
     "banner": null,
-    "color": null
+    "color": "#1a93e4"
   },
-  "trailer": null,
-  "synopsis": "Digimon new anime project.\n\n\n\nNote: Title and Relations are provisional and will be updated when more info is announced.",
+  "trailer": {
+    "youtubeId": "LWJ9SWEHaZ4",
+    "url": "https://www.youtube.com/watch?v=LWJ9SWEHaZ4",
+    "thumbnail": "https://i.ytimg.com/vi/LWJ9SWEHaZ4/hqdefault.jpg"
+  },
+  "synopsis": "The Tsukuyomi Private Tamer Academy, established by the Four Great Noble Houses—the four chosen lineages possessing Crests that evolve Digimon—is a prestigious elite school where talented boys and girls hone their skills alongside their partner Digimon.\n\nThe mysterious transfer student Aochika Utsugi and his partner Digimon, Doppelmon, arrive at the academy. He enters the Knight Dorm, the weakest at the academy. Its members are Kasumi Shidare, who cannot evolve her partner despite being of noble lineage; Oboro Tsuji, who has a cold attitude and hides his true feelings; and the genius girl Yamame Yukishiro, who is bad at socializing.\n\nAochika and Doppelmon aim to become the top: \"the first star\" of Tsukuyomi Private Tamer Academy alongside their new companions, each with their own quirks. However, Aochika has his secrets. He possesses a fifth Crest that does not belong to any of the Four Great Noble Houses. He also made a certain precious promise with Doppelmon. Why do the \"Crests\" cause Digimon to evolve? What secrets do Aochika, Doppelmon, and the Academy hold?\n\n(Source: Official Site)",
   "sequence": [
     {
       "malId": 552,
@@ -74,25 +88,12 @@
       "format": "TV",
       "episodes": 54,
       "seasonYear": 1999,
-      "relationType": "OTHER"
-    },
-    {
-      "malId": 61269,
-      "title": {
-        "romaji": "DIGIMON BEATBREAK",
-        "english": "DIGIMON BEATBREAK",
-        "native": "DIGIMON BEATBREAK"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188388-aXx9fsnvezBf.jpg",
-      "format": "TV",
-      "episodes": 49,
-      "seasonYear": 2025,
-      "relationType": "OTHER"
+      "relationType": "PARENT"
     }
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-15T08:14:51.010Z",
+    "lastFetched": "2026-12-17T02:07:55.028Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

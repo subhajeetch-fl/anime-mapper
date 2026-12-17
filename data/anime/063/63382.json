@@ -43,12 +43,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 11,
-    "airingAt": 1797337500
+    "episode": 12,
+    "airingAt": 1797942300
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.34,
+    "malScore": 7.33,
     "anilistScore": 7.4,
     "kitsuRating": null
   },
@@ -291,7 +291,9 @@
       "length": 25,
       "airDate": "2026-12-22",
       "title": {
-        "en": null
+        "en": "An Adventuring Debut",
+        "romaji": "Boukenka Debut",
+        "ja": "冒険家デビュー"
       },
       "tvdbShowId": 473266,
       "tvdbId": 12022175,
@@ -621,15 +623,17 @@
       "length": 1,
       "airDate": "2026-12-16",
       "title": {
-        "en": "Rinokis Saw 11"
+        "en": "Rinokis Saw 11",
+        "romaji": "Rinokis wa Mita Dai 11 Wa: Ojou-sama no Mizugi ga Mitai",
+        "ja": "リノキスは見た 第11話 お嬢様の水着が見たい"
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
-      "episodeNumber": null,
+      "tvdbShowId": 473266,
+      "tvdbId": 12137471,
+      "seasonNumber": 0,
+      "episodeNumber": 16,
       "absoluteEpisodeNumber": null,
-      "runtime": null,
-      "image": null
+      "runtime": 1,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12137471/screencap/6b22cee5dd1e6.jpg"
     },
     "S12": {
       "episode": "S12",
@@ -679,10 +683,70 @@
       "absoluteEpisodeNumber": null,
       "runtime": 2,
       "image": "https://artworks.thetvdb.com/banners/v4/episode/12133530/screencap/6b1edb085ba94.jpg"
+    },
+    "S13": {
+      "episode": "S13",
+      "length": 1,
+      "airDate": "2026-12-30",
+      "title": {
+        "en": "Rinokis Saw 13"
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": null,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "S14": {
+      "episode": "S14",
+      "length": 1,
+      "airDate": "2027-01-06",
+      "title": {
+        "en": "Rinokis Saw 14"
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": null,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "S15": {
+      "episode": "S15",
+      "length": 1,
+      "airDate": "2027-01-13",
+      "title": {
+        "en": "Rinokis Saw 15"
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": null,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "S16": {
+      "episode": "S16",
+      "length": 1,
+      "airDate": "2027-01-20",
+      "title": {
+        "en": "Rinokis Saw 16"
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": null,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-15T08:08:20.170Z",
+    "lastFetched": "2026-12-17T02:01:39.739Z",
     "sourcesUsed": [
       "mal",
       "anilist",

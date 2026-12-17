@@ -43,7 +43,10 @@
     "time": "23:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799676000
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -450,7 +453,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-08T00:21:56.468Z",
+    "lastFetched": "2026-12-17T02:08:06.442Z",
     "sourcesUsed": [
       "mal",
       "anilist",
