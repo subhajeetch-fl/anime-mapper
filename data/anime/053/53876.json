@@ -46,8 +46,8 @@
   },
   "type": "TV",
   "source": "Game",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 162,
   "episodeLength": 25,
   "aired": {
@@ -61,13 +61,10 @@
     "time": "18:55",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 162,
-    "airingAt": 1797587700
-  },
+  "nextAiringEpisode": null,
   "rating": "PG - Children",
   "score": {
-    "malScore": 7.38,
+    "malScore": 7.7,
     "anilistScore": 7.3,
     "kitsuRating": null
   },
@@ -3455,7 +3452,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-17T17:08:09.782Z",
+    "lastFetched": "2026-12-18T16:52:47.666Z",
     "sourcesUsed": [
       "mal",
       "anilist",
