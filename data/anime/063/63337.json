@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -44,13 +44,10 @@
     "time": "21:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797510600
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.95,
+    "malScore": 7.05,
     "anilistScore": 6.7,
     "kitsuRating": null
   },
@@ -274,7 +271,9 @@
       "length": 25,
       "airDate": "2026-12-17",
       "title": {
-        "en": null
+        "en": "My Position",
+        "romaji": "Watashi no Position",
+        "ja": "わたしのポジション"
       },
       "tvdbShowId": 472962,
       "tvdbId": 12013554,
@@ -286,7 +285,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-17T02:01:26.526Z",
+    "lastFetched": "2026-12-18T00:17:26.125Z",
     "sourcesUsed": [
       "mal",
       "anilist",
