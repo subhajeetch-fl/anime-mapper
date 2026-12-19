@@ -25,8 +25,8 @@
   },
   "type": "TV",
   "source": "Original",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -40,13 +40,10 @@
     "time": "21:25",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797596700
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.25,
+    "malScore": 6.23,
     "anilistScore": 5.9,
     "kitsuRating": null
   },
@@ -75,7 +72,7 @@
   "episodes": {
     "1": {
       "episode": "1",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -87,12 +84,12 @@
       "seasonNumber": 1,
       "episodeNumber": 1,
       "absoluteEpisodeNumber": 1,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "2": {
       "episode": "2",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -104,12 +101,12 @@
       "seasonNumber": 1,
       "episodeNumber": 2,
       "absoluteEpisodeNumber": 2,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "3": {
       "episode": "3",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -121,12 +118,12 @@
       "seasonNumber": 1,
       "episodeNumber": 3,
       "absoluteEpisodeNumber": 3,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "4": {
       "episode": "4",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -138,12 +135,12 @@
       "seasonNumber": 1,
       "episodeNumber": 4,
       "absoluteEpisodeNumber": 4,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "5": {
       "episode": "5",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -155,12 +152,12 @@
       "seasonNumber": 1,
       "episodeNumber": 5,
       "absoluteEpisodeNumber": 5,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "6": {
       "episode": "6",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -172,12 +169,12 @@
       "seasonNumber": 1,
       "episodeNumber": 6,
       "absoluteEpisodeNumber": 6,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "7": {
       "episode": "7",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -189,12 +186,12 @@
       "seasonNumber": 1,
       "episodeNumber": 7,
       "absoluteEpisodeNumber": 7,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "8": {
       "episode": "8",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -206,12 +203,12 @@
       "seasonNumber": 1,
       "episodeNumber": 8,
       "absoluteEpisodeNumber": 8,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "9": {
       "episode": "9",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -223,12 +220,12 @@
       "seasonNumber": 1,
       "episodeNumber": 9,
       "absoluteEpisodeNumber": 9,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "10": {
       "episode": "10",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -240,12 +237,12 @@
       "seasonNumber": 1,
       "episodeNumber": 10,
       "absoluteEpisodeNumber": 10,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "11": {
       "episode": "11",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -257,12 +254,12 @@
       "seasonNumber": 1,
       "episodeNumber": 11,
       "absoluteEpisodeNumber": 11,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "12": {
       "episode": "12",
-      "length": null,
+      "length": "24m",
       "airDate": null,
       "title": {
         "en": null,
@@ -274,182 +271,12 @@
       "seasonNumber": 1,
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
-      "runtime": null,
-      "image": null
-    },
-    "13": {
-      "episode": "13",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 13,
-      "absoluteEpisodeNumber": 13,
-      "runtime": null,
-      "image": null
-    },
-    "14": {
-      "episode": "14",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 14,
-      "absoluteEpisodeNumber": 14,
-      "runtime": null,
-      "image": null
-    },
-    "15": {
-      "episode": "15",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 15,
-      "absoluteEpisodeNumber": 15,
-      "runtime": null,
-      "image": null
-    },
-    "16": {
-      "episode": "16",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 16,
-      "absoluteEpisodeNumber": 16,
-      "runtime": null,
-      "image": null
-    },
-    "17": {
-      "episode": "17",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 17,
-      "absoluteEpisodeNumber": 17,
-      "runtime": null,
-      "image": null
-    },
-    "18": {
-      "episode": "18",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 18,
-      "absoluteEpisodeNumber": 18,
-      "runtime": null,
-      "image": null
-    },
-    "19": {
-      "episode": "19",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 19,
-      "absoluteEpisodeNumber": 19,
-      "runtime": null,
-      "image": null
-    },
-    "20": {
-      "episode": "20",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 20,
-      "absoluteEpisodeNumber": 20,
-      "runtime": null,
-      "image": null
-    },
-    "21": {
-      "episode": "21",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 21,
-      "absoluteEpisodeNumber": 21,
-      "runtime": null,
-      "image": null
-    },
-    "22": {
-      "episode": "22",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 22,
-      "absoluteEpisodeNumber": 22,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-18T05:34:41.902Z",
+    "lastFetched": "2026-12-19T05:25:34.673Z",
     "sourcesUsed": [
       "mal",
       "anilist",

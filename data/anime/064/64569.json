@@ -33,11 +33,11 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-04-01T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
+  "season": "spring",
+  "year": 2027,
   "broadcast": null,
   "nextAiringEpisode": null,
   "rating": null,
@@ -60,11 +60,15 @@
   ],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1736/158926l.webp",
-    "banner": null,
+    "poster": "https://cdn.myanimelist.net/images/anime/1736/158926l.jpg",
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213929-XrVtjJR4TDuY.jpg",
     "color": "#f1a150"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "_39kZmR8Dk8",
+    "url": "https://www.youtube.com/watch?v=_39kZmR8Dk8",
+    "thumbnail": "https://i.ytimg.com/vi/_39kZmR8Dk8/hqdefault.jpg"
+  },
   "synopsis": "In the enchanting Kingdom of Amaryllis, a wandering prince embarks on a noble quest to break an ancient curse that bewitched the land. His mission: to awaken the princess with a true love's kiss. There's just one tiny detail no one warned him about—there are seven princesses to kiss! Undeterred, he takes up the challenge and finds himself living amongst them to unravel the mystery behind the kingdom's slumbering state. Will they all eventually find their happily ever after?\n\n(Source: MU)",
   "sequence": [],
   "episodes": {
@@ -444,7 +448,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-18T05:32:50.205Z",
+    "lastFetched": "2026-12-19T05:23:42.897Z",
     "sourcesUsed": [
       "mal",
       "anilist",
