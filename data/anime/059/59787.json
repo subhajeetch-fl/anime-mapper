@@ -32,8 +32,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -47,13 +47,10 @@
     "time": "23:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797681600
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.42,
+    "malScore": 7.46,
     "anilistScore": 7.4,
     "kitsuRating": null
   },
@@ -295,7 +292,9 @@
       "length": 25,
       "airDate": "2026-12-21",
       "title": {
-        "en": null
+        "en": "The Saints` Vow",
+        "romaji": "Seijo-tachi no Chikai",
+        "ja": "聖女たちの誓い"
       },
       "tvdbShowId": 470269,
       "tvdbId": 12017031,
@@ -303,11 +302,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12017031/screencap/6b260f812897e.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-14T02:20:05.912Z",
+    "lastFetched": "2026-12-19T16:12:17.428Z",
     "sourcesUsed": [
       "mal",
       "anilist",
