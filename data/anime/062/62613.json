@@ -32,13 +32,20 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-04-01T00:00:00+00:00",
+    "from": "2027-04-10T00:00:00+00:00",
     "to": null
   },
   "season": "spring",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Saturdays",
+    "time": "23:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1807365600
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -636,7 +643,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-06T19:25:58.950Z",
+    "lastFetched": "2026-12-19T00:11:42.039Z",
     "sourcesUsed": [
       "mal",
       "anilist",

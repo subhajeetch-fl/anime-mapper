@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 24,
   "episodeLength": 24,
   "aired": {
@@ -44,13 +44,10 @@
     "time": "00:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 24,
-    "airingAt": 1797606000
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.11,
+    "malScore": 7.36,
     "anilistScore": 7,
     "kitsuRating": null
   },
@@ -437,7 +434,9 @@
       "length": 25,
       "airDate": "2026-12-19",
       "title": {
-        "en": null
+        "en": "The Future of the Narita Household",
+        "romaji": "Narita-ke no Mirai",
+        "ja": "成田家の未来"
       },
       "tvdbShowId": 471296,
       "tvdbId": 11865316,
@@ -466,7 +465,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-16T20:38:20.913Z",
+    "lastFetched": "2026-12-19T00:13:54.756Z",
     "sourcesUsed": [
       "mal",
       "anilist",

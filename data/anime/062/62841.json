@@ -25,7 +25,7 @@
       "The Pharmacist's Monologue",
       "Drugstore Soliloquy",
       "The Apothecary Diaries Season 3 Part 2",
-      "The Apothecary Diaries Season 3 Cour 2"
+      "Kusuriya no Hitorigoto 3rd Season 2nd Cour"
     ]
   },
   "type": "TV",
@@ -35,13 +35,20 @@
   "episodeCount": 12,
   "episodeLength": null,
   "aired": {
-    "from": "2027-04-01T00:00:00+00:00",
+    "from": "2027-04-02T00:00:00+00:00",
     "to": null
   },
   "season": "spring",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Fridays",
+    "time": "23:00",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1806674400
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -66,12 +73,12 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1667/152812l.jpg",
     "banner": null,
-    "color": "#d67878"
+    "color": "#e46b5d"
   },
   "trailer": {
-    "youtubeId": "g1pKfngmcAM",
-    "url": "https://www.youtube.com/watch?v=g1pKfngmcAM",
-    "thumbnail": "https://i.ytimg.com/vi/g1pKfngmcAM/hqdefault.jpg"
+    "youtubeId": "xz4oxoJD0JQ",
+    "url": "https://www.youtube.com/watch?v=xz4oxoJD0JQ",
+    "thumbnail": "https://i.ytimg.com/vi/xz4oxoJD0JQ/hqdefault.jpg"
   },
   "synopsis": "Second part of Kusuriya no Hitorigoto 3rd Season.",
   "sequence": [
@@ -313,7 +320,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-11T03:56:23.189Z",
+    "lastFetched": "2026-12-19T00:12:55.960Z",
     "sourcesUsed": [
       "mal",
       "anilist",

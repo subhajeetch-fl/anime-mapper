@@ -18,29 +18,36 @@
     "notify": null
   },
   "title": {
-    "romaji": "Everyday Host (Zoku-hen)",
+    "romaji": "Everyday Host Season 2",
     "english": null,
-    "native": "えぶりでいホスト (続編)",
+    "native": "えぶりでいホスト Season2",
     "synonyms": [
       "Everyday Host Club",
       "Ebuhosu",
       "えぶホス"
     ]
   },
-  "type": "unknown",
+  "type": "TV",
   "source": "4-koma manga",
   "status": "Not yet aired",
   "airing": false,
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-14T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
-  "nextAiringEpisode": null,
+  "broadcast": {
+    "day": "Thursdays",
+    "time": "00:26",
+    "timezone": "Asia/Tokyo"
+  },
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799853960
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -53,14 +60,20 @@
     "Gag Humor",
     "Workplace"
   ],
-  "studios": [],
+  "studios": [
+    "Fanworks"
+  ],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1584/153912l.jpg",
-    "banner": null,
-    "color": "#d6a150"
+    "poster": "https://cdn.myanimelist.net/images/anime/1259/162181l.jpg",
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203141-wRjFj1YIDlhJ.jpg",
+    "color": "#febb50"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "FBkn7FcUqV4",
+    "url": "https://www.youtube.com/watch?v=FBkn7FcUqV4",
+    "thumbnail": "https://i.ytimg.com/vi/FBkn7FcUqV4/hqdefault.jpg"
+  },
   "synopsis": "Sequel to Everyday Host.",
   "sequence": [
     {
@@ -641,7 +654,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-11-21T14:17:03.418Z",
+    "lastFetched": "2026-12-19T00:13:44.555Z",
     "sourcesUsed": [
       "mal",
       "anilist",

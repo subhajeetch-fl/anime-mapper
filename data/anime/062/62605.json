@@ -42,7 +42,10 @@
     "time": "23:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799157600
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -63,7 +66,7 @@
     "KADOKAWA"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1903/161848l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1903/161848l.webp",
     "banner": null,
     "color": null
   },
@@ -137,7 +140,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-16T20:36:03.410Z",
+    "lastFetched": "2026-12-19T00:11:37.194Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

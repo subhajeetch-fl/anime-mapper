@@ -38,7 +38,10 @@
   "season": "fall",
   "year": 2025,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 51,
+    "airingAt": 1797945900
+  },
   "rating": "G - All Ages",
   "score": {
     "malScore": 6.83,
@@ -949,7 +952,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-16T20:39:00.593Z",
+    "lastFetched": "2026-12-19T00:14:34.627Z",
     "sourcesUsed": [
       "mal",
       "anilist",
