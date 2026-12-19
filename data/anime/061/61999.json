@@ -29,11 +29,11 @@
   "source": "Manga",
   "status": "Currently Airing",
   "airing": true,
-  "episodeCount": null,
+  "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
     "from": "2026-10-10T00:00:00+00:00",
-    "to": null
+    "to": "2026-12-26T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
@@ -43,8 +43,8 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 11,
-    "airingAt": 1797669000
+    "episode": 12,
+    "airingAt": 1798273800
   },
   "rating": "R - 17+ (violence & profanity)",
   "score": {
@@ -68,7 +68,7 @@
     "HIKE"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1299/159977l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1299/159977l.jpg",
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
     "color": "#e4bb5d"
   },
@@ -251,7 +251,7 @@
       "episodeNumber": 11,
       "absoluteEpisodeNumber": 11,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12027520/screencap/6b2601a2aa2fb.jpg"
     },
     "12": {
       "episode": "12",
@@ -270,7 +270,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T00:09:57.890Z",
+    "lastFetched": "2026-12-19T23:33:43.051Z",
     "sourcesUsed": [
       "mal",
       "anilist",

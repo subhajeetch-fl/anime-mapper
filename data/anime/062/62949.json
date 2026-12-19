@@ -30,13 +30,16 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-14T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
+  "season": "winter",
+  "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799899200
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
@@ -46,14 +49,17 @@
   "genres": [
     "Action",
     "Adventure",
+    "Comedy",
     "Fantasy"
   ],
-  "studios": [],
+  "studios": [
+    "Dauntless"
+  ],
   "producers": [
     "bilibili"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1652/155269l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1652/155269l.jpg",
     "banner": null,
     "color": "#28a1e4"
   },
@@ -475,7 +481,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T00:13:18.128Z",
+    "lastFetched": "2026-12-19T23:37:05.577Z",
     "sourcesUsed": [
       "mal",
       "anilist",
