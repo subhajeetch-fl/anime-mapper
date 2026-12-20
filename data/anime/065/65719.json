@@ -1,0 +1,98 @@
+{
+  "id": 65719,
+  "idMal": 65719,
+  "mappings": {
+    "mal": 65719,
+    "anilist": 140354,
+    "anidb": null,
+    "kitsu": 45339,
+    "simkl": null,
+    "tmdb": null,
+    "tvdb": null,
+    "trakt": null,
+    "traktType": null,
+    "shikimori": 65719,
+    "livechart": null,
+    "animeplanet": "mine",
+    "anisearch": null,
+    "notify": null
+  },
+  "title": {
+    "romaji": "mine",
+    "english": "mine",
+    "native": "mine",
+    "synonyms": []
+  },
+  "type": "Movie",
+  "source": "Original",
+  "status": "Finished Airing",
+  "airing": false,
+  "episodeCount": 1,
+  "episodeLength": 4,
+  "aired": {
+    "from": "2016-01-01T00:00:00+00:00",
+    "to": "2016-01-01T00:00:00+00:00"
+  },
+  "season": null,
+  "year": null,
+  "broadcast": null,
+  "nextAiringEpisode": null,
+  "rating": "G - All Ages",
+  "score": {
+    "malScore": null,
+    "anilistScore": null,
+    "kitsuRating": null
+  },
+  "genres": [
+    "Avant Garde"
+  ],
+  "studios": [],
+  "producers": [
+    "Tama Art University"
+  ],
+  "images": {
+    "poster": "https://cdn.myanimelist.net/images/anime/1336/161843l.jpg",
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140354-1wTM8cTq2V2b.jpg",
+    "color": "#e45de4"
+  },
+  "trailer": {
+    "youtubeId": "_omFAVNeLMw",
+    "url": "https://www.youtube.com/watch?v=_omFAVNeLMw",
+    "thumbnail": "https://i.ytimg.com/vi/_omFAVNeLMw/hqdefault.jpg"
+  },
+  "synopsis": "A wordless short film following a pink-haired girl through a night city, empty white spaces and a starry sky.",
+  "sequence": [],
+  "episodes": {
+    "1": {
+      "episode": "1",
+      "length": "4m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 1,
+      "absoluteEpisodeNumber": 1,
+      "runtime": 4,
+      "image": null
+    }
+  },
+  "meta": {
+    "lastFetched": "2026-12-20T09:39:34.264Z",
+    "sourcesUsed": [
+      "mal",
+      "anilist",
+      "animeApi database",
+      "zenshin"
+    ],
+    "missingSources": [
+      "kitsu (skipped - not needed)",
+      "kitsu-episodes (fallback)"
+    ],
+    "dataVersion": 1
+  }
+}
