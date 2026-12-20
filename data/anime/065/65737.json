@@ -3,7 +3,7 @@
   "idMal": 65737,
   "mappings": {
     "mal": 65737,
-    "anilist": null,
+    "anilist": 220983,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65737,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -21,7 +21,9 @@
     "romaji": "Exorcist no Kiyoshi-kun",
     "english": "Ultimate Exorcist Kiyoshi",
     "native": "悪祓士のキヨシくん",
-    "synonyms": []
+    "synonyms": [
+      "Ultimate Exorcist Kiyoshi"
+    ]
   },
   "type": "TV",
   "source": "Manga",
@@ -53,27 +55,32 @@
   "studios": [
     "Madhouse"
   ],
-  "producers": [],
+  "producers": [
+    "Toho"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1436/162034l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e4bb50"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "iyuMUGLs--g",
+    "url": "https://www.youtube.com/watch?v=iyuMUGLs--g",
+    "thumbnail": "https://i.ytimg.com/vi/iyuMUGLs--g/hqdefault.jpg"
+  },
   "synopsis": "Having recently graduated as one of the most singular talents the Exorcist Academy has ever seen, Kiyoshi Harai is ready for his first mission— exorcising a demon-possessed girl! The only problem? He's terrified of demons! While he might be able to find a sympathetic ear in the demon possessing the girl, will he be able to hold his ground when a far more sinister—and deadly—enemy arrives?\n\n(Source: VIZ Media)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-20T09:39:38.828Z",
+    "lastFetched": "2026-12-20T16:17:36.127Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

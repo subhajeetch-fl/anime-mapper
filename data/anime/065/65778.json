@@ -3,7 +3,7 @@
   "idMal": 65778,
   "mappings": {
     "mal": 65778,
-    "anilist": null,
+    "anilist": 221229,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,19 +11,20 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65778,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
     "notify": null
   },
   "title": {
-    "romaji": "Hoshi Tabi Shounen",
+    "romaji": "Hoshitabi Shounen",
     "english": "Star Tripper",
     "native": "星旅少年",
     "synonyms": [
       "Hoshitabi Shounen",
-      "Planetarium Ghost Travel"
+      "Planetarium Ghost Travel",
+      "Star Tripper"
     ]
   },
   "type": "TV",
@@ -52,29 +53,33 @@
     "Slice of Life"
   ],
   "studios": [
-    "Ajia-do"
+    "Ajia-do",
+    "Ajiado"
   ],
   "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1335/162156l.jpg",
     "banner": null,
-    "color": null
+    "color": "#1a93f1"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "KlWt-uUQgzo",
+    "url": "https://www.youtube.com/watch?v=KlWt-uUQgzo",
+    "thumbnail": "https://i.ytimg.com/vi/KlWt-uUQgzo/hqdefault.jpg"
+  },
   "synopsis": "A planet of slumber where most of the inhabitants have fallen asleep due to the poison of the \"Tobias Tree.\" This is the story of a star traveler, of the \"Planetarium Ghost Travel Company\" (a.k.a. PGT), registered number 303, who travels to planets of slumber to remember and preserve the remaining culture.\n\n(Source: Pie International, translated)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-20T09:39:44.392Z",
+    "lastFetched": "2026-12-20T16:17:44.917Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

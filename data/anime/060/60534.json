@@ -41,12 +41,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 89,
-    "airingAt": 1797721200
+    "episode": 90,
+    "airingAt": 1798326000
   },
   "rating": "G - All Ages",
   "score": {
-    "malScore": 7.6,
+    "malScore": 7.59,
     "anilistScore": 7,
     "kitsuRating": null
   },
@@ -1602,7 +1602,9 @@
       "length": 2,
       "airDate": "2026-12-20",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Ofuro Dou Shiyokka naa",
+        "ja": "お風呂どうしよっかな~"
       },
       "tvdbShowId": 457929,
       "tvdbId": 12114056,
@@ -1615,7 +1617,7 @@
     "90": {
       "episode": "90",
       "length": 2,
-      "airDate": "2027-01-03",
+      "airDate": "2026-12-27",
       "title": {
         "en": null
       },
@@ -2268,10 +2270,27 @@
       "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
+    },
+    "S37": {
+      "episode": "S37",
+      "length": 2,
+      "airDate": "2026-12-18",
+      "title": {
+        "en": "Hanamaru Morning Radio 35: From Mii-chan-san",
+        "romaji": "Hanamaru Morning Radio Dai 35 Kai: Mii-chan-san kara",
+        "ja": "はなまるモーニングラジオ 第35回 みーちゃんさんから"
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": null,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T00:07:19.468Z",
+    "lastFetched": "2026-12-20T16:23:54.143Z",
     "sourcesUsed": [
       "mal",
       "anilist",

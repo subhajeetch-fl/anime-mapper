@@ -3,7 +3,7 @@
   "idMal": 65758,
   "mappings": {
     "mal": 65758,
-    "anilist": null,
+    "anilist": 221027,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -11,7 +11,7 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65758,
     "livechart": null,
     "animeplanet": null,
     "anisearch": null,
@@ -21,7 +21,9 @@
     "romaji": "Haru no Arashi to Monster",
     "english": "Spring Storm and Monster",
     "native": "春の嵐とモンスター",
-    "synonyms": []
+    "synonyms": [
+      "Spring Storm and Monster"
+    ]
   },
   "type": "TV",
   "source": "Manga",
@@ -46,32 +48,38 @@
   "genres": [
     "Romance",
     "School",
-    "Shoujo"
+    "Shoujo",
+    "Drama"
   ],
   "studios": [
     "Seven Arcs"
   ],
-  "producers": [],
+  "producers": [
+    "KADOKAWA"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
     "banner": null,
-    "color": null
+    "color": "#5daef1"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "-j59bOzNeuU",
+    "url": "https://www.youtube.com/watch?v=-j59bOzNeuU",
+    "thumbnail": "https://i.ytimg.com/vi/-j59bOzNeuU/hqdefault.jpg"
+  },
   "synopsis": "High school freshman Ranko Haruno's sole desire in life is to keep her head down and get by with as little human interaction as possible. It's working well until a random guy is literally hurled into her path (and knocked out when his head hits the wall). The one responsible? A guy she later finds out is her new stepbrother, Kaya Amamine... How exactly is she supposed to live with such a creepy jerk who seemingly has a penchant for violence?!\n\n(Source: Yen Press)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-20T09:39:41.626Z",
+    "lastFetched": "2026-12-20T16:17:40.521Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

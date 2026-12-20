@@ -27,8 +27,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 25,
   "aired": {
@@ -42,13 +42,10 @@
     "time": "17:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797753600
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 8.34,
+    "malScore": 8.4,
     "anilistScore": 8.2,
     "kitsuRating": null
   },
@@ -89,6 +86,19 @@
       "episodes": 24,
       "seasonYear": 2022,
       "relationType": "PREQUEL"
+    },
+    {
+      "malId": 65766,
+      "title": {
+        "romaji": "Aoashi 2nd Season Part 2",
+        "english": null,
+        "native": "アオアシ 第2期第2クール"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
+      "format": "TV",
+      "episodes": 12,
+      "seasonYear": 2027,
+      "relationType": "SEQUEL"
     }
   ],
   "episodes": {
@@ -262,7 +272,9 @@
       "length": 25,
       "airDate": "2026-12-20",
       "title": {
-        "en": null
+        "en": "Premonition of Complete",
+        "romaji": "Complete no Yokan",
+        "ja": "コンプリートの予感"
       },
       "tvdbShowId": 407840,
       "tvdbId": 11958610,
@@ -274,7 +286,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T23:32:47.471Z",
+    "lastFetched": "2026-12-20T16:25:33.085Z",
     "sourcesUsed": [
       "mal",
       "anilist",
