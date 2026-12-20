@@ -30,13 +30,13 @@
   },
   "type": "ONA",
   "source": "ORIGINAL",
-  "status": "Currently Airing",
-  "airing": true,
-  "episodeCount": 100,
+  "status": "Finished Airing",
+  "airing": false,
+  "episodeCount": 40,
   "episodeLength": 10,
   "aired": {
     "from": "2026-06-09T00:00:00+00:00",
-    "to": null
+    "to": "2026-11-10T00:00:00+00:00"
   },
   "season": "spring",
   "year": 2026,
@@ -89,7 +89,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-15T08:11:55.777Z",
+    "lastFetched": "2026-12-20T05:09:26.621Z",
     "sourcesUsed": [
       "mal",
       "anilist",
