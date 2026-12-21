@@ -32,12 +32,16 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-10-01T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
-  "broadcast": null,
+  "season": "fall",
+  "year": 2027,
+  "broadcast": {
+    "day": "Sundays",
+    "time": "17:00",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
@@ -66,7 +70,11 @@
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199793-AGp4pywG2OD3.jpg",
     "color": "#f1c9bb"
   },
-  "trailer": null,
+  "trailer": {
+    "youtubeId": "7ZjS3dmaE0M",
+    "url": "https://www.youtube.com/watch?v=7ZjS3dmaE0M",
+    "thumbnail": "https://i.ytimg.com/vi/7ZjS3dmaE0M/hqdefault.jpg"
+  },
   "synopsis": "Second season of Witch Watch.",
   "sequence": [
     {
@@ -508,146 +516,10 @@
       "absoluteEpisodeNumber": 25,
       "runtime": null,
       "image": null
-    },
-    "26": {
-      "episode": "26",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 26,
-      "absoluteEpisodeNumber": 26,
-      "runtime": null,
-      "image": null
-    },
-    "27": {
-      "episode": "27",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 27,
-      "absoluteEpisodeNumber": 27,
-      "runtime": null,
-      "image": null
-    },
-    "28": {
-      "episode": "28",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 28,
-      "absoluteEpisodeNumber": 28,
-      "runtime": null,
-      "image": null
-    },
-    "29": {
-      "episode": "29",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 29,
-      "absoluteEpisodeNumber": 29,
-      "runtime": null,
-      "image": null
-    },
-    "30": {
-      "episode": "30",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 30,
-      "absoluteEpisodeNumber": 30,
-      "runtime": null,
-      "image": null
-    },
-    "31": {
-      "episode": "31",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 31,
-      "absoluteEpisodeNumber": 31,
-      "runtime": null,
-      "image": null
-    },
-    "32": {
-      "episode": "32",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 32,
-      "absoluteEpisodeNumber": 32,
-      "runtime": null,
-      "image": null
-    },
-    "33": {
-      "episode": "33",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 33,
-      "absoluteEpisodeNumber": 33,
-      "runtime": null,
-      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T23:35:31.581Z",
+    "lastFetched": "2026-12-20T23:56:58.951Z",
     "sourcesUsed": [
       "mal",
       "anilist",
