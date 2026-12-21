@@ -28,8 +28,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -43,13 +43,10 @@
     "time": "02:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797872400
-  },
+  "nextAiringEpisode": null,
   "rating": "R - 17+ (violence & profanity)",
   "score": {
-    "malScore": 6.66,
+    "malScore": 6.84,
     "anilistScore": 6.3,
     "kitsuRating": null
   },
@@ -303,11 +300,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12020961/screencap/6b2962f6af9ed.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-20T16:20:48.481Z",
+    "lastFetched": "2026-12-21T20:26:55.847Z",
     "sourcesUsed": [
       "mal",
       "anilist",
