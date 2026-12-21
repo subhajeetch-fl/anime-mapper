@@ -33,11 +33,11 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-10-01T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
+  "season": "fall",
+  "year": 2027,
   "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
@@ -86,6 +86,19 @@
       "episodes": 13,
       "seasonYear": 2025,
       "relationType": "PREQUEL"
+    },
+    {
+      "malId": 65351,
+      "title": {
+        "romaji": "SPY×FAMILY THE MOVIE 2",
+        "english": null,
+        "native": "劇場版 SPY×FAMILY 第2弾"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
+      "format": "MOVIE",
+      "episodes": 1,
+      "seasonYear": null,
+      "relationType": "SIDE_STORY"
     }
   ],
   "episodes": {
@@ -312,7 +325,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-08T00:25:10.025Z",
+    "lastFetched": "2026-12-21T05:40:46.650Z",
     "sourcesUsed": [
       "mal",
       "anilist",

@@ -40,7 +40,10 @@
     "time": "02:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1799341200
+  },
   "rating": null,
   "score": {
     "malScore": null,
@@ -63,7 +66,7 @@
     "TV Tokyo"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1906/159845l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1906/159845l.webp",
     "banner": null,
     "color": "#50a1e4"
   },
@@ -478,7 +481,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-20T05:12:52.915Z",
+    "lastFetched": "2026-12-21T05:38:08.277Z",
     "sourcesUsed": [
       "mal",
       "anilist",

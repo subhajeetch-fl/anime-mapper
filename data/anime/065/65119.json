@@ -32,8 +32,8 @@
   },
   "type": "ONA",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 2,
   "aired": {
@@ -43,13 +43,10 @@
   "season": "fall",
   "year": 2026,
   "broadcast": null,
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797822000
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.6,
+    "malScore": 6.58,
     "anilistScore": null,
     "kitsuRating": null
   },
@@ -311,7 +308,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-20T05:14:16.022Z",
+    "lastFetched": "2026-12-21T05:39:31.357Z",
     "sourcesUsed": [
       "mal",
       "anilist",

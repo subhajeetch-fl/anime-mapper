@@ -33,13 +33,16 @@
   "episodeCount": 1,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
-    "to": "2027-01-01T00:00:00+00:00"
+    "from": "2027-08-06T00:00:00+00:00",
+    "to": "2027-08-06T00:00:00+00:00"
   },
   "season": "summer",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1817478000
+  },
   "rating": "PG",
   "score": {
     "malScore": null,
@@ -68,14 +71,14 @@
   "studios": [],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1170/159705l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1108/162232l.jpg",
     "banner": "https://media.kitsu.app/anime/50922/cover_image/dbbdf569e9018093d27d04505f101118.png",
-    "color": null
+    "color": "#1abbd6"
   },
   "trailer": {
-    "youtubeId": "E3Zk2270um8",
-    "url": "https://www.youtube.com/watch?v=E3Zk2270um8",
-    "thumbnail": "https://i.ytimg.com/vi/E3Zk2270um8/hqdefault.jpg"
+    "youtubeId": "cywJXkBtHMY",
+    "url": "https://www.youtube.com/watch?v=cywJXkBtHMY",
+    "thumbnail": "https://i.ytimg.com/vi/cywJXkBtHMY/hqdefault.jpg"
   },
   "synopsis": "Sixteenth One Piece movie.",
   "sequence": [
@@ -113,7 +116,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-01T16:09:36.484Z",
+    "lastFetched": "2026-12-21T05:37:43.998Z",
     "sourcesUsed": [
       "mal",
       "anilist",
