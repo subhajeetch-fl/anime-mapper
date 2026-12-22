@@ -42,7 +42,10 @@
     "time": "07:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 13,
+    "airingAt": 1798322400
+  },
   "rating": "G - All Ages",
   "score": {
     "malScore": null,
@@ -85,7 +88,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-19T23:41:35.541Z",
+    "lastFetched": "2026-12-22T02:47:17.290Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

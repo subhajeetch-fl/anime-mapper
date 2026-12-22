@@ -30,11 +30,11 @@
   "source": "Manga",
   "status": "Currently Airing",
   "airing": true,
-  "episodeCount": null,
+  "episodeCount": 10,
   "episodeLength": 24,
   "aired": {
     "from": "2026-10-05T00:00:00+00:00",
-    "to": null
+    "to": "2026-12-28T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
@@ -44,12 +44,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 9,
-    "airingAt": 1797861600
+    "episode": 10,
+    "airingAt": 1798466400
   },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.66,
+    "malScore": 6.64,
     "anilistScore": 6.9,
     "kitsuRating": null
   },
@@ -254,7 +254,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-20T23:59:16.126Z",
+    "lastFetched": "2026-12-22T02:43:43.778Z",
     "sourcesUsed": [
       "mal",
       "anilist",

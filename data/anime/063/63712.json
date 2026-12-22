@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -44,13 +44,10 @@
     "time": "22:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797858000
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.48,
+    "malScore": 6.61,
     "anilistScore": 6.4,
     "kitsuRating": null
   },
@@ -281,7 +278,9 @@
       "length": 25,
       "airDate": "2026-12-28",
       "title": {
-        "en": null
+        "en": "So What`s Wrong with Being Reborn and Making Lots of Friends?",
+        "romaji": "Tensei Shitara Nakama ga Takusan Dekita kedo Shitsumon Aru?",
+        "ja": "転生したら仲間が沢山できたけど質問ある?"
       },
       "tvdbShowId": 475306,
       "tvdbId": 12020438,
@@ -289,11 +288,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12020438/screencap/6b29231334c5b.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T23:40:16.302Z",
+    "lastFetched": "2026-12-22T02:46:04.571Z",
     "sourcesUsed": [
       "mal",
       "anilist",
