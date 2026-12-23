@@ -25,8 +25,8 @@
   },
   "type": "TV",
   "source": "Mixed media",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 11,
   "episodeLength": 23,
   "aired": {
@@ -40,13 +40,10 @@
     "time": "01:45",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 11,
-    "airingAt": 1797957900
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 5.45,
+    "malScore": 5.92,
     "anilistScore": 5.3,
     "kitsuRating": null
   },
@@ -228,10 +225,25 @@
       "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
+    },
+    "11": {
+      "episode": "11",
+      "length": 25,
+      "airDate": "2026-12-23",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": 11,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-21T20:29:14.834Z",
+    "lastFetched": "2026-12-23T00:58:43.200Z",
     "sourcesUsed": [
       "mal",
       "anilist",
