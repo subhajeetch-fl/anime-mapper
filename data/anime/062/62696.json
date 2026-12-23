@@ -28,8 +28,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -43,14 +43,11 @@
     "time": "23:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797948000
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.71,
-    "anilistScore": 6.5,
+    "malScore": 6.91,
+    "anilistScore": 6.7,
     "kitsuRating": null
   },
   "genres": [
@@ -124,7 +121,7 @@
       "length": 25,
       "airDate": "2026-10-20",
       "title": {
-        "en": "The Gofer Senior Officer/Racing Senior Officer",
+        "en": "The Gofer Senior Officer / Racing Senior Officer",
         "romaji": "Pashiri Junsachou / Bakusou Junsachou",
         "ja": "パシリ巡査長／爆走巡査長"
       },
@@ -194,7 +191,7 @@
       "title": {
         "en": "The Transforming Senior Patrolman",
         "romaji": "Henshin! Junsachou",
-        "ja": "変身!巡査長"
+        "ja": "変身! 巡査長"
       },
       "tvdbShowId": 469167,
       "tvdbId": 12022284,
@@ -275,7 +272,9 @@
       "length": 25,
       "airDate": "2026-12-22",
       "title": {
-        "en": null
+        "en": "The Video Letter Senior Patrolman / The Outbreak Senior Patrolman",
+        "romaji": "Video Letter Junsachou / Outbreak Junsachou",
+        "ja": "ビデオレター巡査長 / アウトブレイク巡査長"
       },
       "tvdbShowId": 469167,
       "tvdbId": 12022289,
@@ -287,7 +286,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-22T02:41:39.057Z",
+    "lastFetched": "2026-12-23T17:47:58.274Z",
     "sourcesUsed": [
       "mal",
       "anilist",

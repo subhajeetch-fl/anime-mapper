@@ -32,8 +32,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -47,13 +47,10 @@
     "time": "20:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1797944400
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.41,
+    "malScore": 6.44,
     "anilistScore": 6.5,
     "kitsuRating": null
   },
@@ -196,7 +193,7 @@
       "airDate": "2026-11-17",
       "title": {
         "en": "The Lovers` Lock",
-        "romaji": "Koibitotachi no Kagi",
+        "romaji": "Koibito-tachi no Kagi",
         "ja": "恋人たちの鍵"
       },
       "tvdbShowId": 475634,
@@ -229,7 +226,7 @@
       "airDate": "2026-12-01",
       "title": {
         "en": null,
-        "ja": "カレシ、だから"
+        "ja": "カレシ, だから"
       },
       "tvdbShowId": 475634,
       "tvdbId": 12022140,
@@ -245,7 +242,7 @@
       "airDate": "2026-12-08",
       "title": {
         "en": null,
-        "ja": "カフェ“潮”"
+        "ja": "カフェ\"潮\""
       },
       "tvdbShowId": 475634,
       "tvdbId": 12022141,
@@ -276,7 +273,9 @@
       "length": 25,
       "airDate": "2026-12-22",
       "title": {
-        "en": null
+        "en": "The Cold Sato-san Is Only **** to Me",
+        "romaji": "Shiotaiou no Satou-san ga Ore ni dake --",
+        "ja": "塩対応の佐藤さんが俺にだけ――"
       },
       "tvdbShowId": 475634,
       "tvdbId": 12022143,
@@ -284,11 +283,11 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12022143/screencap/6b2a6db0cae61.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-21T00:01:54.534Z",
+    "lastFetched": "2026-12-23T17:52:30.355Z",
     "sourcesUsed": [
       "mal",
       "anilist",
