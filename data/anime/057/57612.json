@@ -31,8 +31,8 @@
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -46,14 +46,11 @@
     "time": "00:45",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798040700
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.93,
-    "anilistScore": 6.9,
+    "malScore": 7,
+    "anilistScore": 7,
     "kitsuRating": null
   },
   "genres": [
@@ -97,6 +94,19 @@
       "episodes": 12,
       "seasonYear": 2023,
       "relationType": "PREQUEL"
+    },
+    {
+      "malId": 65840,
+      "title": {
+        "romaji": "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
+        "english": null,
+        "native": "帰還者の魔法は特別です 第3期"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221500-P4FOSCsBPmgi.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": null,
+      "relationType": "SEQUEL"
     }
   ],
   "episodes": {
@@ -292,7 +302,9 @@
       "length": 25,
       "airDate": "2026-12-24",
       "title": {
-        "en": null
+        "en": "Imperial Sword \"Royal Guard\"",
+        "romaji": "Royal Guard",
+        "ja": "皇剣[ロイヤルガード]"
       },
       "tvdbShowId": 432815,
       "tvdbId": 12023610,
@@ -304,7 +316,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-23T00:57:55.918Z",
+    "lastFetched": "2026-12-24T17:47:56.704Z",
     "sourcesUsed": [
       "mal",
       "anilist",

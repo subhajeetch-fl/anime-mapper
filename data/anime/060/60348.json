@@ -19,9 +19,11 @@
   },
   "title": {
     "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
-    "english": null,
+    "english": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
     "native": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」",
-    "synonyms": []
+    "synonyms": [
+      "Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw"
+    ]
   },
   "type": "ONA",
   "source": "Manga",
@@ -31,16 +33,19 @@
   "episodeLength": null,
   "aired": {
     "from": "2026-12-23T00:00:00+00:00",
-    "to": null
+    "to": "2027-02-10T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 2,
+    "airingAt": 1798556400
+  },
   "rating": null,
   "score": {
-    "malScore": null,
-    "anilistScore": null,
+    "malScore": 6.85,
+    "anilistScore": 6.7,
     "kitsuRating": null
   },
   "genres": [
@@ -60,7 +65,7 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1700/160746l.jpg",
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202282-LY333a7emvcx.jpg",
-    "color": "#e4bb35"
+    "color": "#f1c95d"
   },
   "trailer": {
     "youtubeId": "-NF3hbmXclE",
@@ -73,7 +78,7 @@
       "malId": 50139,
       "title": {
         "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
-        "english": "Disney Twisted-Wonderland: The Animation",
+        "english": "Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul",
         "native": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン1「エピソード オブ ハーツラビュル」"
       },
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140291-RAwYjwC9vWDR.png",
@@ -86,152 +91,77 @@
   "episodes": {
     "1": {
       "episode": "1",
-      "length": null,
-      "airDate": null,
+      "length": 30,
+      "airDate": "2026-12-23",
       "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
+        "en": "A Thrilling Pursuit",
+        "romaji": "Tsuibi Suspense!",
+        "ja": "追尾サスペンス!"
       },
       "tvdbShowId": null,
       "tvdbId": null,
-      "seasonNumber": 1,
+      "seasonNumber": null,
       "episodeNumber": 1,
-      "absoluteEpisodeNumber": 1,
+      "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
     },
     "2": {
       "episode": "2",
-      "length": null,
-      "airDate": null,
+      "length": 30,
+      "airDate": "2026-12-30",
       "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
+        "en": null
       },
       "tvdbShowId": null,
       "tvdbId": null,
-      "seasonNumber": 1,
+      "seasonNumber": null,
       "episodeNumber": 2,
-      "absoluteEpisodeNumber": 2,
+      "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
     },
     "3": {
       "episode": "3",
-      "length": null,
-      "airDate": null,
+      "length": 30,
+      "airDate": "2027-01-06",
       "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
+        "en": null
       },
       "tvdbShowId": null,
       "tvdbId": null,
-      "seasonNumber": 1,
+      "seasonNumber": null,
       "episodeNumber": 3,
-      "absoluteEpisodeNumber": 3,
+      "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
     },
     "4": {
       "episode": "4",
-      "length": null,
-      "airDate": null,
+      "length": 30,
+      "airDate": "2027-01-13",
       "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
+        "en": null
       },
       "tvdbShowId": null,
       "tvdbId": null,
-      "seasonNumber": 1,
+      "seasonNumber": null,
       "episodeNumber": 4,
-      "absoluteEpisodeNumber": 4,
-      "runtime": null,
-      "image": null
-    },
-    "5": {
-      "episode": "5",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 5,
-      "absoluteEpisodeNumber": 5,
-      "runtime": null,
-      "image": null
-    },
-    "6": {
-      "episode": "6",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 6,
-      "absoluteEpisodeNumber": 6,
-      "runtime": null,
-      "image": null
-    },
-    "7": {
-      "episode": "7",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 7,
-      "absoluteEpisodeNumber": 7,
-      "runtime": null,
-      "image": null
-    },
-    "8": {
-      "episode": "8",
-      "length": null,
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 8,
-      "absoluteEpisodeNumber": 8,
+      "absoluteEpisodeNumber": null,
       "runtime": null,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-23T00:59:27.740Z",
+    "lastFetched": "2026-12-24T17:49:25.863Z",
     "sourcesUsed": [
       "mal",
+      "kitsu",
       "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "kitsu-episodes (fallback)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

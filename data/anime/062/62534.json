@@ -25,8 +25,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 13,
   "episodeLength": 24,
   "aired": {
@@ -40,14 +40,11 @@
     "time": "00:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 13,
-    "airingAt": 1798038000
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.54,
-    "anilistScore": 5.9,
+    "malScore": 6.45,
+    "anilistScore": 6,
     "kitsuRating": null
   },
   "genres": [
@@ -301,7 +298,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-23T01:03:23.258Z",
+    "lastFetched": "2026-12-24T17:53:19.180Z",
     "sourcesUsed": [
       "mal",
       "anilist",

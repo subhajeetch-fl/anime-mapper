@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Original",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -44,13 +44,10 @@
     "time": "00:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798124400
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.49,
+    "malScore": 6.66,
     "anilistScore": 6.1,
     "kitsuRating": null
   },
@@ -257,12 +254,12 @@
       "seasonNumber": 1,
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
-      "runtime": 24,
-      "image": null
+      "runtime": 23,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12024596/screencap/6b2d41a75964b.jpg"
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T23:35:28.633Z",
+    "lastFetched": "2026-12-24T17:53:54.361Z",
     "sourcesUsed": [
       "mal",
       "anilist",
