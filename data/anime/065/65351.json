@@ -3,7 +3,7 @@
   "idMal": 65351,
   "mappings": {
     "mal": 65351,
-    "anilist": null,
+    "anilist": 221348,
     "anidb": 20536,
     "kitsu": null,
     "simkl": null,
@@ -18,10 +18,13 @@
     "notify": null
   },
   "title": {
-    "romaji": "Spy x Family Movie 2",
+    "romaji": "SPY×FAMILY THE MOVIE 2",
     "english": null,
     "native": "劇場版 SPY×FAMILY 第2弾",
-    "synonyms": []
+    "synonyms": [
+      "SxF Movie 2",
+      "劇場版 スパイファミリー 第2弾"
+    ]
   },
   "type": "Movie",
   "source": "Manga",
@@ -48,33 +51,63 @@
     "Childcare",
     "Comedy",
     "Shounen",
-    "Super Power"
+    "Super Power",
+    "Slice of Life",
+    "Supernatural"
   ],
   "studios": [
     "Wit Studio",
     "CloverWorks"
   ],
-  "producers": [],
+  "producers": [
+    "Toho"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1420/162226l.jpg",
     "banner": null,
-    "color": null
+    "color": "#e435a1"
   },
   "trailer": null,
   "synopsis": "Second Spy x Family movie.",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 53888,
+      "title": {
+        "romaji": "SPY×FAMILY CODE: White",
+        "english": "SPY x FAMILY CODE: White",
+        "native": "SPY×FAMILY CODE: White"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158928-xqE0euKlQMnY.jpg",
+      "format": "MOVIE",
+      "episodes": 1,
+      "seasonYear": 2023,
+      "relationType": "OTHER"
+    },
+    {
+      "malId": 65350,
+      "title": {
+        "romaji": "SPY×FAMILY Season 4",
+        "english": "SPY x FAMILY Season 4",
+        "native": "SPY×FAMILY Season 4"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219714-1qmlRk0eU1tb.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": 2027,
+      "relationType": "PARENT"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-21T05:40:47.214Z",
+    "lastFetched": "2026-12-24T00:46:34.493Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

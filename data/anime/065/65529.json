@@ -31,7 +31,7 @@
   "status": "Currently Airing",
   "airing": true,
   "episodeCount": 6,
-  "episodeLength": null,
+  "episodeLength": 28,
   "aired": {
     "from": "2026-12-23T00:00:00+00:00",
     "to": null
@@ -50,8 +50,7 @@
     "Sci-Fi",
     "Drama",
     "Mystery",
-    "Thriller",
-    "Science Fiction"
+    "Thriller"
   ],
   "studios": [
     "Original Force",
@@ -192,7 +191,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-22T18:13:16.879Z",
+    "lastFetched": "2026-12-24T00:47:36.191Z",
     "sourcesUsed": [
       "mal",
       "anilist",
@@ -200,6 +199,7 @@
       "zenshin"
     ],
     "missingSources": [
+      "kitsu (skipped - not needed)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1

@@ -27,11 +27,11 @@
   "source": "Other",
   "status": "Currently Airing",
   "airing": true,
-  "episodeCount": null,
+  "episodeCount": 10,
   "episodeLength": 4,
   "aired": {
     "from": "2026-10-21T00:00:00+00:00",
-    "to": null
+    "to": "2026-12-23T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
@@ -40,10 +40,7 @@
     "time": "21:54",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 10,
-    "airingAt": 1798030440
-  },
+  "nextAiringEpisode": null,
   "rating": "G - All Ages",
   "score": {
     "malScore": null,
@@ -83,7 +80,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-21T05:41:01.093Z",
+    "lastFetched": "2026-12-24T00:46:49.281Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
