@@ -29,8 +29,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 11,
   "episodeLength": 24,
   "aired": {
@@ -44,13 +44,10 @@
     "time": "22:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 11,
-    "airingAt": 1798205400
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.35,
+    "malScore": 7.46,
     "anilistScore": 6.6,
     "kitsuRating": null
   },
@@ -267,7 +264,7 @@
       "length": 25,
       "airDate": "2026-12-25",
       "title": {
-        "en": null,
+        "en": "Meltdowner",
         "romaji": "Meltdowner",
         "ja": "麦野沈利[メルトダウナー]"
       },
@@ -281,7 +278,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-24T17:50:13.886Z",
+    "lastFetched": "2026-12-25T17:50:39.022Z",
     "sourcesUsed": [
       "mal",
       "anilist",
