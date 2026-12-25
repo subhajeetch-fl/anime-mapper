@@ -30,12 +30,16 @@
   "episodeCount": 8,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": "2027-01-06T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
   "year": 2027,
-  "broadcast": null,
+  "broadcast": {
+    "day": "Wednesdays",
+    "time": "22:30",
+    "timezone": "Asia/Tokyo"
+  },
   "nextAiringEpisode": null,
   "rating": null,
   "score": {
@@ -60,7 +64,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-17T02:09:17.228Z",
+    "lastFetched": "2026-12-25T00:49:21.332Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
