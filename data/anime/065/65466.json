@@ -3,18 +3,18 @@
   "idMal": 65466,
   "mappings": {
     "mal": 65466,
-    "anilist": null,
-    "anidb": null,
+    "anilist": 217787,
+    "anidb": 20452,
     "kitsu": null,
-    "simkl": null,
-    "tmdb": null,
-    "tvdb": null,
-    "trakt": null,
-    "traktType": null,
-    "shikimori": null,
-    "livechart": null,
-    "animeplanet": null,
-    "anisearch": null,
+    "simkl": 3273468,
+    "tmdb": 315682,
+    "tvdb": 483316,
+    "trakt": 329158,
+    "traktType": "shows",
+    "shikimori": 65466,
+    "livechart": 13537,
+    "animeplanet": "pop-pap-polters",
+    "anisearch": 21902,
     "notify": null
   },
   "title": {
@@ -27,11 +27,11 @@
   "source": "Original",
   "status": "Currently Airing",
   "airing": true,
-  "episodeCount": null,
+  "episodeCount": 12,
   "episodeLength": 4,
   "aired": {
     "from": "2026-10-04T00:00:00+00:00",
-    "to": null
+    "to": "2026-12-27T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
@@ -40,7 +40,10 @@
     "time": "10:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 12,
+    "airingAt": 1798333200
+  },
   "rating": "G - All Ages",
   "score": {
     "malScore": null,
@@ -53,25 +56,27 @@
   "studios": [
     "Mozu Studios"
   ],
-  "producers": [],
+  "producers": [
+    "Shin-Ei Animation"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1372/161204l.jpg",
     "banner": null,
-    "color": null
+    "color": "#d6781a"
   },
   "trailer": null,
   "synopsis": "The anime combines miniatures and stop-motion animation to depict the bustling daily life of three ghost siblings living in a room of a (human) homeowner.",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-22T12:12:48.501Z",
+    "lastFetched": "2026-12-26T00:27:44.498Z",
     "sourcesUsed": [
       "mal",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)",
       "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1

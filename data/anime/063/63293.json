@@ -23,13 +23,15 @@
     "native": "ホタルの嫁入り",
     "synonyms": [
       "Les Noces des Lucioles",
-      "วิวาห์แห่งหิ่งห้อย"
+      "วิวาห์แห่งหิ่งห้อย",
+      "ホタ嫁",
+      "HotaYome"
     ]
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 23,
   "aired": {
@@ -43,13 +45,10 @@
     "time": "23:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798209000
-  },
+  "nextAiringEpisode": null,
   "rating": "R - 17+ (violence & profanity)",
   "score": {
-    "malScore": 7.72,
+    "malScore": 7.77,
     "anilistScore": 7.7,
     "kitsuRating": null
   },
@@ -93,6 +92,19 @@
       "episodes": null,
       "seasonYear": 2026,
       "relationType": "SIDE_STORY"
+    },
+    {
+      "malId": 65927,
+      "title": {
+        "romaji": "Hotaru no Yomeiri 2nd Season",
+        "english": null,
+        "native": "ホタルの嫁入り 第2期"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221606-xl8u6aowvC0d.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": null,
+      "relationType": "SEQUEL"
     }
   ],
   "episodes": {
@@ -245,7 +257,9 @@
       "length": 25,
       "airDate": "2026-12-11",
       "title": {
-        "en": "Certainty"
+        "en": "Certainty",
+        "romaji": "Kakushin",
+        "ja": "確信"
       },
       "tvdbShowId": 472641,
       "tvdbId": 12026027,
@@ -260,7 +274,9 @@
       "length": 25,
       "airDate": "2026-12-18",
       "title": {
-        "en": "Dear Mr. Shinpei"
+        "en": "Dear Mr. Shinpei",
+        "romaji": "\"Shinpei-san e.\"",
+        "ja": "「進平さんへ。」"
       },
       "tvdbShowId": 472641,
       "tvdbId": 12026028,
@@ -275,7 +291,9 @@
       "length": 25,
       "airDate": "2026-12-25",
       "title": {
-        "en": null
+        "en": "Someone I Want to Make Happy",
+        "romaji": "Shiawase ni Shitai Hito",
+        "ja": "幸せにしたい人"
       },
       "tvdbShowId": 472641,
       "tvdbId": 12026029,
@@ -377,7 +395,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-25T00:41:54.489Z",
+    "lastFetched": "2026-12-26T00:28:31.103Z",
     "sourcesUsed": [
       "mal",
       "anilist",
