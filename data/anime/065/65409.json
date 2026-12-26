@@ -25,8 +25,8 @@
   },
   "type": "TV",
   "source": "Other",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 10,
   "episodeLength": 4,
   "aired": {
@@ -80,7 +80,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-24T00:46:49.281Z",
+    "lastFetched": "2026-12-26T06:01:31.656Z",
     "sourcesUsed": [
       "mal",
       "kitsu",

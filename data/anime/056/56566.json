@@ -45,8 +45,8 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 146,
-    "airingAt": 1798192800
+    "episode": 147,
+    "airingAt": 1806660000
   },
   "rating": "PG - Children",
   "score": {
@@ -2557,14 +2557,16 @@
       "episodeNumber": 145,
       "absoluteEpisodeNumber": null,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12129671/screencap/6b2ed1690fc5d.jpg"
     },
     "146": {
       "episode": "146",
       "length": 25,
       "airDate": "2026-12-25",
       "title": {
-        "en": null
+        "en": "And So the Feast Begins",
+        "romaji": "Soshite Utage ga Hajimaru",
+        "ja": "そして宴がはじまる"
       },
       "tvdbShowId": 435020,
       "tvdbId": 12129672,
@@ -2572,27 +2574,27 @@
       "episodeNumber": 146,
       "absoluteEpisodeNumber": null,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12129672/screencap/6b2ed1c2a2037.jpg"
     },
     "147": {
       "episode": "147",
       "length": 25,
-      "airDate": "2027-01-01",
+      "airDate": "2027-04-02",
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 435020,
+      "tvdbId": 12158385,
+      "seasonNumber": 1,
       "episodeNumber": 147,
       "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "runtime": 24,
       "image": null
     },
     "148": {
       "episode": "148",
       "length": 25,
-      "airDate": "2027-01-08",
+      "airDate": "2027-04-09",
       "title": {
         "en": null
       },
@@ -2674,7 +2676,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-24T17:47:28.131Z",
+    "lastFetched": "2026-12-26T06:07:26.402Z",
     "sourcesUsed": [
       "mal",
       "anilist",
