@@ -4,8 +4,8 @@
   "mappings": {
     "mal": 61937,
     "anilist": 195033,
-    "anidb": 19413,
-    "kitsu": 50295,
+    "anidb": null,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -54,7 +54,7 @@
   ],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1881/150810l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1881/150810l.jpg",
     "banner": null,
     "color": "#5daee4"
   },
@@ -77,7 +77,7 @@
   ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-25T17:52:24.081Z",
+    "lastFetched": "2026-12-26T16:48:02.360Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
@@ -85,9 +85,7 @@
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "episodes (no data from Zenshin or Kitsu)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

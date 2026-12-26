@@ -4,8 +4,8 @@
   "mappings": {
     "mal": 62328,
     "anilist": 196750,
-    "anidb": 19514,
-    "kitsu": 50297,
+    "anidb": null,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -54,7 +54,7 @@
     "Lune Pictures"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1790/151647l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1790/151647l.webp",
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196750-cmc0IEyZbqOj.jpg",
     "color": "#bb35e4"
   },
@@ -63,7 +63,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-24T17:52:50.584Z",
+    "lastFetched": "2026-12-26T16:48:57.166Z",
     "sourcesUsed": [
       "mal",
       "anilist",
@@ -71,8 +71,7 @@
       "zenshin"
     ],
     "missingSources": [
-      "kitsu (skipped - not needed)",
-      "episodes (no data from Zenshin or Kitsu)"
+      "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1
   }

@@ -4,8 +4,8 @@
   "mappings": {
     "mal": 62406,
     "anilist": 188928,
-    "anidb": 19556,
-    "kitsu": 50302,
+    "anidb": null,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -54,7 +54,7 @@
     "Mary Jane"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1636/151847l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1636/151847l.webp",
     "banner": null,
     "color": "#e4865d"
   },
@@ -63,7 +63,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-14T02:24:28.367Z",
+    "lastFetched": "2026-12-26T16:49:08.383Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
@@ -71,9 +71,7 @@
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "episodes (no data from Zenshin or Kitsu)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

@@ -3,7 +3,7 @@
   "idMal": 63295,
   "mappings": {
     "mal": 63295,
-    "anilist": 205962,
+    "anilist": null,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,15 +18,10 @@
     "notify": null
   },
   "title": {
-    "romaji": "Starlight Project: Itsuka Dareka ni Todoku ■■■",
+    "romaji": "Starlight Project (Shinsaku Animation Zoku-hen)",
     "english": null,
-    "native": "スタァライト プロジェクト いつかだれかにとどく■■■",
-    "synonyms": [
-      "スタァライト プロジェクト 完全新作アニメーション",
-      "Starlight Project Kanzen Shinsaku Animation",
-      "レヴュー・スタァライト(新作アニメーション)",
-      "Revue Starlight (Shinsaku Animation)"
-    ]
+    "native": "スタァライト プロジェクト 新作アニメーション",
+    "synonyms": []
   },
   "type": "unknown",
   "source": "Original",
@@ -58,51 +53,21 @@
     "banner": null,
     "color": null
   },
-  "trailer": {
-    "youtubeId": "7M6YUlbkA0E",
-    "url": "https://www.youtube.com/watch?v=7M6YUlbkA0E",
-    "thumbnail": "https://i.ytimg.com/vi/7M6YUlbkA0E/hqdefault.jpg"
-  },
+  "trailer": null,
   "synopsis": "A new anime sequel for the Starlight Project series.",
-  "sequence": [
-    {
-      "malId": 35503,
-      "title": {
-        "romaji": "Shoujo☆Kageki Revue Starlight",
-        "english": "Revue Starlight",
-        "native": "少女☆歌劇 レヴュー・スタァライト"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx98658-Xz8uliDO7dzZ.png",
-      "format": "TV",
-      "episodes": 12,
-      "seasonYear": 2018,
-      "relationType": "OTHER"
-    },
-    {
-      "malId": 40664,
-      "title": {
-        "romaji": "Shoujo☆Kageki Revue Starlight Movie",
-        "english": "Revue Starlight: The Movie",
-        "native": "劇場版 少女☆歌劇 レヴュースタァライト"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113024-OdzOh0OKFPTN.png",
-      "format": "MOVIE",
-      "episodes": 1,
-      "seasonYear": 2021,
-      "relationType": "OTHER"
-    }
-  ],
+  "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-21T00:00:28.925Z",
+    "lastFetched": "2026-12-26T16:53:11.889Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "anilist (not in ID mappings)"
+    ],
     "dataVersion": 1
   }
 }

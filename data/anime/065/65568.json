@@ -11,10 +11,10 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 65568,
     "livechart": null,
     "animeplanet": null,
-    "anisearch": null,
+    "anisearch": 22077,
     "notify": null
   },
   "title": {
@@ -25,8 +25,8 @@
   },
   "type": "OVA",
   "source": "Manga",
-  "status": "Not yet aired",
-  "airing": false,
+  "status": "Currently Airing",
+  "airing": true,
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
@@ -60,14 +60,14 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-06T12:22:12.943Z",
+    "lastFetched": "2026-12-26T16:45:11.831Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "animeApi database (no record)",
       "anilist (not in ID mappings)"
     ],
     "dataVersion": 1

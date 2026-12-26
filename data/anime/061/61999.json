@@ -27,8 +27,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -42,14 +42,11 @@
     "time": "17:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798273800
-  },
+  "nextAiringEpisode": null,
   "rating": "R - 17+ (violence & profanity)",
   "score": {
-    "malScore": 6.8,
-    "anilistScore": 6.7,
+    "malScore": 6.87,
+    "anilistScore": 6.8,
     "kitsuRating": null
   },
   "genres": [
@@ -68,7 +65,7 @@
     "HIKE"
   ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1299/159977l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1299/159977l.jpg",
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
     "color": "#e4bb5d"
   },
@@ -78,7 +75,21 @@
     "thumbnail": "https://i.ytimg.com/vi/iX4N-Z5Hbxw/hqdefault.jpg"
   },
   "synopsis": "The mask brings calamity. The mask revels in slaughter. The mask has a will of its own... Peru, a traveling mask merchant, possesses the ability to craft mysterious masks that give its wearers unique powers. In a city shrouded in an eerie atmosphere, he encounters Sonah, a mysterious young girl. As revelations unfold and inner conflicts arise, a young boy takes his first steps forward! Immerse yourself in a thrilling mask battle fantasy!\n\n(Source: Orange Inc.)",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": null,
+      "title": {
+        "romaji": "Shuiro no Kamen Part 2",
+        "english": null,
+        "native": "朱色の仮面 第2クール"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221650-7Cudg32jYdF8.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": 2027,
+      "relationType": "SEQUEL"
+    }
+  ],
   "episodes": {
     "1": {
       "episode": "1",
@@ -182,7 +193,7 @@
       "length": 25,
       "airDate": "2026-11-21",
       "title": {
-        "en": null,
+        "en": "The Mask of Necromancy",
         "ja": "死霊の仮面"
       },
       "tvdbShowId": 465542,
@@ -198,7 +209,9 @@
       "length": 25,
       "airDate": "2026-11-28",
       "title": {
-        "en": null
+        "en": "The Space Between Life and Death",
+        "romaji": "Sei to Shi no Hazama",
+        "ja": "生と死の狭間"
       },
       "tvdbShowId": 465542,
       "tvdbId": 12027517,
@@ -213,7 +226,9 @@
       "length": 25,
       "airDate": "2026-12-05",
       "title": {
-        "en": null
+        "en": "The Forbidden Choice",
+        "romaji": "Kinki no Sentaku",
+        "ja": "禁忌の選択"
       },
       "tvdbShowId": 465542,
       "tvdbId": 12027518,
@@ -228,7 +243,9 @@
       "length": 25,
       "airDate": "2026-12-12",
       "title": {
-        "en": null
+        "en": "Most Powerful and Evil",
+        "romaji": "Saikyou to Saikyou",
+        "ja": "最強と最凶"
       },
       "tvdbShowId": 465542,
       "tvdbId": 12027519,
@@ -243,7 +260,9 @@
       "length": 25,
       "airDate": "2026-12-19",
       "title": {
-        "en": null
+        "en": "Reconciliation",
+        "romaji": "Wakai",
+        "ja": "和解"
       },
       "tvdbShowId": 465542,
       "tvdbId": 12027520,
@@ -258,7 +277,9 @@
       "length": 25,
       "airDate": "2026-12-26",
       "title": {
-        "en": null
+        "en": "Libra Task Force",
+        "romaji": "Shouren Tai",
+        "ja": "秤聯隊"
       },
       "tvdbShowId": 465542,
       "tvdbId": 12027521,
@@ -270,7 +291,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-25T17:52:38.954Z",
+    "lastFetched": "2026-12-26T16:48:17.870Z",
     "sourcesUsed": [
       "mal",
       "anilist",

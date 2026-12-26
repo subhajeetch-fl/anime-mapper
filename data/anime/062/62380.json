@@ -4,8 +4,8 @@
   "mappings": {
     "mal": 62380,
     "anilist": 198048,
-    "anidb": 19547,
-    "kitsu": 50309,
+    "anidb": null,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -42,7 +42,7 @@
   "nextAiringEpisode": null,
   "rating": "Rx - Hentai",
   "score": {
-    "malScore": 7.26,
+    "malScore": 7.25,
     "anilistScore": 6.9,
     "kitsuRating": null
   },
@@ -66,7 +66,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-25T17:53:27.885Z",
+    "lastFetched": "2026-12-26T16:49:06.176Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
@@ -74,9 +74,7 @@
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "episodes (no data from Zenshin or Kitsu)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

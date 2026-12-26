@@ -3,9 +3,9 @@
   "idMal": 61911,
   "mappings": {
     "mal": 61911,
-    "anilist": 191451,
-    "anidb": 19314,
-    "kitsu": 50304,
+    "anilist": null,
+    "anidb": null,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -14,7 +14,7 @@
     "shikimori": 61911,
     "livechart": null,
     "animeplanet": null,
-    "anisearch": null,
+    "anisearch": 20825,
     "notify": null
   },
   "title": {
@@ -33,17 +33,13 @@
     "from": "2025-07-25T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
-  "broadcast": {
-    "day": null,
-    "time": null,
-    "timezone": null
-  },
+  "season": "summer",
+  "year": 2025,
+  "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "Rx - Hentai",
   "score": {
-    "malScore": 6.12,
+    "malScore": 6.1,
     "anilistScore": null,
     "kitsuRating": null
   },
@@ -64,15 +60,15 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-07-02T07:42:58.744Z",
+    "lastFetched": "2026-12-26T16:29:16.296Z",
     "sourcesUsed": [
-      "jikan",
+      "mal",
       "kitsu",
-      "animeapi.my.id",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist"
+      "anilist (not in ID mappings)"
     ],
     "dataVersion": 1
   }

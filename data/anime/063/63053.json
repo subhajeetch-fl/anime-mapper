@@ -27,8 +27,8 @@
   },
   "type": "TV",
   "source": "Novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 25,
   "aired": {
@@ -42,13 +42,10 @@
     "time": "23:45",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798296300
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 5.45,
+    "malScore": 5.83,
     "anilistScore": 5.2,
     "kitsuRating": null
   },
@@ -215,7 +212,7 @@
       "length": 25,
       "airDate": "2026-12-05",
       "title": {
-        "en": null,
+        "en": "The Captured Heart",
         "romaji": "Torawareta Kokoro",
         "ja": "囚ワレタ心"
       },
@@ -232,7 +229,7 @@
       "length": 25,
       "airDate": "2026-12-12",
       "title": {
-        "en": null,
+        "en": "A Clown Dancing in the Night",
         "romaji": "Yoru ni Mau Douke",
         "ja": "夜ニ舞ウ道化"
       },
@@ -249,7 +246,9 @@
       "length": 25,
       "airDate": "2026-12-19",
       "title": {
-        "en": null
+        "en": "A Lonely Journey",
+        "romaji": "Kodoku na Tabiji",
+        "ja": "孤独ナ旅路"
       },
       "tvdbShowId": 471316,
       "tvdbId": 12077884,
@@ -276,7 +275,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-25T00:39:52.789Z",
+    "lastFetched": "2026-12-26T16:51:52.479Z",
     "sourcesUsed": [
       "mal",
       "anilist",

@@ -11,10 +11,10 @@
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
+    "shikimori": 64297,
     "livechart": null,
     "animeplanet": null,
-    "anisearch": null,
+    "anisearch": 21540,
     "notify": null
   },
   "title": {
@@ -33,27 +33,23 @@
     "from": "2026-05-29T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
-  "broadcast": {
-    "day": null,
-    "time": null,
-    "timezone": null
-  },
+  "season": "spring",
+  "year": 2026,
+  "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "Rx - Hentai",
   "score": {
-    "malScore": 5.78,
+    "malScore": 5.65,
     "anilistScore": null,
     "kitsuRating": null
   },
   "genres": [
     "Hentai"
   ],
-  "studios": [],
-  "producers": [
+  "studios": [
     "Majin"
   ],
+  "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1856/158248l.jpg",
     "banner": null,
@@ -64,16 +60,15 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-07-03T07:09:50.518Z",
+    "lastFetched": "2026-12-26T16:35:38.593Z",
     "sourcesUsed": [
-      "jikan",
+      "mal",
       "kitsu",
-      "animeapi.my.id",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist (not in ID mappings)",
-      "episodes (no data from Zenshin or Jikan)"
+      "anilist (not in ID mappings)"
     ],
     "dataVersion": 1
   }

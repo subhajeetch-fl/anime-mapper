@@ -3,7 +3,7 @@
   "idMal": 64741,
   "mappings": {
     "mal": 64741,
-    "anilist": 185855,
+    "anilist": null,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -58,14 +58,14 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-22T11:58:16.900Z",
+    "lastFetched": "2026-12-26T16:38:38.665Z",
     "sourcesUsed": [
       "mal",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist",
+      "anilist (not in ID mappings)",
       "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1

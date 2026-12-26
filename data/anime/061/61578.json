@@ -30,8 +30,8 @@
   },
   "type": "TV",
   "source": "4-koma manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -45,13 +45,10 @@
     "time": "00:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798299000
-  },
+  "nextAiringEpisode": null,
   "rating": "R+ - Mild Nudity",
   "score": {
-    "malScore": 7.85,
+    "malScore": 7.99,
     "anilistScore": 7.5,
     "kitsuRating": null
   },
@@ -247,7 +244,9 @@
       "length": 25,
       "airDate": "2026-12-13",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Komaro to Raamen/ Komaro no Hatsu Baito/ Hisako no Honne",
+        "ja": "こまろとラーメン／こまろの初バイト／寿子のホンネ"
       },
       "tvdbShowId": 463051,
       "tvdbId": 11975557,
@@ -290,7 +289,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-25T17:51:41.519Z",
+    "lastFetched": "2026-12-26T16:47:20.017Z",
     "sourcesUsed": [
       "mal",
       "anilist",

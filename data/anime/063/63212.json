@@ -3,7 +3,7 @@
   "idMal": 63212,
   "mappings": {
     "mal": 63212,
-    "anilist": 205081,
+    "anilist": null,
     "anidb": null,
     "kitsu": 50446,
     "simkl": null,
@@ -18,12 +18,11 @@
     "notify": null
   },
   "title": {
-    "romaji": "Kaguya-sama wa Kokurasetai: Kanketsu-hen",
+    "romaji": "Kaguya-sama wa Kokurasetai Movie",
     "english": "Kaguya-sama: Love is War Movie",
-    "native": "かぐや様は告らせたい 完結編",
+    "native": "劇場版 かぐや様は告らせたい",
     "synonyms": [
-      "Kaguya Wants to be Confessed To Movie",
-      "Kaguya-sama: Love is War - Final Chapter"
+      "Kaguya Wants to be Confessed To Movie"
     ]
   },
   "type": "Movie",
@@ -51,8 +50,6 @@
     "Romance",
     "School",
     "Seinen",
-    "Psychological",
-    "Slice of Life",
     "Drama"
   ],
   "studios": [],
@@ -60,29 +57,11 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1195/154761l.jpg",
     "banner": null,
-    "color": "#f15d86"
+    "color": null
   },
-  "trailer": {
-    "youtubeId": "Ze01UmWE4XU",
-    "url": "https://www.youtube.com/watch?v=Ze01UmWE4XU",
-    "thumbnail": "https://i.ytimg.com/vi/Ze01UmWE4XU/hqdefault.jpg"
-  },
+  "trailer": null,
   "synopsis": "The final chapters of Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen as a completely new theatrical movie based on an original story written by the original creator.",
-  "sequence": [
-    {
-      "malId": 61903,
-      "title": {
-        "romaji": "Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
-        "english": "Kaguya-sama: Love Is War -Stairway to Adulthood-",
-        "native": "かぐや様は告らせたい 大人への階段"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194884-rHgGAzKSCEWz.jpg",
-      "format": "SPECIAL",
-      "episodes": 2,
-      "seasonYear": 2025,
-      "relationType": "PREQUEL"
-    }
-  ],
+  "sequence": [],
   "episodes": {
     "1": {
       "episode": "1",
@@ -103,14 +82,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-09T05:21:28.405Z",
+    "lastFetched": "2026-12-26T16:52:51.268Z",
     "sourcesUsed": [
       "mal",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
+      "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1
