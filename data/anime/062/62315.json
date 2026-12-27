@@ -4,8 +4,8 @@
   "mappings": {
     "mal": 62315,
     "anilist": 196722,
-    "anidb": null,
-    "kitsu": null,
+    "anidb": 19510,
+    "kitsu": 50299,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -62,7 +62,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-26T16:48:52.877Z",
+    "lastFetched": "2026-12-27T17:31:09.434Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
@@ -70,7 +70,9 @@
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "episodes (no data from Zenshin or Kitsu)"
+    ],
     "dataVersion": 1
   }
 }

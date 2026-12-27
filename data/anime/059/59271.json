@@ -3,9 +3,9 @@
   "idMal": 59271,
   "mappings": {
     "mal": 59271,
-    "anilist": 143383,
+    "anilist": null,
     "anidb": null,
-    "kitsu": 45732,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -14,7 +14,7 @@
     "shikimori": 59271,
     "livechart": null,
     "animeplanet": null,
-    "anisearch": 12833,
+    "anisearch": null,
     "notify": null
   },
   "title": {
@@ -28,18 +28,14 @@
   "status": "Finished Airing",
   "airing": false,
   "episodeCount": 1,
-  "episodeLength": null,
+  "episodeLength": 22,
   "aired": {
     "from": "1960-11-26T00:00:00+00:00",
-    "to": null
+    "to": "1960-11-26T00:00:00+00:00"
   },
-  "season": null,
-  "year": null,
-  "broadcast": {
-    "day": null,
-    "time": null,
-    "timezone": null
-  },
+  "season": "fall",
+  "year": 1960,
+  "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "G - All Ages",
   "score": {
@@ -62,15 +58,15 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-06-30T20:05:25.095Z",
+    "lastFetched": "2026-12-27T17:06:51.759Z",
     "sourcesUsed": [
-      "jikan",
-      "kitsu",
-      "animeapi.my.id",
+      "mal",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist"
+      "anilist (not in ID mappings)",
+      "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1
   }

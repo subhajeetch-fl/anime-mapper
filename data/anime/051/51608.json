@@ -3,7 +3,7 @@
   "idMal": 51608,
   "mappings": {
     "mal": 51608,
-    "anilist": 200639,
+    "anilist": null,
     "anidb": null,
     "kitsu": 45832,
     "simkl": null,
@@ -33,52 +33,62 @@
   "episodeLength": 3,
   "aired": {
     "from": "2022-02-03T00:00:00+00:00",
-    "to": "2022-02-03"
+    "to": "2022-02-03T00:00:00+00:00"
   },
-  "season": null,
-  "year": null,
-  "broadcast": {
-    "day": null,
-    "time": null,
-    "timezone": null
-  },
+  "season": "winter",
+  "year": 2022,
+  "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.39,
+    "malScore": 7.4,
     "anilistScore": null,
-    "kitsuRating": 7.47
+    "kitsuRating": null
   },
   "genres": [
     "Action",
-    "Music",
-    "Fantasy",
-    "Idol",
-    "Anime Influenced"
+    "Music"
   ],
   "studios": [],
-  "producers": [
-    "Hololive Production"
-  ],
+  "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1352/122742l.jpg",
-    "banner": "https://media.kitsu.app/anime/45832/cover_image/f920851fa55f034660799f74aadf226f.jpg",
+    "banner": null,
     "color": null
   },
   "trailer": null,
-  "synopsis": "Animated music video for the song Q by DECO*27 &amp; Mori Calliope featuring vocals by Gawr Gura.",
+  "synopsis": "Animated music video for the song Q by DECO*27 & Mori Calliope featuring vocals by Gawr Gura.",
   "sequence": [],
-  "episodes": {},
+  "episodes": {
+    "1": {
+      "episode": "1",
+      "length": "3m",
+      "airDate": null,
+      "title": {
+        "en": null,
+        "romaji": null,
+        "ja": null
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": 1,
+      "episodeNumber": 1,
+      "absoluteEpisodeNumber": 1,
+      "runtime": 3,
+      "image": null
+    }
+  },
   "meta": {
-    "lastFetched": "2026-06-30T10:34:57.563Z",
+    "lastFetched": "2026-12-27T16:56:49.860Z",
     "sourcesUsed": [
-      "jikan",
-      "kitsu",
-      "animeapi.my.id",
+      "mal",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist"
+      "anilist (not in ID mappings)",
+      "kitsu (skipped - not needed)",
+      "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1
   }

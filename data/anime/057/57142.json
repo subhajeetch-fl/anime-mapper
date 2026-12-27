@@ -3,7 +3,7 @@
   "idMal": 57142,
   "mappings": {
     "mal": 57142,
-    "anilist": 148590,
+    "anilist": null,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -28,18 +28,14 @@
   "status": "Finished Airing",
   "airing": false,
   "episodeCount": 1,
-  "episodeLength": null,
+  "episodeLength": 4,
   "aired": {
     "from": "2022-04-12T00:00:00+00:00",
-    "to": null
+    "to": "2022-04-12T00:00:00+00:00"
   },
-  "season": null,
-  "year": null,
-  "broadcast": {
-    "day": null,
-    "time": null,
-    "timezone": null
-  },
+  "season": "spring",
+  "year": 2022,
+  "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "G - All Ages",
   "score": {
@@ -48,7 +44,8 @@
     "kitsuRating": null
   },
   "genres": [
-    "Avant Garde"
+    "Avant Garde",
+    "Music"
   ],
   "studios": [],
   "producers": [],
@@ -62,15 +59,15 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-06-30T19:22:13.803Z",
+    "lastFetched": "2026-12-27T17:02:29.335Z",
     "sourcesUsed": [
-      "jikan",
-      "kitsu",
-      "animeapi.my.id",
+      "mal",
+      "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist"
+      "anilist (not in ID mappings)",
+      "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1
   }

@@ -28,8 +28,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -43,13 +43,10 @@
     "time": "23:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798381800
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.46,
+    "malScore": 6.51,
     "anilistScore": 6.5,
     "kitsuRating": null
   },
@@ -277,7 +274,9 @@
       "length": 25,
       "airDate": "2026-12-27",
       "title": {
-        "en": null
+        "en": "Makoto Takatsuki Makes His Decision",
+        "romaji": "Takatsuki Makoto, Ketsui Suru",
+        "ja": "高月マコト, 決意する"
       },
       "tvdbShowId": 472640,
       "tvdbId": 12029325,
@@ -289,7 +288,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-26T00:28:28.903Z",
+    "lastFetched": "2026-12-27T17:35:31.080Z",
     "sourcesUsed": [
       "mal",
       "anilist",

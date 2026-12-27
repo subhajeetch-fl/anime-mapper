@@ -27,8 +27,8 @@
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 13,
   "episodeLength": 24,
   "aired": {
@@ -42,13 +42,10 @@
     "time": "23:45",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 13,
-    "airingAt": 1798382700
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.82,
+    "malScore": 6.87,
     "anilistScore": 6.2,
     "kitsuRating": null
   },
@@ -148,9 +145,9 @@
       "length": 25,
       "airDate": "2026-10-25",
       "title": {
-        "en": "A Sweet Job 2, First Guest",
+        "en": "A Sweet Job 2 / First Guest",
         "romaji": "Amai Shigoto 2 / First Guest",
-        "ja": "甘い仕事2／ファースト・ゲスト"
+        "ja": "甘い仕事2 / ファースト・ゲスト"
       },
       "tvdbShowId": 456463,
       "tvdbId": 12018432,
@@ -233,7 +230,7 @@
       "length": 25,
       "airDate": "2026-11-29",
       "title": {
-        "en": null,
+        "en": "Wandering Bird",
         "romaji": "Wandervogel",
         "ja": "ワンダーフォーゲル"
       },
@@ -301,7 +298,9 @@
       "length": 25,
       "airDate": "2026-12-27",
       "title": {
-        "en": null
+        "en": "Birthday Song 4",
+        "romaji": "Birthday Song 4",
+        "ja": "バースデー・ソング4"
       },
       "tvdbShowId": 456463,
       "tvdbId": 12018441,
@@ -313,7 +312,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-26T16:49:47.783Z",
+    "lastFetched": "2026-12-27T17:31:59.197Z",
     "sourcesUsed": [
       "mal",
       "anilist",

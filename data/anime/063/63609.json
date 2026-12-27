@@ -3,9 +3,9 @@
   "idMal": 63609,
   "mappings": {
     "mal": 63609,
-    "anilist": 127978,
+    "anilist": null,
     "anidb": null,
-    "kitsu": 45039,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -13,7 +13,7 @@
     "traktType": null,
     "shikimori": 63609,
     "livechart": null,
-    "animeplanet": "infinity",
+    "animeplanet": null,
     "anisearch": null,
     "notify": null
   },
@@ -58,36 +58,17 @@
   "trailer": null,
   "synopsis": "Music video for the song ∞ by HACHI.",
   "sequence": [],
-  "episodes": {
-    "1": {
-      "episode": "1",
-      "length": "5m",
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 1,
-      "absoluteEpisodeNumber": 1,
-      "runtime": 5,
-      "image": null
-    }
-  },
+  "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-22T11:51:47.065Z",
+    "lastFetched": "2026-12-27T17:15:31.317Z",
     "sourcesUsed": [
       "mal",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist",
-      "kitsu (skipped - not needed)",
-      "kitsu-episodes (fallback)"
+      "anilist (not in ID mappings)",
+      "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1
   }
