@@ -30,7 +30,7 @@
   "status": "Currently Airing",
   "airing": true,
   "episodeCount": 36,
-  "episodeLength": null,
+  "episodeLength": 24,
   "aired": {
     "from": "2026-12-27T00:00:00+00:00",
     "to": null
@@ -55,7 +55,7 @@
   ],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1976/149540l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1447/162474l.jpg",
     "banner": null,
     "color": "#f1a15d"
   },
@@ -64,15 +64,16 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-26T16:47:15.785Z",
+    "lastFetched": "2026-12-27T05:55:04.710Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "kitsu (skipped - not needed)"
+    ],
     "dataVersion": 1
   }
 }

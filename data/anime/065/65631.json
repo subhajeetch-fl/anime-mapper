@@ -3,7 +3,7 @@
   "idMal": 65631,
   "mappings": {
     "mal": 65631,
-    "anilist": 206876,
+    "anilist": null,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,16 +18,13 @@
     "notify": null
   },
   "title": {
-    "romaji": "Douluo Dalu: Shenjie Chuanshuo",
+    "romaji": "Douluo Dalu Movie: Shen Jie Chuanshuo",
     "english": null,
-    "native": "斗罗大陆之神界传说",
+    "native": "斗罗大陆院线剧场版 神界传说",
     "synonyms": [
       "Soul Land 2.5: Legend of the God Realm",
       "Soul Land 2.5: Legend of the Divine Realm",
-      "Douluo Dalu Yuanxian Juchang Ban: Shen Jie Chuanshuo",
-      "Soul Land: The Legendary Gods' Realm",
-      "斗罗大陆院线剧场版 神界传说",
-      "Douluo Dalu Movie: Shenjie Chuanshuo"
+      "Douluo Dalu Yuanxian Juchang Ban: Shen Jie Chuanshuo"
     ]
   },
   "type": "Movie",
@@ -37,7 +34,7 @@
   "episodeCount": 1,
   "episodeLength": null,
   "aired": {
-    "from": "2027-01-01T00:00:00+00:00",
+    "from": null,
     "to": null
   },
   "season": null,
@@ -57,71 +54,29 @@
     "Martial Arts"
   ],
   "studios": [
-    "Sparkly Key Animation Studio",
-    "Sparkly Key Animation"
+    "Sparkly Key Animation Studio"
   ],
-  "producers": [
-    "Tencent Penguin Pictures"
-  ],
+  "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1921/161550l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1921/161550l.webp",
     "banner": null,
-    "color": "#5086e4"
+    "color": null
   },
   "trailer": null,
   "synopsis": "Years after Tang San ascended to godhood, his wife, Xiao Wu, became pregnant. A conflict over the principles of divine law led to a coup orchestrated by the God of Destruction. As the Divine Realm expands rapidly—unaware that a cataclysmic rift in space-time is looming—how will Tang San, now stripped of his divine power, protect his family and those he holds dear, and turn the tide against such overwhelming odds?\n\n(Source: Tencent, translated)",
-  "sequence": [
-    {
-      "malId": 50581,
-      "title": {
-        "romaji": "Bing Huo Mo Chu",
-        "english": "The Magic Chef of Fire and Ice",
-        "native": "冰火魔厨"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx129245-WMhJ1yHaWktk.jpg",
-      "format": "ONA",
-      "episodes": 52,
-      "seasonYear": 2022,
-      "relationType": "CHARACTER"
-    },
-    {
-      "malId": 51836,
-      "title": {
-        "romaji": "Douluo Dalu 2: Jueshi Tangmen",
-        "english": "Soul Land 2: The Peerless Tang Clan",
-        "native": "斗罗大陆2绝世唐门"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png",
-      "format": "ONA",
-      "episodes": 202,
-      "seasonYear": 2023,
-      "relationType": "PREQUEL"
-    },
-    {
-      "malId": 65641,
-      "title": {
-        "romaji": "Douluo Dalu 3: Longwang Chuanshuo",
-        "english": null,
-        "native": "斗罗大陆3龙王传说"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220698-ozmRYczY0UIk.jpg",
-      "format": "ONA",
-      "episodes": null,
-      "seasonYear": null,
-      "relationType": "SEQUEL"
-    }
-  ],
+  "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-18T16:48:34.673Z",
+    "lastFetched": "2026-12-27T05:46:45.317Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "anilist (not in ID mappings)"
+    ],
     "dataVersion": 1
   }
 }

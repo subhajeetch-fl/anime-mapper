@@ -3,24 +3,24 @@
   "idMal": 65775,
   "mappings": {
     "mal": 65775,
-    "anilist": null,
-    "anidb": null,
+    "anilist": 221222,
+    "anidb": 20617,
     "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
-    "shikimori": null,
-    "livechart": null,
+    "shikimori": 65775,
+    "livechart": 13998,
     "animeplanet": null,
-    "anisearch": null,
+    "anisearch": 22167,
     "notify": null
   },
   "title": {
-    "romaji": "Mado",
+    "romaji": "Mado (2027)",
     "english": "Window Between Us",
-    "native": "窓",
+    "native": "窓 (2027)",
     "synonyms": []
   },
   "type": "Movie",
@@ -44,30 +44,34 @@
     "kitsuRating": null
   },
   "genres": [
-    "Adventure"
+    "Adventure",
+    "Supernatural"
   ],
-  "studios": [],
-  "producers": [],
+  "studios": [
+    "CoMix Wave"
+  ],
+  "producers": [
+    "Toho"
+  ],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1949/162150l.jpg",
+    "poster": "https://cdn.myanimelist.net/images/anime/1949/162150l.webp",
     "banner": null,
-    "color": null
+    "color": "#f1d6ae"
   },
   "trailer": null,
   "synopsis": "\"The Window is about to open. Take a good look at the world.\"\n\nA place called Asia, 200 million kilometers from home. Here, there is something resembling seasons. Land and sea stretch endlessly across the sky.\n\nInaho lives alone with her father, having lost her mother as a child. Things long forgotten. Dreams of what could have been.\n\nMusic from an old radio awakens something deep within Inaho and her friends. Children who have yet to discover the truth.\n\nWhen their \"Window\" finally opens, the young girl will change the world.\n\n(Source: Crunchyroll)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-25T06:29:16.686Z",
+    "lastFetched": "2026-12-27T05:47:20.015Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
+      "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "animeApi database (no record)",
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

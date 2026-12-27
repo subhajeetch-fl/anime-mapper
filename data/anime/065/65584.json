@@ -3,7 +3,7 @@
   "idMal": 65584,
   "mappings": {
     "mal": 65584,
-    "anilist": 220422,
+    "anilist": null,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,7 +18,7 @@
     "notify": null
   },
   "title": {
-    "romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+    "romaji": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
     "english": null,
     "native": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
     "synonyms": [
@@ -42,10 +42,7 @@
     "time": "21:55",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 1,
-    "airingAt": 1799326500
-  },
+  "nextAiringEpisode": null,
   "rating": null,
   "score": {
     "malScore": null,
@@ -55,41 +52,33 @@
   "genres": [
     "Fantasy",
     "Isekai",
-    "Villainess",
-    "Comedy",
-    "Romance"
+    "Villainess"
   ],
   "studios": [
     "Imagica Infos",
     "Imageworks Studio"
   ],
-  "producers": [
-    "Aniplex",
-    "AnimationID"
-  ],
+  "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1602/161438l.jpg",
     "banner": null,
-    "color": "#f1d6ae"
+    "color": null
   },
-  "trailer": {
-    "youtubeId": "7FeqpsQzIEA",
-    "url": "https://www.youtube.com/watch?v=7FeqpsQzIEA",
-    "thumbnail": "https://i.ytimg.com/vi/7FeqpsQzIEA/hqdefault.jpg"
-  },
+  "trailer": null,
   "synopsis": "Don't underestimate my mob power, please!\n\nOne day, a girl named Emiri Tanaka was stabbed by a random attacker and died. When she came to, she had reincarnated as Sandrine, the villainess who appears in her favorite otome game, 'Tokimeki Magical Academy'!? —However, looking in the mirror, she has the same 'mob face' as her previous life!? An ordinary-looking villainess, a third prince who proposes engagement with poison in hand, a devoted butler, and her favorite real-life capture target (love interest)!\n\n(Source: MangaDex)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-10T01:26:43.959Z",
+    "lastFetched": "2026-12-27T05:46:23.410Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "anilist (not in ID mappings)"
+    ],
     "dataVersion": 1
   }
 }
