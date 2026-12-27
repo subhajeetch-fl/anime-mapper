@@ -3,28 +3,25 @@
   "idMal": 65124,
   "mappings": {
     "mal": 65124,
-    "anilist": 182615,
-    "anidb": 18902,
-    "kitsu": null,
-    "simkl": 2601796,
+    "anilist": null,
+    "anidb": null,
+    "kitsu": 51145,
+    "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
     "shikimori": 65124,
-    "livechart": null,
-    "animeplanet": "space-battleship-yamato-root-2199",
-    "anisearch": null,
+    "livechart": 13852,
+    "animeplanet": null,
+    "anisearch": 22048,
     "notify": null
   },
   "title": {
     "romaji": "Uchuu Senkan Yamato √2199",
     "english": null,
-    "native": "宇宙戦艦ヤマト√2199（ルート2199）",
-    "synonyms": [
-      "Cosmoship Yamato √2199",
-      "Uchuu Senkan Yamato root 2199"
-    ]
+    "native": "宇宙戦艦ヤマト√2199",
+    "synonyms": []
   },
   "type": "Movie",
   "source": "Original",
@@ -59,32 +56,17 @@
   ],
   "studios": [
     "Production I.G",
-    "Khara",
-    "Studio Khara"
+    "Khara"
   ],
   "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1054/160417l.jpg",
     "banner": null,
-    "color": "#285d93"
+    "color": null
   },
   "trailer": null,
   "synopsis": "New movie for Uchuu Senkan Yamato.",
-  "sequence": [
-    {
-      "malId": 1650,
-      "title": {
-        "romaji": "Uchuu Senkan Yamato",
-        "english": "Star Blazers: The Quest for Iscandar",
-        "native": "宇宙戦艦ヤマト"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx1650-v2eMjvOfnLCc.jpg",
-      "format": "TV",
-      "episodes": 26,
-      "seasonYear": 1974,
-      "relationType": "PARENT"
-    }
-  ],
+  "sequence": [],
   "episodes": {
     "1": {
       "episode": "1",
@@ -105,14 +87,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-24T00:45:20.111Z",
+    "lastFetched": "2026-12-27T00:13:56.173Z",
     "sourcesUsed": [
       "mal",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
+      "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1

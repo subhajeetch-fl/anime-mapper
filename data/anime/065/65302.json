@@ -3,7 +3,7 @@
   "idMal": 65302,
   "mappings": {
     "mal": 65302,
-    "anilist": 219282,
+    "anilist": null,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,13 +18,10 @@
     "notify": null
   },
   "title": {
-    "romaji": "Bocchi the Rock!: Hoshi no Ashiato",
+    "romaji": "Bocchi the Rock! Movie: Hoshi no Ashiato",
     "english": null,
-    "native": "ぼっち・ざ・ろっく！星のあしあと",
-    "synonyms": [
-      "映画 ぼっち・ざ・ろっく！",
-      "Bocchi the Rock! Movie"
-    ]
+    "native": "映画ぼっち・ざ・ろっく！ 星のあしあと",
+    "synonyms": []
   },
   "type": "Movie",
   "source": "4-koma manga",
@@ -49,8 +46,7 @@
   "genres": [
     "CGDCT",
     "Comedy",
-    "Music",
-    "Slice of Life"
+    "Music"
   ],
   "studios": [
     "CloverWorks"
@@ -59,53 +55,23 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1613/160830l.jpg",
     "banner": null,
-    "color": "#f1d6ae"
+    "color": null
   },
-  "trailer": {
-    "youtubeId": "4pYw8hZRVCM",
-    "url": "https://www.youtube.com/watch?v=4pYw8hZRVCM",
-    "thumbnail": "https://i.ytimg.com/vi/4pYw8hZRVCM/hqdefault.jpg"
-  },
+  "trailer": null,
   "synopsis": "Prequel to Bocchi the Rock! set prior to Kessoku Band's formation. This movie adapts the one-shot focusing on the past of Seika and Nijika Ijichi, Offering Flowers of Love to the Stars, found in volume 5 of the manga.",
-  "sequence": [
-    {
-      "malId": 47917,
-      "title": {
-        "romaji": "Bocchi the Rock!",
-        "english": "BOCCHI THE ROCK!",
-        "native": "ぼっち・ざ・ろっく！"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130003-HTDmeL4RGeJ4.png",
-      "format": "TV",
-      "episodes": 12,
-      "seasonYear": 2022,
-      "relationType": "SEQUEL"
-    },
-    {
-      "malId": 55357,
-      "title": {
-        "romaji": "Bocchi the Rock! Re:",
-        "english": "BOCCHI THE ROCK! Recap Part 1",
-        "native": "ぼっち・ざ・ろっく！Re:"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165253-nAwyrMZm4jBA.jpg",
-      "format": "MOVIE",
-      "episodes": 1,
-      "seasonYear": 2024,
-      "relationType": "SEQUEL"
-    }
-  ],
+  "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-22T18:11:57.779Z",
+    "lastFetched": "2026-12-27T00:14:57.534Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "anilist (not in ID mappings)"
+    ],
     "dataVersion": 1
   }
 }

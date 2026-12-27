@@ -3,28 +3,25 @@
   "idMal": 65214,
   "mappings": {
     "mal": 65214,
-    "anilist": 218530,
-    "anidb": 20495,
+    "anilist": null,
+    "anidb": null,
     "kitsu": null,
-    "simkl": 3292150,
-    "tmdb": 339051,
+    "simkl": null,
+    "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
     "shikimori": 65214,
-    "livechart": null,
-    "animeplanet": null,
-    "anisearch": null,
+    "livechart": 13870,
+    "animeplanet": "nullmeta",
+    "anisearch": 22061,
     "notify": null
   },
   "title": {
-    "romaji": "Null Meta",
+    "romaji": "NullMeta",
     "english": null,
     "native": "ぬるめた",
-    "synonyms": [
-      "Nurumeta",
-      "NLMT"
-    ]
+    "synonyms": []
   },
   "type": "TV",
   "source": "4-koma manga",
@@ -49,34 +46,32 @@
   "genres": [
     "Comedy",
     "School",
-    "Sci-Fi",
-    "Slice of Life"
+    "Sci-Fi"
   ],
   "studios": [
     "Soigne"
   ],
-  "producers": [
-    "Aniplex"
-  ],
+  "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1752/160604l.jpg",
     "banner": null,
-    "color": "#f1f15d"
+    "color": null
   },
   "trailer": null,
   "synopsis": "Kurumi is an android who isn't very bright. Her guardian Chiaki is a bit of a lunatic, and the two of them go through high school alongside Sakina and Shiyuki. Sakina is cool and composed until something sets her off laughing, which doesn't take much. Shiyuki is the only sane one(?), and the question mark is doing a lot of work there.\n\nTheir days are mostly nothing in particular. They upgrade Kurumi, fuss over her like a pet, and chat about whatever comes up.\n\n(Source: MAL News)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-26T00:37:07.322Z",
+    "lastFetched": "2026-12-27T00:14:30.624Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "anilist (not in ID mappings)"
+    ],
     "dataVersion": 1
   }
 }

@@ -3,9 +3,9 @@
   "idMal": 65522,
   "mappings": {
     "mal": 65522,
-    "anilist": 176859,
+    "anilist": null,
     "anidb": null,
-    "kitsu": null,
+    "kitsu": 51212,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -18,14 +18,13 @@
     "notify": null
   },
   "title": {
-    "romaji": "Wu Shan Wu Xing: Feng Jie Da Zhan",
+    "romaji": "Wu Shan Wu Xing: Feng Jie Dazhan",
     "english": "Fog Hill of Five Elements: The Great War of the Sealed Realm",
     "native": "雾山五行·封界大战",
     "synonyms": [
       "Wu Shan Wu Xing: Zuizhong Pian",
       "雾山五行 最终篇",
-      "Fog Hill of Five Elements Final Chapter",
-      "雾山五行3"
+      "Fog Hill of Five Elements Final Chapter"
     ]
   },
   "type": "ONA",
@@ -52,39 +51,20 @@
     "Action",
     "Fantasy",
     "Historical",
-    "Martial Arts",
-    "Drama"
+    "Martial Arts"
   ],
   "studios": [
     "Samsara Animation Studio"
   ],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1156/161330l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1156/161330l.jpg",
     "banner": null,
     "color": null
   },
-  "trailer": {
-    "youtubeId": "zib5tIkZe_Y",
-    "url": "https://www.youtube.com/watch?v=zib5tIkZe_Y",
-    "thumbnail": "https://i.ytimg.com/vi/zib5tIkZe_Y/hqdefault.jpg"
-  },
+  "trailer": null,
   "synopsis": "Final chapter of Wu Shan Wu Xing.",
-  "sequence": [
-    {
-      "malId": 50407,
-      "title": {
-        "romaji": "Wu Shan Wu Xing: Xi Chuan Huan Zi Lin",
-        "english": null,
-        "native": "雾山五行·犀川幻紫林"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122585-y2uQETSGj66X.png",
-      "format": "ONA",
-      "episodes": 4,
-      "seasonYear": 2023,
-      "relationType": "PREQUEL"
-    }
-  ],
+  "sequence": [],
   "episodes": {
     "1": {
       "episode": "1",
@@ -105,14 +85,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-26T06:02:11.699Z",
+    "lastFetched": "2026-12-27T00:16:05.542Z",
     "sourcesUsed": [
       "mal",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
+      "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1

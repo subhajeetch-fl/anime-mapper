@@ -3,7 +3,7 @@
   "idMal": 65169,
   "mappings": {
     "mal": 65169,
-    "anilist": 218217,
+    "anilist": null,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,18 +18,15 @@
     "notify": null
   },
   "title": {
-    "romaji": "JK Dark Summoner to Deki......Teinai!?",
+    "romaji": "Dark Summoner to Dekiteiru Mini Anime Gekijou",
     "english": "I'm Dating a Dark Summoner Omake Shorts",
-    "native": "JKダークサモナーとデキ……ていない!?",
-    "synonyms": [
-      "Dark Summoner to Dekiteiru Mini Anime Gekijou",
-      "ダークサモナーとできているミニアニメ劇場"
-    ]
+    "native": "ダークサモナーとデキている ミニアニメ劇場",
+    "synonyms": []
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 10,
   "aired": {
@@ -46,55 +43,36 @@
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.43,
-    "anilistScore": 5.4,
+    "malScore": 6.32,
+    "anilistScore": null,
     "kitsuRating": null
   },
   "genres": [
     "Comedy",
-    "Fantasy",
-    "Ecchi",
-    "Romance"
+    "Fantasy"
   ],
   "studios": [
-    "Front Wing",
-    "Frontier Works"
+    "Front Wing"
   ],
-  "producers": [
-    "WWWave"
-  ],
+  "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1432/160506l.jpg",
     "banner": null,
-    "color": "#e4bb28"
+    "color": null
   },
   "trailer": null,
   "synopsis": "A weekly mini anime shown with each episode of Dark Summoner to Dekiteiru exclusively on the AT-X broadcast of the TV anime and online on Abema.",
-  "sequence": [
-    {
-      "malId": 63509,
-      "title": {
-        "romaji": "Dark Summoner to Dekiteiru",
-        "english": "I'm Dating a Dark Summoner",
-        "native": "ダークサモナーとデキている"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
-      "format": "TV_SHORT",
-      "episodes": 12,
-      "seasonYear": 2026,
-      "relationType": "PARENT"
-    }
-  ],
+  "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-26T00:36:53.997Z",
+    "lastFetched": "2026-12-27T00:14:19.184Z",
     "sourcesUsed": [
       "mal",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
+      "anilist (not in ID mappings)",
       "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1

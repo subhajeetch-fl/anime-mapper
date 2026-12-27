@@ -3,18 +3,18 @@
   "idMal": 65326,
   "mappings": {
     "mal": 65326,
-    "anilist": 219621,
-    "anidb": 20528,
-    "kitsu": null,
-    "simkl": 3318654,
+    "anilist": null,
+    "anidb": null,
+    "kitsu": 51169,
+    "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
     "shikimori": 65326,
-    "livechart": null,
-    "animeplanet": "booty-royale-never-go-down-without-a-fight",
-    "anisearch": null,
+    "livechart": 13890,
+    "animeplanet": null,
+    "anisearch": 22093,
     "notify": null
   },
   "title": {
@@ -36,10 +36,7 @@
   "season": "winter",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": {
-    "episode": 1,
-    "airingAt": 1798992300
-  },
+  "nextAiringEpisode": null,
   "rating": "R",
   "score": {
     "malScore": null,
@@ -58,13 +55,11 @@
   "studios": [
     "Raiose"
   ],
-  "producers": [
-    "WWWave"
-  ],
+  "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1953/161504l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1953/161504l.jpg",
     "banner": null,
-    "color": "#e49343"
+    "color": null
   },
   "trailer": null,
   "synopsis": "Eighteen-year-old karate expert Misora Haebaru moves to Tokyo to pursue her dream of becoming a famous singer. Unfortunately, her sleazy handlers trick her into the adult entertainment industry instead. Her only way out is to survive a martial arts tournament where she must fight her way through one hundred lustful male opponents. If she loses, she will pay the ultimate erotic price!\n\n(Source: Seven Seas Entertainment)",
@@ -276,14 +271,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-26T06:01:11.103Z",
+    "lastFetched": "2026-12-27T00:15:08.666Z",
     "sourcesUsed": [
       "mal",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
+      "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1

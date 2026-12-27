@@ -27,13 +27,13 @@
   },
   "type": "TV",
   "source": "Picture book",
-  "status": "Currently Airing",
-  "airing": true,
-  "episodeCount": null,
+  "status": "Finished Airing",
+  "airing": false,
+  "episodeCount": 13,
   "episodeLength": 5,
   "aired": {
     "from": "2026-10-03T00:00:00+00:00",
-    "to": null
+    "to": "2026-12-26T00:00:00+00:00"
   },
   "season": "fall",
   "year": 2026,
@@ -644,7 +644,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-19T05:24:48.482Z",
+    "lastFetched": "2026-12-27T00:12:07.151Z",
     "sourcesUsed": [
       "mal",
       "anilist",

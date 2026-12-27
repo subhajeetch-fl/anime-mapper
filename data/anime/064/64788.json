@@ -5,7 +5,7 @@
     "mal": 64788,
     "anilist": null,
     "anidb": null,
-    "kitsu": 43960,
+    "kitsu": null,
     "simkl": null,
     "tmdb": null,
     "tvdb": null,
@@ -57,27 +57,9 @@
   "trailer": null,
   "synopsis": "Hebi's Alternative Universe project.",
   "sequence": [],
-  "episodes": {
-    "1": {
-      "episode": "1",
-      "length": "3m",
-      "airDate": null,
-      "title": {
-        "en": null,
-        "romaji": null,
-        "ja": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": 1,
-      "episodeNumber": 1,
-      "absoluteEpisodeNumber": 1,
-      "runtime": 3,
-      "image": null
-    }
-  },
+  "episodes": {},
   "meta": {
-    "lastFetched": "2026-11-22T11:59:37.938Z",
+    "lastFetched": "2026-12-27T00:12:05.277Z",
     "sourcesUsed": [
       "mal",
       "animeApi database",
@@ -85,8 +67,7 @@
     ],
     "missingSources": [
       "anilist (not in ID mappings)",
-      "kitsu (skipped - not needed)",
-      "kitsu-episodes (fallback)"
+      "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1
   }

@@ -3,8 +3,8 @@
   "idMal": 65118,
   "mappings": {
     "mal": 65118,
-    "anilist": 217841,
-    "anidb": 20456,
+    "anilist": null,
+    "anidb": null,
     "kitsu": null,
     "simkl": null,
     "tmdb": null,
@@ -12,18 +12,16 @@
     "trakt": null,
     "traktType": null,
     "shikimori": 65118,
-    "livechart": null,
-    "animeplanet": null,
-    "anisearch": null,
+    "livechart": 13850,
+    "animeplanet": "the-record-of-a-fallen-vampire",
+    "anisearch": 22023,
     "notify": null
   },
   "title": {
-    "romaji": "Vampire Juuji Kai",
+    "romaji": "Vampire Juujikai",
     "english": "The Record of a Fallen Vampire",
     "native": "ヴァンパイア十字界",
-    "synonyms": [
-      "The Record of a Fallen Vampire"
-    ]
+    "synonyms": []
   },
   "type": "TV",
   "source": "Manga",
@@ -48,11 +46,7 @@
   "genres": [
     "Shounen",
     "Supernatural",
-    "Vampire",
-    "Action",
-    "Drama",
-    "Fantasy",
-    "Romance"
+    "Vampire"
   ],
   "studios": [
     "Zero-G",
@@ -62,26 +56,23 @@
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1130/160407l.jpg",
     "banner": null,
-    "color": "#ff5043"
+    "color": null
   },
-  "trailer": {
-    "youtubeId": "qbfo4EyFeNw",
-    "url": "https://www.youtube.com/watch?v=qbfo4EyFeNw",
-    "thumbnail": "https://i.ytimg.com/vi/qbfo4EyFeNw/hqdefault.jpg"
-  },
+  "trailer": null,
   "synopsis": "There is a legend that tells of how the world was almost destroyed thousands of years ago by the vampire queen after she unleashed her latent powers. Despite their efforts, the humans were unable to defeat her, and thus resorted to sealing her away until the time came that they would be powerful enough to destroy the seal and kill her. However, the humans are not the only ones after the seal. Having cast aside his kingdom and betraying his own race and the dhampirs (half-vampires), the vampire king is persistently searching, even to this day, for where his queen has been sealed away so he may break the seal and free her before the humans do. Fearing that once the king and queen are reunited, they shall continue to destroy the world together, the humans and dhampirs hunt the king, using any method possible.\n\n(Source: Anime Source)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-24T00:45:17.449Z",
+    "lastFetched": "2026-12-27T00:13:55.155Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "anilist (not in ID mappings)"
+    ],
     "dataVersion": 1
   }
 }

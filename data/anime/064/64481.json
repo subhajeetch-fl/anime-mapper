@@ -3,27 +3,25 @@
   "idMal": 64481,
   "mappings": {
     "mal": 64481,
-    "anilist": 213580,
-    "anidb": null,
-    "kitsu": 50814,
-    "simkl": null,
+    "anilist": null,
+    "anidb": 20135,
+    "kitsu": null,
+    "simkl": 3165114,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
     "shikimori": 64481,
-    "livechart": null,
-    "animeplanet": null,
-    "anisearch": null,
+    "livechart": 13693,
+    "animeplanet": "record-of-ragnarok-iv",
+    "anisearch": 21754,
     "notify": null
   },
   "title": {
-    "romaji": "Shuumatsu no Valkyrie IV",
+    "romaji": "Shuumatsu no Walküre IV",
     "english": "Record of Ragnarok IV",
-    "native": "終末のワルキューレⅣ",
-    "synonyms": [
-      "Record of Ragnarok Season 4"
-    ]
+    "native": "終末のワルキューレIV",
+    "synonyms": []
   },
   "type": "unknown",
   "source": "Manga",
@@ -55,35 +53,15 @@
     "Supernatural"
   ],
   "studios": [],
-  "producers": [
-    "Warner Bros. Japan"
-  ],
+  "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1843/158737l.jpg",
     "banner": null,
     "color": null
   },
-  "trailer": {
-    "youtubeId": "Hte7uN4vl9w",
-    "url": "https://www.youtube.com/watch?v=Hte7uN4vl9w",
-    "thumbnail": "https://i.ytimg.com/vi/Hte7uN4vl9w/hqdefault.jpg"
-  },
+  "trailer": null,
   "synopsis": "Fourth season of Shuumatsu no Walküre.",
-  "sequence": [
-    {
-      "malId": 61200,
-      "title": {
-        "romaji": "Shuumatsu no Valkyrie III",
-        "english": "Record of Ragnarok III",
-        "native": "終末のワルキューレ III"
-      },
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187921-jHCMGThdJtS6.jpg",
-      "format": "ONA",
-      "episodes": 15,
-      "seasonYear": 2025,
-      "relationType": "PREQUEL"
-    }
-  ],
+  "sequence": [],
   "episodes": {
     "1": {
       "episode": "1",
@@ -461,14 +439,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-23T17:55:30.277Z",
+    "lastFetched": "2026-12-27T00:09:46.409Z",
     "sourcesUsed": [
       "mal",
-      "anilist",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
+      "anilist (not in ID mappings)",
       "kitsu-episodes (fallback)"
     ],
     "dataVersion": 1
