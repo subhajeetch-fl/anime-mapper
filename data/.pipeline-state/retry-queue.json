@@ -2225,5 +2225,44 @@
     "attempts": 7,
     "firstFailedAt": "2026-12-25T06:33:22.709Z",
     "lastAttempt": "2026-12-27T05:55:11.438Z"
+  },
+  {
+    "id": 65770,
+    "reasons": [
+      {
+        "source": "AniList",
+        "message": "AniList returned 404",
+        "status": 404
+      }
+    ],
+    "attempts": 1,
+    "firstFailedAt": "2026-12-27T10:39:08.602Z",
+    "lastAttempt": "2026-12-27T10:39:08.602Z"
+  },
+  {
+    "id": 65832,
+    "reasons": [
+      {
+        "source": "AniList",
+        "message": "AniList returned 404",
+        "status": 404
+      }
+    ],
+    "attempts": 1,
+    "firstFailedAt": "2026-12-27T10:39:08.602Z",
+    "lastAttempt": "2026-12-27T10:39:08.602Z"
+  },
+  {
+    "id": 65845,
+    "reasons": [
+      {
+        "source": "AniList",
+        "message": "AniList returned 404",
+        "status": 404
+      }
+    ],
+    "attempts": 1,
+    "firstFailedAt": "2026-12-27T10:39:08.602Z",
+    "lastAttempt": "2026-12-27T10:39:08.602Z"
   }
 ]
