@@ -3,11 +3,11 @@
   "idMal": 65214,
   "mappings": {
     "mal": 65214,
-    "anilist": null,
-    "anidb": null,
+    "anilist": 218530,
+    "anidb": 20495,
     "kitsu": null,
-    "simkl": null,
-    "tmdb": null,
+    "simkl": 3292150,
+    "tmdb": 339051,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
@@ -18,10 +18,13 @@
     "notify": null
   },
   "title": {
-    "romaji": "NullMeta",
+    "romaji": "Null Meta",
     "english": null,
     "native": "ぬるめた",
-    "synonyms": []
+    "synonyms": [
+      "Nurumeta",
+      "NLMT"
+    ]
   },
   "type": "TV",
   "source": "4-koma manga",
@@ -46,32 +49,34 @@
   "genres": [
     "Comedy",
     "School",
-    "Sci-Fi"
+    "Sci-Fi",
+    "Slice of Life"
   ],
   "studios": [
     "Soigne"
   ],
-  "producers": [],
+  "producers": [
+    "Aniplex"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1752/160604l.jpg",
     "banner": null,
-    "color": null
+    "color": "#f1f15d"
   },
   "trailer": null,
   "synopsis": "Kurumi is an android who isn't very bright. Her guardian Chiaki is a bit of a lunatic, and the two of them go through high school alongside Sakina and Shiyuki. Sakina is cool and composed until something sets her off laughing, which doesn't take much. Shiyuki is the only sane one(?), and the question mark is doing a lot of work there.\n\nTheir days are mostly nothing in particular. They upgrade Kurumi, fuss over her like a pet, and chat about whatever comes up.\n\n(Source: MAL News)",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-27T00:14:30.624Z",
+    "lastFetched": "2026-12-28T00:19:57.542Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

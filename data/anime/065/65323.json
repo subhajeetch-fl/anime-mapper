@@ -6,7 +6,7 @@
     "anilist": 219548,
     "anidb": 20521,
     "kitsu": 51168,
-    "simkl": 3314420,
+    "simkl": null,
     "tmdb": null,
     "tvdb": null,
     "trakt": null,
@@ -25,8 +25,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Not yet aired",
-  "airing": false,
+  "status": "Currently Airing",
+  "airing": true,
   "episodeCount": 18,
   "episodeLength": null,
   "aired": {
@@ -41,12 +41,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 1,
-    "airingAt": 1798362000
+    "episode": 8,
+    "airingAt": 1799418600
   },
   "rating": null,
   "score": {
-    "malScore": null,
+    "malScore": 7.59,
     "anilistScore": null,
     "kitsuRating": null
   },
@@ -390,7 +390,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-10T01:25:12.212Z",
+    "lastFetched": "2026-12-28T00:20:30.997Z",
     "sourcesUsed": [
       "mal",
       "anilist",

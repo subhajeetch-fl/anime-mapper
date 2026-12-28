@@ -25,8 +25,8 @@
   },
   "type": "TV",
   "source": "Original",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 4,
   "aired": {
@@ -40,10 +40,7 @@
     "time": "10:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798333200
-  },
+  "nextAiringEpisode": null,
   "rating": "G - All Ages",
   "score": {
     "malScore": null,
@@ -69,7 +66,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-26T00:27:44.498Z",
+    "lastFetched": "2026-12-28T00:21:09.275Z",
     "sourcesUsed": [
       "mal",
       "anilist",
