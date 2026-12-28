@@ -43,10 +43,13 @@
     "time": "23:15",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 13,
+    "airingAt": 1799590500
+  },
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 8.05,
+    "malScore": 8.04,
     "anilistScore": 7.9,
     "kitsuRating": null
   },
@@ -335,7 +338,7 @@
       "length": "23m",
       "airDate": "2026-12-27",
       "title": {
-        "en": "The God of Destruction of the Sixth Universe",
+        "en": "Universe 6's God of Destruction",
         "romaji": null,
         "ja": null
       },
@@ -345,7 +348,7 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
       "runtime": 23,
-      "image": null
+      "image": "https://media.kitsu.app/episode/409178/thumbnail/ac26dd3e9c064a649fc9df2bd1921315.jpg"
     },
     "13": {
       "episode": "13",
@@ -468,7 +471,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-27T17:35:46.626Z",
+    "lastFetched": "2026-12-28T21:25:19.785Z",
     "sourcesUsed": [
       "mal",
       "anilist",

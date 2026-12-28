@@ -28,8 +28,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 10,
   "episodeLength": 24,
   "aired": {
@@ -43,13 +43,10 @@
     "time": "23:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 10,
-    "airingAt": 1798466400
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.6,
+    "malScore": 6.58,
     "anilistScore": 6.9,
     "kitsuRating": null
   },
@@ -85,7 +82,21 @@
     "thumbnail": "https://i.ytimg.com/vi/fmUpSXFbSK0/hqdefault.jpg"
   },
   "synopsis": "Ageha Yoshina is a self-confident high school student who helps others for a fee. On his way back from a job, he finds a strange calling card with the word \"Psyren\" imprinted left behind in a phone booth and decides to keep it, unaware of its purpose. The very next day, Ageha discovers that his classmate Sakurako Amamiya has the exact same calling card in her possession. When he questions her, Sakurako asks him to save her, signaling the day his troubles begin.\n\nConfused by the circumstances of this encounter, Ageha realizes something is wrong when Sakurako goes missing. In an attempt to figure out what is happening, he decides to call the number provided on the calling card and is asked a series of questions by a mysterious voice, ending with a final, cryptic question: \"Would you like to go to Psyren?\" Thus begins two teenagers' participation in a game of life or death within a strange world inhabited by monsters called Taboo. Granted the ability to use psychic powers known as PSI, the duo fight to return to the place they call home.\n\n[Written by MAL Rewrite]",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": null,
+      "title": {
+        "romaji": "PSYЯEN: Kagetora Dakkan-hen",
+        "english": null,
+        "native": "PSYREN -サイレン-  影虎奪還編"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221732-FHIZ7WIQZ2Su.jpg",
+      "format": "TV",
+      "episodes": 3,
+      "seasonYear": 2027,
+      "relationType": "SEQUEL"
+    }
+  ],
   "episodes": {
     "1": {
       "episode": "1",
@@ -109,9 +120,9 @@
       "length": 25,
       "airDate": "2026-10-12",
       "title": {
-        "en": "Tavoo",
-        "romaji": "Kinjinshu (Taboo)",
-        "ja": "禁人種【タヴー】"
+        "en": "Taboo",
+        "romaji": "Taboo",
+        "ja": "禁人種[タヴー]"
       },
       "tvdbShowId": 471609,
       "tvdbId": 12016651,
@@ -127,8 +138,8 @@
       "airDate": "2026-10-19",
       "title": {
         "en": "Psi",
-        "romaji": "PSI (Sai)",
-        "ja": "PSI【サイ】"
+        "romaji": "Psi",
+        "ja": "PSI"
       },
       "tvdbShowId": 471609,
       "tvdbId": 12016652,
@@ -161,7 +172,7 @@
       "airDate": "2026-11-09",
       "title": {
         "en": "Those Gathered",
-        "romaji": "Tsudoi Shi Mono-tachi",
+        "romaji": "Tsudoishi Mono-tachi",
         "ja": "集いし者たち"
       },
       "tvdbShowId": 471609,
@@ -195,8 +206,8 @@
       "airDate": "2026-12-07",
       "title": {
         "en": "Melzez Door",
-        "romaji": "Bouou no Gatsu (Melzez Door)",
-        "ja": "暴王の月【メルゼズ・ドア】"
+        "romaji": "Melzez Door",
+        "ja": "暴王の月[メルゼズ・ドア]"
       },
       "tvdbShowId": 471609,
       "tvdbId": 12016656,
@@ -212,8 +223,8 @@
       "airDate": "2026-12-14",
       "title": {
         "en": "Legacy News",
-        "romaji": "Isan (News)",
-        "ja": "遺産【ニュース】"
+        "romaji": "News",
+        "ja": "遺産[ニュース]"
       },
       "tvdbShowId": 471609,
       "tvdbId": 12016657,
@@ -229,7 +240,7 @@
       "airDate": "2026-12-21",
       "title": {
         "en": "Dolkey",
-        "romaji": "Doruki",
+        "romaji": "Dolkey",
         "ja": "ドルキ"
       },
       "tvdbShowId": 471609,
@@ -245,7 +256,9 @@
       "length": 25,
       "airDate": "2026-12-28",
       "title": {
-        "en": null
+        "en": "Explosure",
+        "romaji": "Explosure",
+        "ja": "爆塵者[イクスプロジア]"
       },
       "tvdbShowId": 471609,
       "tvdbId": 12016659,
@@ -262,17 +275,17 @@
       "title": {
         "en": null
       },
-      "tvdbShowId": 471609,
-      "tvdbId": 12016660,
-      "seasonNumber": 1,
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
       "episodeNumber": 11,
-      "absoluteEpisodeNumber": 11,
-      "runtime": 24,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-27T17:34:25.051Z",
+    "lastFetched": "2026-12-28T21:23:55.733Z",
     "sourcesUsed": [
       "mal",
       "anilist",
