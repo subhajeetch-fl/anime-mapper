@@ -28,8 +28,8 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -43,13 +43,10 @@
     "time": "16:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798356600
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 8.29,
+    "malScore": 8.32,
     "anilistScore": 8.3,
     "kitsuRating": null
   },
@@ -72,7 +69,7 @@
   ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1990/160267l.jpg",
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-TSz1rlMLc0yX.jpg",
     "color": "#e4ae50"
   },
   "trailer": {
@@ -94,6 +91,19 @@
       "episodes": 25,
       "seasonYear": 2024,
       "relationType": "PREQUEL"
+    },
+    {
+      "malId": 65973,
+      "title": {
+        "romaji": "Ao no Hako Season 3",
+        "english": null,
+        "native": "アオのハコ Season 3"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221678-E2yk4agloJud.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": null,
+      "relationType": "SEQUEL"
     }
   ],
   "episodes": {
@@ -289,7 +299,9 @@
       "length": 25,
       "airDate": "2026-12-27",
       "title": {
-        "en": null
+        "en": "My Boyfriend Is...",
+        "romaji": "Watashi no Kareshi wa",
+        "ja": "私の彼氏は"
       },
       "tvdbShowId": 429934,
       "tvdbId": 12016795,
@@ -301,7 +313,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-24T17:50:46.863Z",
+    "lastFetched": "2026-12-28T06:27:22.812Z",
     "sourcesUsed": [
       "mal",
       "anilist",

@@ -30,8 +30,8 @@
   },
   "type": "TV",
   "source": "Light novel",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 13,
   "episodeLength": 24,
   "aired": {
@@ -45,13 +45,10 @@
     "time": "21:30",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 13,
-    "airingAt": 1798374600
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.74,
+    "malScore": 6.87,
     "anilistScore": 6.8,
     "kitsuRating": null
   },
@@ -302,7 +299,9 @@
       "length": 25,
       "airDate": "2026-12-27",
       "title": {
-        "en": null
+        "en": "Conclusion",
+        "romaji": "Kecchaku",
+        "ja": "決着"
       },
       "tvdbShowId": 459942,
       "tvdbId": 12041617,
@@ -314,7 +313,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-26T16:46:14.022Z",
+    "lastFetched": "2026-12-28T06:26:43.187Z",
     "sourcesUsed": [
       "mal",
       "anilist",
