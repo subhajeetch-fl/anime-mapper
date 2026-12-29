@@ -37,7 +37,7 @@
   "year": 2026,
   "broadcast": null,
   "nextAiringEpisode": null,
-  "rating": null,
+  "rating": "PG-13 - Teens 13 or older",
   "score": {
     "malScore": null,
     "anilistScore": null,
@@ -60,15 +60,15 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-27T00:15:29.381Z",
+    "lastFetched": "2026-12-29T07:22:58.038Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist (not in ID mappings)"
+      "anilist (not in ID mappings)",
+      "kitsu (skipped - not needed)"
     ],
     "dataVersion": 1
   }
