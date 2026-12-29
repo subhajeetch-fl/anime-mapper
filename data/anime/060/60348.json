@@ -40,13 +40,13 @@
   "year": 2026,
   "broadcast": null,
   "nextAiringEpisode": {
-    "episode": 2,
-    "airingAt": 1798556400
+    "episode": 3,
+    "airingAt": 1799161200
   },
-  "rating": null,
+  "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 7.11,
-    "anilistScore": 6.8,
+    "malScore": 7.1,
+    "anilistScore": 6.9,
     "kitsuRating": null
   },
   "genres": [
@@ -154,15 +154,16 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-28T06:26:03.739Z",
+    "lastFetched": "2026-12-29T18:31:53.381Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "kitsu (skipped - not needed)"
+    ],
     "dataVersion": 1
   }
 }
