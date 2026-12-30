@@ -3,7 +3,7 @@
   "idMal": 65517,
   "mappings": {
     "mal": 65517,
-    "anilist": null,
+    "anilist": 221557,
     "anidb": null,
     "kitsu": 51253,
     "simkl": null,
@@ -18,7 +18,7 @@
     "notify": null
   },
   "title": {
-    "romaji": "Da Zhuzai: Nian Fan 3",
+    "romaji": "Da Zhuzai 3",
     "english": "The Great Ruler 3",
     "native": "大主宰 年番3",
     "synonyms": [
@@ -60,15 +60,31 @@
   "studios": [
     "Motion Magic"
   ],
-  "producers": [],
+  "producers": [
+    "iQIYI"
+  ],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1612/162463l.jpg",
     "banner": null,
-    "color": null
+    "color": "#28e478"
   },
   "trailer": null,
   "synopsis": "Third season of Da Zhuzai: Nian Fan.",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 61556,
+      "title": {
+        "romaji": "Da Zhuzai 2",
+        "english": "The Great Ruler 2nd Season",
+        "native": "大主宰 第二季"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198706-H4PFRULtM4VH.jpg",
+      "format": "ONA",
+      "episodes": 52,
+      "seasonYear": 2026,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {
     "1": {
       "episode": "1",
@@ -956,14 +972,14 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-27T00:15:58.704Z",
+    "lastFetched": "2026-12-30T18:13:02.234Z",
     "sourcesUsed": [
       "mal",
+      "anilist",
       "animeApi database",
       "zenshin"
     ],
     "missingSources": [
-      "anilist (not in ID mappings)",
       "kitsu (skipped - not needed)",
       "kitsu-episodes (fallback)"
     ],

@@ -3,7 +3,7 @@
   "idMal": 65815,
   "mappings": {
     "mal": 65815,
-    "anilist": null,
+    "anilist": 221468,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,7 +18,7 @@
     "notify": null
   },
   "title": {
-    "romaji": "Tensei shitara Slime Datta Ken 4th Season Part 3",
+    "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
     "english": "That Time I Got Reincarnated as a Slime Season 4 Part 3",
     "native": "転生したらスライムだった件 第4期 第5クール",
     "synonyms": [
@@ -51,30 +51,44 @@
     "Fantasy",
     "Isekai",
     "Reincarnation",
-    "Shounen"
+    "Shounen",
+    "Adventure"
   ],
   "studios": [],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1591/162289l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1591/162289l.jpg",
     "banner": null,
-    "color": null
+    "color": "#5daee4"
   },
   "trailer": null,
   "synopsis": "Third part of Tensei shitara Slime Datta Ken 4th Season.",
-  "sequence": [],
+  "sequence": [
+    {
+      "malId": 63129,
+      "title": {
+        "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 3 & Part 4",
+        "english": null,
+        "native": "転生したらスライムだった件 第4期 第3・4クール"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217331-LZ8mcnvlfZKd.jpg",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": 2027,
+      "relationType": "PREQUEL"
+    }
+  ],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-29T07:25:16.992Z",
+    "lastFetched": "2026-12-30T18:15:00.804Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }

@@ -3,7 +3,7 @@
   "idMal": 65566,
   "mappings": {
     "mal": 65566,
-    "anilist": null,
+    "anilist": 220266,
     "anidb": null,
     "kitsu": null,
     "simkl": null,
@@ -18,9 +18,9 @@
     "notify": null
   },
   "title": {
-    "romaji": "Hitozuma Ona Pet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!",
+    "romaji": "Hitozuma OnaPet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!",
     "english": null,
-    "native": "人妻オナペット幸乃さん 町内会温泉旅行全裸バスガイ!",
+    "native": "人妻オナペット幸乃さん　町内会温泉旅行全裸バスガイド",
     "synonyms": []
   },
   "type": "OVA",
@@ -36,7 +36,10 @@
   "season": "winter",
   "year": 2027,
   "broadcast": null,
-  "nextAiringEpisode": null,
+  "nextAiringEpisode": {
+    "episode": 1,
+    "airingAt": 1803567600
+  },
   "rating": "Rx - Hentai",
   "score": {
     "malScore": null,
@@ -47,29 +50,29 @@
     "Hentai"
   ],
   "studios": [
-    "Collaboration Works"
+    "Collaboration Works",
+    "Collaboration Works petit"
   ],
   "producers": [],
   "images": {
     "poster": "https://cdn.myanimelist.net/images/anime/1437/161415l.jpg",
     "banner": null,
-    "color": null
+    "color": "#43aee4"
   },
   "trailer": null,
-  "synopsis": null,
+  "synopsis": "Based on the erotic CG collection by v-mag.",
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-27T05:46:07.133Z",
+    "lastFetched": "2026-12-30T18:13:36.194Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
+      "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [
-      "anilist (not in ID mappings)"
-    ],
+    "missingSources": [],
     "dataVersion": 1
   }
 }
