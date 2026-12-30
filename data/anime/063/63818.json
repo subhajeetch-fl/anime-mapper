@@ -27,8 +27,8 @@
   },
   "type": "TV",
   "source": "Card game",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 12,
   "episodeLength": 24,
   "aired": {
@@ -42,13 +42,10 @@
     "time": "23:00",
     "timezone": "Asia/Tokyo"
   },
-  "nextAiringEpisode": {
-    "episode": 12,
-    "airingAt": 1798552800
-  },
+  "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 5.44,
+    "malScore": 6.01,
     "anilistScore": 5.2,
     "kitsuRating": null
   },
@@ -167,6 +164,19 @@
       "episodes": 51,
       "seasonYear": 2016,
       "relationType": "ALTERNATIVE"
+    },
+    {
+      "malId": null,
+      "title": {
+        "romaji": "Battle Spirits [Re] Zekkai no Kuu Part 2",
+        "english": null,
+        "native": "Battle Spirits [Re] 絶界の空 第二部"
+      },
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221794-Qxzvb461IY4p.png",
+      "format": "TV",
+      "episodes": null,
+      "seasonYear": 2027,
+      "relationType": "SEQUEL"
     }
   ],
   "episodes": {
@@ -351,7 +361,9 @@
       "length": 25,
       "airDate": "2026-12-29",
       "title": {
-        "en": null
+        "en": "The Long Goodbye",
+        "romaji": "The Long Goodbye",
+        "ja": "THE LONG GOODBYE"
       },
       "tvdbShowId": 475488,
       "tvdbId": 12022277,
@@ -359,11 +371,45 @@
       "episodeNumber": 12,
       "absoluteEpisodeNumber": 12,
       "runtime": 24,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/12022277/screencap/6b33c44e717cf.jpg"
+    },
+    "S1": {
+      "episode": "S1",
+      "length": 25,
+      "airDate": "2026-09-29",
+      "title": {
+        "en": "Pre-Broadcast Special",
+        "romaji": "Tokubetsu Bangumi!!",
+        "ja": "特別番組!!"
+      },
+      "tvdbShowId": null,
+      "tvdbId": null,
+      "seasonNumber": null,
+      "episodeNumber": null,
+      "absoluteEpisodeNumber": null,
+      "runtime": null,
+      "image": null
+    },
+    "S2": {
+      "episode": "S2",
+      "length": 25,
+      "airDate": "2026-12-08",
+      "title": {
+        "en": "Episode S2",
+        "romaji": "Tokubetsu Bangumi: Unmei no Kiseki",
+        "ja": "特別番組 ~運命の軌跡~"
+      },
+      "tvdbShowId": 475488,
+      "tvdbId": 12124334,
+      "seasonNumber": 0,
+      "episodeNumber": 1,
+      "absoluteEpisodeNumber": null,
+      "runtime": 24,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-28T21:26:32.399Z",
+    "lastFetched": "2026-12-30T01:58:40.159Z",
     "sourcesUsed": [
       "mal",
       "anilist",
