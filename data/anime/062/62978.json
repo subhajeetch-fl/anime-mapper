@@ -29,12 +29,12 @@
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Not yet aired",
-  "airing": false,
+  "status": "Currently Airing",
+  "airing": true,
   "episodeCount": null,
   "episodeLength": 0,
   "aired": {
-    "from": "2027-01-07T00:00:00+00:00",
+    "from": "2026-12-31T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
@@ -45,12 +45,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 1,
-    "airingAt": 1798642800
+    "episode": 2,
+    "airingAt": 1799247600
   },
   "rating": null,
   "score": {
-    "malScore": null,
+    "malScore": 6.92,
     "anilistScore": null,
     "kitsuRating": null
   },
@@ -79,7 +79,7 @@
     "url": "https://www.youtube.com/watch?v=zRvOQb5Vic8",
     "thumbnail": "https://i.ytimg.com/vi/zRvOQb5Vic8/hqdefault.jpg"
   },
-  "synopsis": "Minoru Kido, age 30, cause of death: traffic accident. As a Japanese, I died without leaving any evidence of my life. At the time of my death, I was thinking, \"Next time, I want to live a long life and leave behind some proof of my life,\" when I was reincarnated as an elf with a life span of 1,000 years! That's why I made a vow. I vowed that this time I would spend my whole life living in a way that would leave a mark on my life.\n\nAt the age of 20, I was able to use all of the healing magic that elves were originally equipped with at will. By the age of 30, I had mastered all attribute magic, and by the age of 100, I had deciphered all the ancient magic formulas. For the remaining 900 years of my life, all I have to do is run out of the Elven forest and become a warrior.\n\nOne day, I'll be missed by a fledgling adventurer who will eventually be called a hero. Sometimes, a country is founded in my name. Sometimes, I was called the founder of magic and became an object of worship. This is the story of a reincarnated elf who roars his name into history as a living legend.\n\n(Source: Kakuyomu, translated)",
+  "synopsis": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)",
   "sequence": [],
   "episodes": {
     "1": {
@@ -87,7 +87,9 @@
       "length": 25,
       "airDate": "2027-01-07",
       "title": {
-        "en": null
+        "en": null,
+        "romaji": "Tensei Elf",
+        "ja": "転生エルフ"
       },
       "tvdbShowId": 470611,
       "tvdbId": 11850504,
@@ -95,56 +97,56 @@
       "episodeNumber": 1,
       "absoluteEpisodeNumber": 1,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/11850504/screencap/6b351cd0d9606.jpg"
     },
     "2": {
       "episode": "2",
-      "length": 25,
-      "airDate": "2027-01-07",
-      "title": {
-        "en": null
-      },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
-      "episodeNumber": 2,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
-      "image": null
-    },
-    "3": {
-      "episode": "3",
       "length": 25,
       "airDate": "2027-01-14",
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
-      "episodeNumber": 3,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "tvdbShowId": 470611,
+      "tvdbId": 12173728,
+      "seasonNumber": 1,
+      "episodeNumber": 2,
+      "absoluteEpisodeNumber": 2,
+      "runtime": 24,
       "image": null
     },
-    "4": {
-      "episode": "4",
+    "3": {
+      "episode": "3",
       "length": 25,
       "airDate": "2027-01-21",
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 470611,
+      "tvdbId": 12173729,
+      "seasonNumber": 1,
+      "episodeNumber": 3,
+      "absoluteEpisodeNumber": 3,
+      "runtime": 24,
+      "image": null
+    },
+    "4": {
+      "episode": "4",
+      "length": 25,
+      "airDate": "2027-01-28",
+      "title": {
+        "en": null
+      },
+      "tvdbShowId": 470611,
+      "tvdbId": 12173730,
+      "seasonNumber": 1,
       "episodeNumber": 4,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "absoluteEpisodeNumber": 4,
+      "runtime": 24,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-25T00:39:20.935Z",
+    "lastFetched": "2026-12-31T01:43:40.146Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
