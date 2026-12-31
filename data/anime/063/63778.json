@@ -35,11 +35,11 @@
   "episodeCount": null,
   "episodeLength": null,
   "aired": {
-    "from": null,
+    "from": "2027-07-01T00:00:00+00:00",
     "to": null
   },
-  "season": null,
-  "year": null,
+  "season": "summer",
+  "year": 2027,
   "broadcast": null,
   "nextAiringEpisode": null,
   "rating": "PG-13 - Teens 13 or older",
@@ -53,12 +53,14 @@
     "Adventure",
     "Fantasy"
   ],
-  "studios": [],
+  "studios": [
+    "animation studio42"
+  ],
   "producers": [],
   "images": {
-    "poster": "https://cdn.myanimelist.net/images/anime/1817/156236l.webp",
+    "poster": "https://cdn.myanimelist.net/images/anime/1678/162569l.jpg",
     "banner": null,
-    "color": "#e4355d"
+    "color": "#f1355d"
   },
   "trailer": null,
   "synopsis": "Second season of Yuusha Party wo Oidasareta Kiyoubinbou.",
@@ -454,7 +456,7 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-30T01:58:25.634Z",
+    "lastFetched": "2026-12-31T18:28:11.420Z",
     "sourcesUsed": [
       "mal",
       "anilist",

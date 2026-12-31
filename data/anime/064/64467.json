@@ -7,7 +7,7 @@
     "anidb": 20126,
     "kitsu": 51236,
     "simkl": 3164230,
-    "tmdb": null,
+    "tmdb": 337733,
     "tvdb": null,
     "trakt": null,
     "traktType": null,
@@ -25,12 +25,12 @@
   },
   "type": "TV",
   "source": "Manga",
-  "status": "Not yet aired",
-  "airing": false,
+  "status": "Currently Airing",
+  "airing": true,
   "episodeCount": null,
-  "episodeLength": null,
+  "episodeLength": 24,
   "aired": {
-    "from": "2027-01-04T00:00:00+00:00",
+    "from": "2026-12-31T00:00:00+00:00",
     "to": null
   },
   "season": "winter",
@@ -41,12 +41,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 1,
-    "airingAt": 1798727400
+    "episode": 2,
+    "airingAt": 1799332200
   },
   "rating": null,
   "score": {
-    "malScore": null,
+    "malScore": 6.91,
     "anilistScore": null,
     "kitsuRating": null
   },
@@ -87,9 +87,9 @@
       "tvdbId": 11860701,
       "seasonNumber": 1,
       "episodeNumber": 1,
-      "absoluteEpisodeNumber": null,
+      "absoluteEpisodeNumber": 1,
       "runtime": 24,
-      "image": null
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/11860701/screencap/6b35a5bac0ab6.jpg"
     },
     "2": {
       "episode": "2",
@@ -98,12 +98,12 @@
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 479650,
+      "tvdbId": 12176636,
+      "seasonNumber": 1,
       "episodeNumber": 2,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "absoluteEpisodeNumber": 2,
+      "runtime": 24,
       "image": null
     },
     "3": {
@@ -113,12 +113,12 @@
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 479650,
+      "tvdbId": 12176637,
+      "seasonNumber": 1,
       "episodeNumber": 3,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "absoluteEpisodeNumber": 3,
+      "runtime": 24,
       "image": null
     },
     "4": {
@@ -128,17 +128,17 @@
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 479650,
+      "tvdbId": 12176638,
+      "seasonNumber": 1,
       "episodeNumber": 4,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "absoluteEpisodeNumber": 4,
+      "runtime": 24,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-30T02:01:09.146Z",
+    "lastFetched": "2026-12-31T18:30:50.430Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
