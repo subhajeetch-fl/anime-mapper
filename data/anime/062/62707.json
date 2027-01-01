@@ -25,13 +25,13 @@
   },
   "type": "ONA",
   "source": "Original",
-  "status": "Currently Airing",
-  "airing": true,
+  "status": "Finished Airing",
+  "airing": false,
   "episodeCount": 25,
   "episodeLength": 22,
   "aired": {
     "from": "2026-07-16T00:00:00+00:00",
-    "to": null
+    "to": "2026-12-31T00:00:00+00:00"
   },
   "season": "summer",
   "year": 2026,
@@ -70,7 +70,7 @@
   "sequence": [],
   "episodes": {},
   "meta": {
-    "lastFetched": "2026-12-31T01:42:19.224Z",
+    "lastFetched": "2027-01-01T18:43:08.987Z",
     "sourcesUsed": [
       "mal",
       "anilist",

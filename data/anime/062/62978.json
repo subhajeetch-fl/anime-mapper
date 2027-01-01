@@ -24,7 +24,8 @@
     "synonyms": [
       "Tensei Elf ni Yoru 900-nen no Yuukyuu Musouki",
       "Reincarnated Elf",
-      "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+      "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
+      "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
     ]
   },
   "type": "TV",
@@ -32,7 +33,7 @@
   "status": "Currently Airing",
   "airing": true,
   "episodeCount": null,
-  "episodeLength": 0,
+  "episodeLength": 24,
   "aired": {
     "from": "2026-12-31T00:00:00+00:00",
     "to": null
@@ -48,10 +49,10 @@
     "episode": 2,
     "airingAt": 1799247600
   },
-  "rating": null,
+  "rating": "PG-13 - Teens 13 or older",
   "score": {
-    "malScore": 6.92,
-    "anilistScore": null,
+    "malScore": 7.14,
+    "anilistScore": 7.1,
     "kitsuRating": null
   },
   "genres": [
@@ -59,9 +60,7 @@
     "Fantasy",
     "Isekai",
     "Reincarnation",
-    "Action",
-    "Elf",
-    "Magic"
+    "Action"
   ],
   "studios": [
     "Studio Palette"
@@ -87,7 +86,7 @@
       "length": 25,
       "airDate": "2027-01-07",
       "title": {
-        "en": null,
+        "en": "The Reincarnated Elf",
         "romaji": "Tensei Elf",
         "ja": "転生エルフ"
       },
@@ -146,15 +145,16 @@
     }
   },
   "meta": {
-    "lastFetched": "2026-12-31T01:43:40.146Z",
+    "lastFetched": "2027-01-01T18:44:29.819Z",
     "sourcesUsed": [
       "mal",
-      "kitsu",
       "anilist",
       "animeApi database",
       "zenshin"
     ],
-    "missingSources": [],
+    "missingSources": [
+      "kitsu (skipped - not needed)"
+    ],
     "dataVersion": 1
   }
 }

@@ -27,10 +27,10 @@
   },
   "type": "TV",
   "source": "Web manga",
-  "status": "Not yet aired",
-  "airing": false,
+  "status": "Currently Airing",
+  "airing": true,
   "episodeCount": null,
-  "episodeLength": null,
+  "episodeLength": 24,
   "aired": {
     "from": "2027-01-01T00:00:00+00:00",
     "to": null
@@ -43,12 +43,12 @@
     "timezone": "Asia/Tokyo"
   },
   "nextAiringEpisode": {
-    "episode": 1,
-    "airingAt": 1798810200
+    "episode": 2,
+    "airingAt": 1799415000
   },
   "rating": null,
   "score": {
-    "malScore": null,
+    "malScore": 6.67,
     "anilistScore": null,
     "kitsuRating": null
   },
@@ -89,8 +89,8 @@
       "seasonNumber": 1,
       "episodeNumber": 1,
       "absoluteEpisodeNumber": 1,
-      "runtime": null,
-      "image": null
+      "runtime": 24,
+      "image": "https://artworks.thetvdb.com/banners/v4/episode/11703725/screencap/6b37cfedc1254.jpg"
     },
     "2": {
       "episode": "2",
@@ -99,12 +99,12 @@
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 473974,
+      "tvdbId": 12178214,
+      "seasonNumber": 1,
       "episodeNumber": 2,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "absoluteEpisodeNumber": 2,
+      "runtime": 24,
       "image": null
     },
     "3": {
@@ -114,12 +114,12 @@
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 473974,
+      "tvdbId": 12178215,
+      "seasonNumber": 1,
       "episodeNumber": 3,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "absoluteEpisodeNumber": 3,
+      "runtime": 24,
       "image": null
     },
     "4": {
@@ -129,17 +129,17 @@
       "title": {
         "en": null
       },
-      "tvdbShowId": null,
-      "tvdbId": null,
-      "seasonNumber": null,
+      "tvdbShowId": 473974,
+      "tvdbId": 12178216,
+      "seasonNumber": 1,
       "episodeNumber": 4,
-      "absoluteEpisodeNumber": null,
-      "runtime": null,
+      "absoluteEpisodeNumber": 4,
+      "runtime": 24,
       "image": null
     }
   },
   "meta": {
-    "lastFetched": "2026-12-25T00:42:32.191Z",
+    "lastFetched": "2027-01-01T18:46:37.568Z",
     "sourcesUsed": [
       "mal",
       "kitsu",
